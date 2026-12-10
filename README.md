@@ -4,9 +4,11 @@ Fan translations of Japanese MSX games, distributed as **patches only**: no ROMs
 Each game has its own directory with the patch, a script to apply it on Linux/macOS and on
 Windows, the editable translation text and the tools used to build it.
 
-| Game | System | Language | Directory |
-|---|---|---|---|
-| Labyrinth: Maou no Meikyuu (Pack-In-Video, 1987) | MSX2 | English | [`labyrinth/`](labyrinth/) |
+| Game | System | Language | Directory | Guides |
+|---|---|---|---|---|
+| Labyrinth: Maou no Meikyuu (Pack-In-Video, 1987) | MSX2 | English | [`labyrinth/`](labyrinth/) | [Walkthrough](labyrinth/WALKTHROUGH.md), [Hints](labyrinth/HINTS.md) |
+
+![Labyrinth in English: Alph and Ralph](labyrinth/screenshots/03-alph-and-ralph.png)
 
 ## Applying a patch
 
