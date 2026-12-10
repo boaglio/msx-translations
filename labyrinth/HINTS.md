@@ -8,6 +8,8 @@ areas is still inferred, and anything marked *(likely)* is a strong guess rather
 > screen to the ending, with exact commands, positions and screenshots, see the
 > [complete walkthrough](WALKTHROUGH.md).
 
+![The Wise Man's Garden, where the Wise Man gives hints](screenshots/07-wise-mans-garden.png)
+
 ## The basics
 
 - **Goal:** Jareth has taken what you hold most dear. Reach his castle at the heart of the
