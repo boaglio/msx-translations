@@ -1,0 +1,244 @@
+# Labyrinth (MSX2, Pack-In-Video 1987) - English translation
+# Format: <original CPU address in text bank (A000-BFFF)>|<English text>
+# '%' = new line. Max 30 chars per line. Do not use the characters  #  $  \  "
+# Lines starting with '#' are comments.
+a000|If you don't, you will never%leave this Labyrinth.
+a02e|I can see a hedge.
+a03e|and defeat me. No other way.
+a05a|You... yes, you there...%All of you......
+a093|I have been watching you.%I know everything about you.
+a0c8|I even know what it is%that you hold most dear.
+a0fb|As long as I hold your%treasure, you are not free.
+a12d|If you want your freedom and%your treasure back,
+a150|You must beat me within%13 hours.
+a16d|Nothing happens!
+a17b|Don't joke around!
+a18a|There's no door here.
+a19f|He isn't here!
+a1b3|Rocks can't hear you!%Rocks have no ears!!
+a1d7|Talking to a wall?
+a1ea|He's busy counting treasure.
+a20c|You want help? How funny.
+a226|Hello! Hello! No answer.
+a23f|Here I am!
+a247|Thank you.
+a250|Do you always talk to walls?
+a26c|You can't drop things here!%Jareth hates litter.
+a29d|You can't eat that!
+a2b3|Carried around for so long,%the popcorn tastes awful.
+a2e3|The box is empty.
+a2f6|You force it down... and it%tastes rather good.
+a313|You eat the peach and fall%into a deep sleep.
+a331|An hour has passed....
+a349|Nobody wants to take it!
+a360|What? For me? Thank you.
+a375|I don't want it.
+a37e|I'm not hungry.
+a38a|You can't hit that.
+a393|Ouch! You hurt your hand.
+a3b1|Is that the best plan you%have? How hopeless.
+a3db|There's no place to put it.
+a3ee|It won't go in.
+a3f7|It's stuck.
+a402|Out of order.
+a40c|Lucky! He didn't hear%those nasty words!!
+a437|Your words made the wall%crumble!
+a454|In trouble? You can't win!
+a474|I'm not a flower pot.
+a481|Your scissors broke.%They're useless now.
+a4a7|Your scissors are broken.
+a4be|No way!
+a4c8|Nothing to take.
+a4d7|Come closer!
+a4e5|It fits snugly on your head.
+a4f9|You are wrapped in a lovely%scent. A very sweet scent.
+a527|That much cologne is awful.
+a544|My name is Hoggle. Without my%help you'll never get out.
+a57a|What do you want? You won't%find the door.
+a595|Getting to the castle is%very hard.
+a5aa|Don't trust what you see.
+a5c0|You want something? I won't%fall for that.
+a5dd|Carrying such a big heavy%log must be hard work.
+a604|You got a pebble.
+a618|What are you doing!
+a629|I'm right here! Don't shout!
+a643|You got a delicious peach.
+a65f|You picked up a shining%crystal ball.
+a688|A bottle came out.
+a696|A pebble came out.
+a6a5|A bottle of famous cologne%appeared. The label says:%'The sweetest scent on Earth'
+a6f8|Jammed! It only takes 25 cents
+a719|I can't help you.
+a737|Hi, I'm Alph. He's Ralph.
+a755|Hi, I'm Ralph. He's Alph.
+a773|One door leads to the center%of the Labyrinth, the other%to the 'World of Darkness'.
+a7b6|You're welcome.
+a7c2|Right back at you!
+a7ca|I can't move! Come here!!
+a7e4|I won't say any more.
+a7f5|You change your mind a lot.
+a812|Why do you think so?
+a827|You entered the endless dark.
+a845|You lose. Forever in the
+a862|Labyrinth you will remain.
+a870|Hi! Back again?
+a87c|We thought it over and%took down the signs.
+a8ac|This door leads to darkness.
+a8cb|This door leads to the castle
+a8e9|It sank in the bog, gone.
+a906|'Locked forever in a secret%dungeon', says the Rulebook.
+a93a|In 1 hour you will be free.
+a958|The middle goblin must be%hit 5 times to beat him.
+a983|The log was crushed flat%into a board.
+a99d|At last, the castle! You are%clever, so think carefully.
+a9d3|Very little time is left.
+a9eb|You have just 10 minutes left
+aa08|It's not over yet! Throw the%crystal ball at Jareth!
+aa3f|I am still your master.%You are mine until time is up.
+aa85|...
+aa8b|It's no use.
+aa95|Had enough music already?
+aaaf|Relying on others? Naive.%You can't even beat me!
+aada|Why not just throw the%crystal ball at Jareth?
+ab05|I'm right here. Catch me!
+ab1e|Now it's the real deal.
+ab31|Ludo, who helped you, isn't%here.
+ab51|Grasping at straws, eh?
+ab65|You should praise me, for I%am the Goblin King Jareth.
+ab8e|You think he'll help you?%Ha ha ha ha!
+abad|Will you soil my lovely room?
+abca|Prepare yourself!
+abd4|I won't tell you the truth.
+abe5|One of us always tells the%truth, the other always lies!
+ac12|Do you know how many have%suffered because of us?
+ac53|Countless! Do you believe it?%You know we are different,%but nobody ever notices.
+acb0|She's a clever girl.
+acc6|I don't know what that means.%Do you understand it?
+acfc|Here I am. What do you want?
+ad11|Yay! Thank you!!
+ad24|Nobody ever noticed us!%We are really helping hands!!
+ad53|Good luck!
+ad5f|You picked up big scissors.
+ad76|Wow! This is great!!
+ad8e|Oh my, oh my, oh my...
+ad9c|Snore... Zzzzzzz
+adb1|Careful not to wake him, you%took the goblin's helmet.
+adde|He's in the way. It won't open
+adf5|Mommy! Mommy!!
+ae08|So it was not a bracelet%after all.
+ae2d|You took the rusty door key.
+ae49|Close the door and the%knocker can speak.
+ae6b|Mmph! Mmph mmph mmph mmph!!%Mmph mmph mmph mmph!!
+ae92|Who's there?
+ae9d|No idea, I'm clueless.
+aeae|Do you know Sir Didymus?
+aec6|Sir Diddy-who? Did he miss?
+aede|Is Jareth a jester?
+aef2|Jareth? Jar-what? Jar-who?
+af12|Is Ludo of any use?
+af24|Ludo? Ludo is just a big%ludo board! (ha ha)
+af51|Come back!
+af5a|Sorry, it's my job.
+af77|To enter the castle you need%the Fireys' arms.
+afa1|The secret door... the log...
+afb8|You may not pass beyond here!!
+afcf|Not this way. We already%gave you a hint.
+aff3|A sweet scent can cover%the smell of the bog.
+b015|Don't tell Jareth I said so.
+b032|Don't say I didn't warn you.
+b04d|He already gave you a hint.
+b067|Crush the log and it's safe.
+b07f|Look out! Look out!!
+b092|Look out, I say! Keep going%and you die! Go back! Go back!
+b0ce|You are making a big mistake!%Don't go! You must go back.
+b100|Beyond lies the darkness. Go%in and you won't come back.
+b125|If I were you, I'd turn back.
+b141|Praise the wall of hands...!
+b158|Here I am!
+b160|I want the video camera.
+b177|No! No way!
+b187|I'm already here, see!
+b19a|Hi! Thank you.
+b1a8|I'll lend you my strength.
+b1bf|The Firey gives you his head%and staggers away.
+b1e8|He lends you his arm and%walks away.
+b208|He gladly lends you his leg%too and limps away.
+b238|He's suddenly short-tempered.
+b252|Nothing was recorded at all!
+b26a|Go and film your friend.
+b281|Ugh! I feel sick!
+b296|Hmm? There's an old man%sitting on a chair.
+b2bc|I see lots of machines.
+b2cc|I can't do that.
+b2d9|I won't help! But thanks%for calling me.
+b2fb|He doesn't answer.
+b309|You picked up a bracelet so%big, you wonder what giant%lives in this Labyrinth.
+b34e|Here I am, Ludo friend.
+b360|He makes friends with rocks!%And he can call the rocks!!
+b398|You filmed Ludo on video.%Well done!
+b3bf|Ludo friend.
+b3cb|You got some stones.
+b3e3|You can't carry more stones.
+b3fd|Scratch harder.
+b40d|What are you, a gardener?
+b41f|Ludo is weak.
+b431|Don't scratch. Ludo is weak.
+b44d|Congratulations!
+b457|You saved Ludo safely! Sir%Didymus will surely be glad.
+b490|If both left doors are wrong,%take the left of the other.
+b4d6|Again? I won't tell you a%thing until you give me some.
+b4fc|Alms in the box, please.
+b50d|I don't want that.
+b51d|You've got smaller coins!
+b529|Please take the Rulebook.%It's a fun book to read.
+b55b|Amazing knowledge!
+b56c|What will be your fate!
+b57d|Ho ho, thank you.
+b58c|I can't believe he said that.
+b5a6|I can't do that.
+b5b8|To hurt others is to hurt%yourself.
+b5eb|Don't do that to me!
+b603|I don't want such a thing.%I want something better.
+b62a|Thanks, but that's enough.
+b63d|Go left first and you'll%find the exit in the middle.
+b667|Being neat is a virtue.
+b67f|Take the path where the clock%hand points to 9.
+b6a6|What is it? I'm here, so%come closer.
+b6d1|How surprising.
+b6e1|He is old, but his ears%are good.
+b700|Don't make me think so hard.
+b720|The exit goes in on the left.
+b73c|Did you hear that?
+b74b|None pass without my%permission. That is the rule.
+b779|You must prove your courage%to cross this bridge. So%says the Rulebook.
+b7ce|Save Ludo from the goblins%and prove your courage.
+b800|I'll kill you!
+b80a|Sir Didymus swings his sword%and knocks you into the bog.
+b83e|The cologne hides the bog%smell. You don't stink now.
+b865|Three legs are better%than two!
+b88c|The log sank into the bog%without a trace.
+b8ac|Do you have more power%than I do?
+b8cc|You no longer have any%power over me.
+b8f1|Did you defeat me and gain%the power?
+b911|You still want to go on?
+b922|Even power has left you.
+b933|You gave up your power.
+b943|You will never beat my magic.
+b95d|You are doomed.
+b96c|Well done! You beat Jareth.
+b989|To play again, press the%SPACE bar!
+b9b3|Shut up!
+b9bb|Stop pestering me!
+b9c3|Don't scratch me!
+b9d1|It stinks here, I won't go!
+b9e5|I came, but I can't go there!
+b9fb|come to my castle at the%heart of the Labyrinth
+ba24|and defeat me. There is no%other way.
+ba40|That key doesn't work here.
+ba57|Set a tape to SAVE and%press the SPACE key.
+ba84|SPACE to verify the saved tape%RETURN to skip.
+bac5|SAVE OK.
+bad6|SAVE NG. Please try%again.
+bafc|Set a tape to LOAD and%press the SPACE key.
+bb29|LOAD OK.
+bb3a|LOAD NG. Please try%again.

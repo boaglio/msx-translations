@@ -1,0 +1,16 @@
+# Never commit ROMs or archives of them (copyrighted)
+*.rom
+*.ROM
+*.mx1
+*.mx2
+*.zip
+*.dsk
+
+# Local research / emulator scratch files
+*/orig/
+*/out/
+*/dumps/
+*/shots/
+*/play/
+*.oms
+__pycache__/
