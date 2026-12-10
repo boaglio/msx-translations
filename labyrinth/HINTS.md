@@ -4,6 +4,10 @@ These hints come from the game's own dialog and from reading the game code that 
 command triggers which message. Lines marked **(code)** are confirmed that way. The order of
 areas is still inferred, and anything marked *(likely)* is a strong guess rather than a fact.
 
+> **Want the full solution?** These are hints only. For a step-by-step route from the first
+> screen to the ending, with exact commands, positions and screenshots, see the
+> [complete walkthrough](WALKTHROUGH.md).
+
 ## The basics
 
 - **Goal:** Jareth has taken what you hold most dear. Reach his castle at the heart of the
