@@ -2,12 +2,21 @@
 
 All 240 dialog messages and every menu word (verbs, characters, items) translated into English.
 
+| | | |
+|---|---|---|
+| ![Outer wall](screenshots/01-outer-wall-log.png) | ![Alph and Ralph](screenshots/03-alph-and-ralph.png) | ![Door Knockers](screenshots/08-door-knockers-key.png) |
+| ![Persecution of Ludo](screenshots/11-persecution-of-ludo.png) | ![Castle](screenshots/16-castle-front.png) | ![Well done](screenshots/22-well-done.png) |
+
+Stuck? See the complete [walkthrough](WALKTHROUGH.md).
+
 ## Files
 - `apply_patch.sh`: patcher for Linux/macOS (needs `python3`)
 - `apply_patch.bat`: patcher for Windows (uses the built-in PowerShell)
 - `patch/Labyrinth_EN.ips`: the patch itself
 - `translation_en.txt`: the English text (`address|text`, `%` = new line, max 30 characters per line)
+- `WALKTHROUGH.md`: complete step-by-step walkthrough, start to ending
 - `HINTS.md`: hint guide built from the game's dialog and code
+- `screenshots/`: screenshots of the patched game (openMSX, Panasonic FS-A1)
 - `notes/message_contexts.txt`: which command/character triggers each message (from the game code)
 - `tools/`: build and research tools (see below)
 
@@ -66,8 +75,8 @@ and this README.
 - Every one of the 240 messages was printed in-game and checked on screen: no overflow, clipping or
   fallback to Japanese.
 - Each message was checked against the command that triggers it in the game code.
-- The intro and the opening area were played in openMSX.
-- Not yet done: a complete playthrough from start to ending.
+- Every area was played through to the ending ("Well done! You beat Jareth.") in openMSX on a
+  Panasonic FS-A1 with the patched ROM, using save states between steps; see `WALKTHROUGH.md`.
 
 ## Research tools (`tools/`)
 - `build.py`, `labytext.py`, `msxchars.py`: build the patch; decode the game's text encoding.
