@@ -1,0 +1,31 @@
+## title:                   Rune Master
+## rhdn_link:               http://www.romhacking.net/translations/2293/
+## released_by:             Oasis
+## platform:                MSX
+## downloads:               744
+## last_modified:           18 September 2020
+## score:                   0/0
+## credits:                 []
+## game_date:               1989
+## genre:                   Boardgame
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Compile
+## release_date:            01 July 1999
+## status:                  Fully Playable
+## translation_desc:        Here is a full English translation for the MSX title, Rune Master.
+
+------------------------------------------
+######## description ########
+Rune Master is a boardgame for the MSX2.
+
+
+######## rom_info ########
+	* File name: Disc Station Special - Issue 05 (1988)(Compile)(JP)(Disk 1 of 3).dsk
+	* Database: MSX MSX2 - Magazines (TOSEC-v2012-04-15)
+	* CRC32: 31E78A0E
+	* MD5: F62D2B137EEF6531D3E131127A2B9374
+	* SHA-1: F8DB1D522A1563A9BB8B204BE300455FFB26ABBE
+	* SHA-256: B39BEFD9502A5D24F7471A934F3DF6314FD95D40B9016EB4ECA541505ED8A107
+	* Note: This disk was named "Rune Master (1989)(Compile)(Jp).dsk" in older TOSEC dats.

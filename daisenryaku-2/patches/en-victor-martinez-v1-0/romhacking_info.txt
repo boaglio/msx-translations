@@ -1,0 +1,37 @@
+## title:                   Daisenryaku II: Campaign Version (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/929/
+## released_by:             Victor Martinez
+## platform:                MSX
+## downloads:               760
+## last_modified:           11 January 2016
+## score:                   0/0
+## credits:                 ['Victor Martinez']
+## game_date:               1992
+## genre:                   Strategy > Turn Based
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Micro Cabin
+## release_date:            24 February 2006
+## status:                  Fully Playable
+## translation_desc:        The patch itself is supposed to be buggy, but it’s possible that the original unpatched version causes some problems for some emulators, too. This is especially true for graphical errors. This didn’t happen to me with BlueMSX during my play session, but the game becomes unplayable in ParaMSX, for example.
+Regarding the translation itself, all the menus and units seem to be translated, but I can’t tell if all the text during the campaign was.
+Note: This patch was made by ROMhacking.net member Starscream as a service to the community. The original patches were released in disk format only. We do not host ROMs or disk images here.
+
+------------------------------------------
+######## description ########
+Another part of the Daisenryaku series, of which several titles already have translations available. Two titles were even released in America. 
+The basic game play remains the same, it’s a military strategy game somewhat comparable to Advance wars, but much more serious of course. This title uses modern weaponry and fictitious battles as opposed to the WWII scenario of some other titles.
+
+
+######## rom_info ########
+	* Daisenryaku 2. Super Risk Campaign v2. (1992)(System Soft)(Disk 1 of 2).dsk
+	* CRC32: B99E8BAE
+	* MD5: C480872A0BEBE5B50B66D56374A57FE5
+	* SHA-1: EB7FF7BCFB2EE3DBD544138B47C832F4802D4824
+	* SHA-256: C1625CF6507DACF26854E8D8AA6FD51B9F416766BB95837AFC1CA4AB3EF0B865
+	* Daisenryaku 2. Super Risk Campaign v2. (1992)(System Soft)(Disk 2 of 2).dsk
+	* CRC32: 0DF43CB4
+	* MD5: F959D99275461A5C35909852932A365E
+	* SHA-1: 498426B2E5DAE9726D618D790EF7227479BF83B9
+	* SHA-256: A612C7B8EC93ABBA843A446A43E57071E96B26626B3C1EE501F78C07EA309481

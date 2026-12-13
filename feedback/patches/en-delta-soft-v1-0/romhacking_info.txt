@@ -1,0 +1,29 @@
+## title:                   Feedback
+## rhdn_link:               http://www.romhacking.net/translations/2283/
+## released_by:             Delta Soft
+## platform:                MSX
+## downloads:               585
+## last_modified:           07 October 2014
+## score:                   0/0
+## credits:                 []
+## game_date:               1988
+## genre:                   Action > Shooter
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            TecnoSoft
+## release_date:            09 October 2004
+## status:                  Fully Playable
+## translation_desc:        Here is a full English translation for the MSX title, Feedback.
+
+------------------------------------------
+######## description ########
+Feedback is an action shooting game for the MSX.
+
+
+######## rom_info ########
+	* Feedback (1988)(Tecnosoft)(Jp).dsk
+	* CRC32: 0ADB57EF
+	* MD5: 13556AAD74D804EDA6B54DAF152E90A8
+	* SHA-1: 3C638F89BCD35739F10E6F0271D9A2828B2ACCE9
+	* SHA-256: 973D770147C59B8CE903F29FF6F023F4FC58F4259A30DEB7BC39B8608DFEAF73

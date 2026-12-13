@@ -1,0 +1,43 @@
+Brisk English Translation
+-------------------------
+
+This archive contains the Dutch to English translation for the puzzle game 
+Brisk, first released as addition to Dutch MSX Computer & Club Magazine 64 
+disk subscription (MCCM 64 for short).
+
+
+Files in this archive are:
+
+BRISK10E.MIA - Translation patch for Brisk v1.0, as released with MCCM 64.
+BRISK11E.MIA - Translation patch for Brisk v1.1, with the patch on MCCM 68 
+               applied to the disk on MCCM 64.
+BRISK1EN.TXT - This text file.
+
+
+MIA files can be applied to the game files using MIAPPLY, available at:
+
+http://msxbanzai.tni.nl/dev/software.html
+http://ips.tni.nl/
+
+
+Credits:
+
+Manuel Bilderbeek: Translation, editor graphic data
+232: Graphics
+BiFi: Graphics, Implementation
+
+
+Contact:
+
+Even though great care was taken creating these patches, we are only human 
+and errors or bugs might have slipped in. If you experience problems, feel 
+free to contact us.
+
+email: bifi@msxnet.org
+  IRC: #msxdev @ Rizon network (http://msxbanzai.tni.nl/dev/#msxdev)
+
+
+Disclaimer:
+
+Use of these patches are at your own risk. We cannot be held responsible 
+for any damages to files, directly nor indirectly.

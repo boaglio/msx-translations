@@ -1,0 +1,26 @@
+## title:                   Borfes to 5-jin no Akuma
+## rhdn_link:               http://www.romhacking.net/translations/1335/
+## released_by:             hap
+## platform:                MSX
+## downloads:               1098
+## last_modified:           15 February 2016
+## score:                   0/0
+## credits:                 ['hap']
+## game_date:               1987
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            XTALSOFT
+## release_date:            05 November 2008
+## status:                  Fully Playable
+## translation_desc:        This is a complete English translation of Borfes to Go-nin no Akuma (Borfes and the 5 demons), sans titlescreen graphics hack that I lack the talent for.
+
+------------------------------------------
+######## description ########
+Borfes to 5-jin no Akuma is an action role playing game for the MSX.
+
+
+######## rom_info ########
+	* Borfesu (1987) (Xtal Soft) (J).rom - GOODMSX
+	* CRC32 E040E8A1

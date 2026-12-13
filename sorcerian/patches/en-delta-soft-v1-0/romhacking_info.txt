@@ -1,0 +1,44 @@
+## title:                   Sorcerian
+## rhdn_link:               http://www.romhacking.net/translations/2348/
+## released_by:             Delta Soft
+## platform:                MSX
+## downloads:               1286
+## last_modified:           25 May 2015
+## score:                   0/0
+## credits:                 []
+## game_date:               10 August 1991
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Nihon Falcom
+## release_date:            27 August 2003
+## status:                  Fully Playable
+## translation_desc:        Here is a full English translation of Dragon Slayer 5 - Sorcerian for the MSX, released to the public by Delta Soft.
+
+------------------------------------------
+######## description ########
+Sorcerian is an action role playing game for the MSX.
+
+
+######## rom_info ########
+	* Dragon Slayer 5 - Sorcerian (1987)(Falcom)(jp)(Disk 1 of 5)(Game Disk).dsk
+	* CRC32: 2E78DEA6
+	* MD5: D5A70FCDDA8963FAB885BDDBDA7AB122
+	* SHA-1: D61B45D5C9ACD4AB956A96CD29F8CD193FF7BE08
+	* SHA-256: C3BC0A2A49A7B0B7451E21E11ED8536B3818964B6FC4581070F9F4B8D710E451
+	* Dragon Slayer 5 - Sorcerian (1987)(Falcom)(jp)(Disk 2 of 5)(Scenario 1 Disk).dsk
+	* CRC32: A672D57F
+	* MD5: 7803F87CD99E4BD507B8EA986EC8C7BE
+	* SHA-1: B04522B146DA995231B6D3D824689BC26948A320
+	* SHA-256: 8D53E039666553B5B25B6158BE7A3B646D103ADB50FD268D4483084BE821B2A1
+	* Dragon Slayer 5 - Sorcerian (1987)(Falcom)(jp)(Disk 3 of 5)(Scenario 2 Disk).dsk
+	* CRC32: 593EC54E
+	* MD5: 4815B29ABDF64AE52135D36B8B1A8650
+	* SHA-1: B612FD891215534B03E80ADDC342B84C03C5A369
+	* SHA-256: 9D6BB0F19B7254FA614F410E6FF01519D4186AC717F8E570A6C24407AB3098BE
+	* Dragon Slayer 5 - Sorcerian (1987)(Falcom)(jp)(Disk 4 of 5)(Scenario 3 Disk).dsk
+	* CRC32: C31FF24B
+	* MD5: 391FAFCD00ABCD5861223ECD7005665A
+	* SHA-1: 160C12350C97A213D1C92E978A243DA4A3A4EA34
+	* SHA-256: 2CC1989FB412207A3D7E772B75A11396F7F5C174EB57AE781E3A51E6996B967A

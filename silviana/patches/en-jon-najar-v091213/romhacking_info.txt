@@ -1,0 +1,29 @@
+## title:                   Silviana (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/1464/
+## released_by:             Jon Najar
+## platform:                MSX
+## downloads:               1839
+## last_modified:           10 January 2016
+## score:                   0/0
+## credits:                 ['Jon Najar']
+## game_date:               1989
+## genre:                   Role Playing
+## language:                English
+## patch_ver:               091213
+## patching_info:           No Special Requirements
+## published_by:            Pack-In-Video
+## release_date:            13 December 2009
+## status:                  Fully Playable
+## translation_desc:        This is a complete translation patch for the MSX2 game Silviana.
+
+------------------------------------------
+######## description ########
+Silviana is a role playing game for the MSX2.
+
+
+######## rom_info ########
+	* Silviana (1990)(Pack In Video)(Jp).dsk
+	* CRC32: E9993ECA
+	* MD5: FBDA461B65B6D4F7EDC18C04A38DD1ED
+	* SHA-1: CF7FC8C7E7C9E6830FB336E5DBEF5E16A361D12F
+	* SHA-256: AAD2329393D07AEA7A75306690F9575C3A9EF33C63B6A1FE4059C58E47AF5A55

@@ -1,0 +1,1077 @@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#SSS@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::%%%SS@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%::::::::%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@::::::::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:%:::::::S@@@@@@@SSSSSS@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%SS:::::S@@@@@@S::::::::::S@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@@@@@@@S%::::%S@@@@@S::::::::::::::@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@@@S:::::#@@@@@@::SS@@@@@S::::::%@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@@:::::%##%:S@##S@@@@@@@@@::::::@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@:::::%@#:::::S@@@@@@@@@@@:::::S@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@::::::S%::::::S@@@@@@@@@@@@::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@:::::::%::::::S@@@@@@@@@@@@@::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@:::::::#S:::::#@@@@@@@@@@@@@@::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@S:::::S#:::::%#@@@@@@@@@@@@@@::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@SSS@@::::%#S::@@@@@@@@@@@@S::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@::::%@#::::@:@@@@@@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@::::SS%::::::::@@@@@@@S:::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@:::::%:::S::::@::@@@@@S:::::@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@:::::::::@@S::@@:::SSS::::::S@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@S:::::::@@@#S@@@@:::::::::::@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@SS::S@@@@@@@@@::::::::::@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S:::::::#@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@@@@@@@SS:::SS@S:::SS@S@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@@@@S@@@@@@@S::::::::%@@@@@@@S::S@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@S:::SS:::S@S:::::@@@@@@@@#::::@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@S:::::%@@@@:::::@@@@@@@S:::::%@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@:::::SSSS@::::@@@@@@S::::::S@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@S::::@S::%::::@@@@S::::::S@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@::::@S%#S:::S@@@::::::S@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@:::::S@#::::@@@@S:::SS%S@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@::::%::::#@@@@@@S@@@%:::@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@S%::%S::SS#%#@@@@@S::::S@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@@S::S%:%%S@@@@@@S::::%#@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@@@@@@@@S:::::#@@@@@@@@:::::S@#S@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S:::%:::#%%S@@@@::::::%%:::S@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@S::::SSS:::::::@@@@:::::::::::::@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@SS::::S@@%:::%:::S@@@:S::S@@S::::::@@@@@@   @@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@##:::::@@@%::S@S::#@@@::@@@@@@%:::::@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@SS@@@@@S@%S::S#@@S:@@@@@@::::::@@@@@@@ @@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@SS@@@@:::@@::S::@@@@S:::::S@@@@@@@@ @@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@S:::@@@::@@@::::S@@@S:::::S@@@@@@@@@ @@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@::::%S@::S@@@:::%@@:::::S@@@@@@@@@@@ @@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@S::@S::::@@@@SS@S::::S@@@@@@@@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@@   @@@@@@@@@@@@@@@@@S@@@S:::@@@@@#::::S@@@@@@@@@@@@@@@@   @@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#%@@@@@SS::S@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S#SS@@@@#S@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@   @@@@@@@@@@@@@@@@@@@@%:::::S@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@:::::S@@@@@@@@@S:::SS@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@@@:::::%:S@S:::S::::::::@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@S::::::::%:::::::::::::@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@  @@@@@@@@@@@@@@@@@S:::::::::%S@:::::::::::::@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@@@ @@@@@@@@@@@@@@S:::::::::%S@@@S::::S@:::::@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@#S::::#:::%@%%:S@::::@@:::::@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@   @@@@@@@@@@@@@@@@@@@@#:::S%::::%:::::@::::@@@@@@@@@@     @@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S:::::::SS@@:::::@@S::S@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S::::::::#@@@@:::::@@@S:::@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@@SS:::::%:::::#@@@@:::::@@@@::::@@@@@@@     @@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@S:::::::%#S:::::::%@@:::::@@@@@::::@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@S::::::S@#:::#@:::S@@::::::@@@@::::@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@SSS@@@%::::#@::::@@::::::@@@@:::::@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@@@::::::::::::@@::::::SSS::::::@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@@::::::@::::::@@:::::::::::::::@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@ @@@@@@@@@@@@@@@@:::S:::@@#::::@@::::::@SS:::::S@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@     @@@@@@@@@@@@@:::S@:::@@#::::@@::::::@@@@S::S@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@S::S@@@::::%:::::@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@%SS@@@@@:::S@::::S@@::::S@@@@@@@@@@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@@   @@@@@@@@@@@@@@@@@@@@:S@@::::@@@::::@@@@@@@@@@@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@@@%%S@@@::::@@@@@@@@@@@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::S@@@@@@@@@@@@@@@@ @@@ @@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@#::%%:SS@S:%@@@@@@@@@@@@@@@@@@ @ @@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@S:::::::%:@@@@@@@@@@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@@@:::::::::@@@@@@@@@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@@S::::::::S@@@@@@@@@@@@@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@   @@@@@@@@@@@@@@@@@@@@@@@#SS@@@@@@@@@@@@SS:::::S@@@@@@@ @@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@S@@@@@@@@@@@@@@@@SSSS:::::::::::::@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@S:::SS@@@@SSSS:::::::::::::::::SSS@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@:::::::::::::::S:::::###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@  @@ @@@@@@@@@@S::::::::S::S@@@:::::SSSS@@S@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @ @ @@@@@@@@@@@@SSSS@@@#::@S:%:::::S:::::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@  @@@@@@@@@@@@@@@@@@S:::SSS@:::::@@@::::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@@:::::@@@:::::@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@@:::::S@@@:::::@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@::::::@@@@:::::@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@ @@@ @@@@@@@@@@@@@@@@:::::S@@@@:::::@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::::@@@@@:::::S@@S:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S::::@@@@@:::::S%::::::S@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::S@@@@@:::::@@S::::S@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@SS@@@@@@:::::@@@@SS@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@::::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@S::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+--------------------------------------------------------------------------------
+
+
+                                  Illusion City
+
+                        Copyright (c) Microcabin Corp. 1991
+
+
+      English translation for MSX2 / MSX2+ / Turbo-R by MSX TRANSLATIONS
+
+                           version [1.0.7] / ROM [0.5]
+
+                     Release package dated 21 November 2026
+
+
+
+                                                             NEW IN THIS VERSION
+--------------------------------------------------------------------------------
+Version 1.0.7 / ROM 0.5
+First 1.0.7 build: 18 November 2026
+Current ROM build: 20 November 2026
+Current release package: 21 November 2026
+
+[ Floppy saves and loading ]
+
+- Freddy's Save menu and the Load menu now find Game Disk 1 or a formatted
+  User Disk on the physical floppy drive, even when another controller or
+  MegaFlashROM SCC+ SD takes the first drive letters. Existing saves work.
+- A missing, wrong or write-protected disk now gives an error. If a disk is
+  missing during a title-menu load, acknowledge the message, insert the disk
+  and select it again. You can retry without restarting or damaging the HUD.
+- The graphics and ROM loaders now leave the floppy and Nextor work areas
+  available during transfers. Disk access preserves game data and checks
+  that a sector buffer can be used safely before reading or writing.
+
+[ Eight save slots on SD or CompactFlash ]
+
+- Freddy's Save menu and the Load menu offer SD Card when the game finds a
+  writable ILCITY.SAV. Copy sd/ILCITY.SAV to the root of the writable volume
+  once. Keep your existing file when updating. All eight slots travel with it.
+- On MegaFlashROM SCC+ SD, keep the cartridge expanded. Nextor 2 and 3 use
+  the same file on FAT12 or FAT16. The game checks mapped drives and partitions,
+  including B: when a read-only ROM disk occupies A:, or A: without a ROM disk.
+- Each slot keeps two copies. The game writes and verifies the new copy before
+  committing it. If the newest record is damaged, loading can recover the
+  previous valid copy. A fragmented save file works too.
+- For Carnivore 2 CompactFlash, name a copy of the patched ROM ICCF.ROM and
+  place ICCF.RCP beside it. Accept the matching preset in C2MAN, or apply it to
+  the existing entry and save its settings. This enables IDE and mapper RAM.
+  Choose SD Card in the game. In openMSX, the Sanyo PHC-70FD and Turbo-R
+  FS-A1ST both saved to CompactFlash and loaded the record after a cold boot.
+
+[ MIDI, the HUD and startup ]
+
+- MSX2 and MSX2+ now look for an external MIDI cartridge correctly. The MIDI
+  reset wait also works on machines without a Turbo-R timer. MIDI requires
+  compatible hardware and at least 512 KB of mapper RAM. The Turbo-R GT keeps
+  its built-in MIDI preference.
+- With MuPack selected, the player counts pending timer ticks before switching
+  banks and processes up to two per interrupt. In the same opening-demo passage
+  on an emulated 512 KB MSX2, tempo rose from 121.99 to 169.30 BPM. The
+  recorded notes matched across MSX2, MSX2+ and Turbo-R. FM keeps its own path.
+- MIDI instrument and song loading now restore the previous RAM bank. This
+  fixes MIDI initialization hanging on the way to the Load menu. HUD drawing
+  uses a protected graphics source during MIDI playback, fixing the scrambled
+  interface at the start of the game.
+- MIDI interrupts and BIOS mouse polling now preserve the active memory banks
+  during storage access. A Turbo-R ST with MuPack can recover from an SD load
+  error, load a floppy save and continue playing music in the field.
+- Machines without a Disk-ROM now start with the correct BIOS RAM mapping.
+  A 256 KB machine can reach the Load menu and dismiss a floppy error. Below
+  the 256 KB minimum, the game displays a readable memory requirement.
+
+[ Menus and upgrades ]
+
+- The field Magic menu and disk routines now have separate workspace, so the
+  spell list and scrolling remain intact after the storage changes.
+- In Debug, Left and Right select valid Map IDs and wrap within the current
+  disk. Space enters the map at its default arrival point. Esc cancels.
+- The package includes a direct IPS for a clean 1.0.5 or 1.0.6 ROM. Use the
+  other IPS for ROM 0.3. Both produce the same 1.0.7 ROM in one step. The RCD
+  route from the eight original English disks is also available.
+
+Version 1.0.6 / ROM 0.5 - 17 November 2026.
+Fixed an issue with the Carnivore 2 preset (IC.RCP). The preset now keeps
+the cartridge RAM enabled when Illusion City starts.
+
+Version 1.0.5 / ROM 0.5 - released 15 November 2026.
+The original 1.0.0 / ROM 0.3 notes are dated 13 September 2025.
+MSX Translations announced the release on 14 September 2025.
+This update is for the ROM edition. The original disk translation remains
+the input for RCD conversion; these changes do not create new floppy disks.
+
+ [ Hardware compatibility ]
+
+ - The ROM now runs on MSX2 and MSX2+ with 256 KB of memory-mapper RAM and
+   built-in MSX-MUSIC or an FM-PAC, as well as on Turbo-R.
+ - Removed the Turbo-R-only startup restriction and adapted the FM driver for
+   Z80 machines without the Turbo-R timer hardware.
+ - Automatically enables R800 mode on Turbo-R and the supported Panasonic
+   MSX2+ turbo mode.
+ - Protected the FM driver against overlapping interrupts while preserving
+   music, sound effects and screen interrupts. FM needs 256 KB; MIDI retains
+   its 512 KB RAM and compatible MIDI hardware requirements.
+
+ [ Faster maps, battles and windows ]
+
+ - Cached unchanged field and battle map buffers instead of expanding the same
+   map data repeatedly.
+ - Reused unchanged tile and layer composition on both display pages, while
+   retaining repairs for moving characters, targeting and damage animations.
+ - Reduced repeated work in tile comparison and clean-tile scans, skipped
+   unchanged columns, and reused overlapping map strips during scrolling.
+ - Cached animation lookups and tracked exactly which visible tiles depend on
+   each animation. Offscreen animation changes no longer force unnecessary
+   full map checks.
+ - Tracked battle animation dependencies separately for each layer and skipped
+   unchanged battle columns. All scenery layers, animation steps and the
+   original game-area size remain enabled by default.
+ - Fixed cache invalidation after loading a save, so ordinary resource reads
+   no longer discard reusable map and composition data.
+ - Restored the interface from an expanded ROM copy instead of repeatedly
+   decompressing it during conversations, elevator transitions and menu
+   changes.
+ - In matched tests, the MSX2 tile comparison/composition pass fell from 78.2
+   ms to 11.3 ms, and an MSX2+ apartment redraw after loading fell from 279 ms
+   to 125 ms. These are specific workloads, not a universal or cumulative
+   speed multiplier.
+ - Added an experimental F1 foreground ON/OFF switch for field maps, including
+   Downtown signs. Ground and other scenery layers remain visible; battles
+   keep all layers. The setting is not saved.
+
+ [ Battle and magic fixes ]
+
+ - Restored the moving attack animation for the SHIVA Guard Robots using the
+   newer archived engine behaviour, with correct targeting and damage.
+ - Fixed the target-candidate overwrite that could make Tian Ren less likely
+   to be attacked. The original random selection, distance and status rules
+   are preserved.
+ - Consuming Nectar of the Gods now clears its revival effect from both the
+   battle and persistent character records, preventing it from becoming armed
+   again when the battle record is rebuilt.
+ - Made HP/MP effects safely skip empty target-list entries, complementing the
+   translation's existing target-count correction.
+ - Corrected Headgear paralysis protection: it now blocks paralysis instead of
+   blocking its cure, and recovery works while Headgear is equipped.
+ - A confused character's failed attack without ammunition now ends the turn,
+   without repeated retries or a free attack. Normal attacks and ammunition
+   handling are preserved.
+ - Fixed Zhuo Shi Kai's free field magic overwriting Tian Ren's MP by
+   restoring the correct caster pointer. Zhuo's zero MP cost and normal spell
+   costs remain intact.
+ - Instantaneous Return with no valid destination now displays an English
+   barrier message and returns to the caster menu instead of repeatedly
+   casting and reopening the error. Valid destinations retain their normal
+   behaviour.
+
+ [ Menus and mouse controls ]
+
+ - Known spells now appear consecutively in the Magic list, without large
+   empty category gaps. The list is rebuilt from the character's progression,
+   preserving spell identities, their order and spells learned later.
+ - Fixed damaged selection frames and copied cursor fragments in the battle
+   Items and Magic lists by preserving cursor state and alignment during arrow
+   redraw.
+ - Aligned the right-side scroll arrows with their mouse click areas and kept
+   them visible through window refreshes. Buy pages restore their arrows, and
+   the BGM menu keeps responding after changing songs.
+ - Repaired screen restoration when closing Debug and when returning from Save
+   Anywhere or its cancelled Save menu.
+ - Cleared selection-outline residue when returning from refused or empty Sell
+   selections, while retaining normal cancellation.
+ - Added English explanations for protected-item discard, unusable items,
+   equipment restrictions, a full inventory when removing equipment, and
+   insufficient MP. Empty slots and cancelled actions remain silent.
+ - Pressing Space in Speed Adjustment no longer disables Left/Right. Keyboard
+   and mouse adjustments continue to work after confirmation.
+ - Using the last copy of an item now returns to the list without an incorrect
+   error sound. Empty slots return silently, while genuinely unusable items
+   retain their error feedback.
+ - Fixed the shifted mouse arrow after portrait conversations, including
+   Discuss after Instantaneous Return to Kai. Portrait palette switching now
+   retains the correct 8x8 sprite mode.
+
+ [ Startup artwork and release tools ]
+
+ - Added the new 512 x 424 interlaced SCREEN 7 MSX Translations logo with
+   palette fade-in/out.
+ - Added the new 256 x 192 SCREEN 8 title picture after the translation logo,
+   replacing the old SCREEN 12 startup artwork.
+ - The startup images use CBS Cruncher v5.5 streams with a rolling 16 KB
+   buffer, retaining each image field or picture as one continuous compressed
+   stream.
+ - Included Windows openMSX launchers for MSX2, MSX2+ and Turbo-R. Place the
+   patched ROM beside the launchers, or drag it onto one to play. Settings and
+   FlashROM saves are kept in the release folder.
+ - Included an IPS update from the original ROM 0.3 and an RCD conversion from
+   the eight English disks of translation 1.0.0. Both routes produce the same
+   ROM 0.5.
+ - Included the complete original 1.0.0 release archive, unchanged, with disk
+   translation patches, manuals and extras. Translate Japanese disks with
+   those patches, then convert directly to ROM 0.5 with the new RCD.
+ - For emulator play, use Max Iwamoto's openMSX build from GitHub for FlashROM
+   save persistence across compatible ROM updates and convenient mouse
+   capture. Translation 1.0.7 uses FM or MIDI. The separate recompiled
+   Illusion City NG project supports Makoto music.
+
+FM music streaming remains research and is not included in this release.
+The existing soundtrack and original FM/MIDI player are retained.
+
+RECOMMENDED OPENMSX BUILD
+For emulator play, use Max Iwamoto's openMSX build on GitHub:
+https://github.com/maxiwamoto/openMSX/releases/tag/rom-dev-2026.10.28
+
+Download openmsx-rom-dev-2026.10.28-windows-x64.zip from Assets. This is our
+unofficial Windows x64 build based on openMSX 22.0. Extract the complete
+package, including share and the DLLs, into C:\Program Files\openMSX for the
+supplied game launchers. Provide your own machine system ROMs and FM-PAC ROM.
+
+This build improves in-game FlashROM saves: it preserves modified Flash
+sectors while loading untouched sectors from the current ROM. This makes
+compatible ROM updates easier without discarding your saved games. Select
+ASCII16-X; our game launchers already do this. Keep backups: older full-chip
+saves can still mask updated ROM data, and save formats must be compatible.
+
+It also adds convenient mouse capture and Makoto / YM2608 support. With an
+MSX mouse connected in the Input menu, click the display to capture it; the
+first click only captures. Middle-click releases the mouse.
+
+Translation 1.0.7 uses FM or MIDI. Makoto playback is available in the
+separate recompiled Illusion City NG project.
+Back up your emulator profile before upgrading. Older emulator builds cannot
+read this fork's new .flash format, so keep their profiles separate.
+
+
+
+                                                                           STORY
+--------------------------------------------------------------------------------
+You can read the two prologue stories in the Databook (PDF).
+
+
+
+                                                                        FEATURES
+--------------------------------------------------------------------------------
+
+ [ General ]
+
+ - Full translation of all the texts on all 8 disks (Intro, Main Game, and
+   End Demo/Credits).
+ - Translated an alternative version of Illusion City where a few scripts and
+   map data are different from the most common version (Disk 2 and Disk 8).
+ - Translation of the manual for backstory, more details, and better
+   translations of items, weapons, magics, etc.
+ - Decompiled all 151 Event (EVT) scripts and 4 Scene (SCN) scripts with the
+   ability to compile them back into the game (later one EVT script was removed
+   as a redundant and 4 SCN made into one).
+ - Discovered and fixed duplicate scripts and unused scripts in the game.
+ - Recreated in-game compressor to be able to alter GFX and data and compress it
+   back into the game.
+ - Created new special dual compression for the script files in order to fit
+   them in the same space or less as the original game. All scripts unpack as
+   they print on the screen.
+ - Translated graphics where it was required.
+ - Dumped scripts from the PC-98, Sharp X68000, and Mega-CD version of the game
+   to enrich MSX texts.
+ - The ROM supports MSX2, MSX2+ and Turbo-R with 256 KB mapper RAM for FM.
+ - MIDI requires at least 512 KB mapper RAM and compatible MIDI hardware.
+   MuPack is supported; Turbo-R FS-A1GT prefers its built-in MSX-MIDI.
+ - Added newer version 1.02 of ARMI.COM from MSX Fan 14 to DISK 1 and translated
+   it. You can play RCP MIDI files with it.
+ - Added a translated version of ARMI.DOC for ARMI.COM 1.02 to DISK 1.
+ - Created 4MB (real size 3.6MB using "AI" optimization) ROM version of the
+   game - almost instant loading speeds, no "change disk" messages plus other
+   improvements.
+ - Added FlashROM save to the ROM version of the game (now supports ASCII16-X
+   mapper, MegaFlashRom SCC+SD, Carnivore 2). Tested on openMSX and real
+   hardware.
+ - Disassembled Fray.DOS and the game initialization routine to improve
+   multi-mapper support and ensure full MuPack compatibility. Code was heavily
+   optimized for size, with many new options and improvements added.
+ - Fixed the issue when MIDI initialization would crash if the data buffer was
+   not empty before loading the data.
+ - Many improvements to the game to remove some small flaws.
+
+
+
+ [ Intro ]
+
+ - Altered texts and graphics appearance to make it better for English texts.
+ - Added space to the "ILLUSION CITY" logo and re-synchronized with the
+   lightning animation.
+ - Added English text to the game logo (similar to the game box art).
+ - Fixed hotel/ skyscraper name GFX from "Horizn" to "Horizon" on the
+   billboard.
+ - Added palette pulsing to the title screen.
+ - Created a variety of fonts for all intro screens.
+ - Added black contour for the texts that overlap pictures.
+ - Moved red image(s) to better position it for wrapping the texts in English.
+
+
+
+ [ Main Game ]
+
+ - Completely rewrote in-game print subroutines with support of a new lowercase
+   variable-width font.
+ - Moved all printing from character-based to pixel-based.
+ - Added the ability to auto-center texts, shift texts, and more.
+ - Added automatic color changing to characters names during text
+   conversations.
+ - Added multi-color texts during battles.
+ - Expanded the post-battle window to display five lines, allowing users to view
+   all text without the need to scroll.
+ - Sped up printing by eliminating the VRAM buffer. Text now prints directly
+   from RAM to screen.
+ - Optimized and improved menu bar code (line drawing) and visual appearance.
+ - Adjusted in-game windows to accommodate bigger English text.
+ - Adjusted dimensions of menus to fit English texts nicely.
+ - Added ability to the game to automatically select window size based on the
+   amount of text to be printed (for menu selection window).
+ - Added ability to store longer names of items/weapons/magic/etc.
+ - Fixed Scene (SCN) script on disks 5/6/7. Added events texts that were
+   missing.
+ - Corrected continuity errors with NPCs on disks 3, 4, and 5. Added new
+   messages to the NPC on disk 2 to address a previously missed event.
+ - Resolved an issue where the NPC on disk 3 displayed a message prematurely.
+ - Included the missing Dasa release message for Yama.
+ - Removed a delayed animation after going back on disk 5.
+ - Fixed a bug related to the Death Mask, preventing players from dying even
+   when
+   the mask was removed and making it impossible to defeat the boss.
+ - Created a new way of displaying magics in menus.
+ - Improved text on menu buttons of the main game screen.
+ - Extended size of the battle menu to fit bigger texts and menu options.
+ - Added current level for each character during battle.
+ - Added a new player status mode where you can see the current player status as
+   "Normal/Confused/etc...".
+ - Made items like Petrify Needle unusable during boss battles to ensure
+   balanced difficulty.
+ - Resolved (removed) the ability to scroll through all Protective Gear and
+   Weapons in the [Weapon & Armour Store].
+ - Re-coded magic menu to have one menu line instead of three. This is done to
+   fit full English magic names.
+ - Added gender-correct messages when he/she cannot use magic.
+ - Translated original in-game [debug menu].
+ - Fixed a major issue where blue "disabled" magics were usable during boss
+   fights.
+ - Fixed major issue with party almost never able to escape. The whole code for
+   it was wrong. Now it works as intended.
+ - Fixed a bug where the cursor could move off-line in the "Select Character"
+   window.
+ - Improved magic usability: the cursor now remains on the same line after
+   casting spells.
+ - Made adjustments to game INT to improve screen split and palette change for
+   portraits.
+ - Found and fixed an issue with player animation in the final boss fight.
+ - Corrected the bullet type for the Thompson submachine gun so it uses the same
+   bullets as in real life.
+ - Fixed a major issue with pre-generated enemy pointers causing multiple
+   problems, including fleeing from a battle.
+ - Re-coded subroutine for escape to work as intended.
+ - Made special code to fit Ensealed Spell Shells in the item list and during
+   battle mode.
+ - Added items that were missing in the game (some located in stores and some in
+   maps). Some of them were present in the manual.
+ - Translated "ELEVATOR" GFX to "LIFT".
+ - Implemented text delay adjustments and other optimizations during battles to
+   enhance readability and playability.
+ - Restored functionality that shop contents are dependent on level.
+ - Fixed a skill level issue that caused characters with a high skill level to
+   almost never hit anymore.
+ - Fixed a bug where a character with a debuf on his agility to become so fast
+   that he can go multiple times before the monster could.
+ - Fixed some continuity errors for some NPCs.
+ - Implemented the unused music (ROM version only).
+ - Improved screen split when in discuss mode or when in an event.
+
+
+
+ [ End Demo | Credits ]
+
+ - Thoroughly overhauled the End Demo and Credits printing subroutines, now
+   supported by three newly introduced fonts.
+ - Re-synchronized the End Demo's English text to harmonize with the
+   animations and music.
+ - Incorporated English text into the game logo, mirroring the aesthetic of the
+   game's box art.
+ - Conducted thorough research on the game's staff to ensure full names are
+   accurately included in the Credits.
+
+
+
+
+                                                ORIGINAL DISK TRANSLATION INPUTS
+--------------------------------------------------------------------------------
+These Japanese disk hashes apply to the original disk IPS patches inside
+original/IC100ENG.ZIP. They are NOT inputs for the 1.0.7 ROM IPS patches.
+For the current ROM patches and input/output hashes, see README.txt.
+
+Original Japanese disk images (SHA-256):
+
+Disk 1: 5CED541B72AC78067B99193537B4BAD45C41F7D36BF674A6ECDED1C9AFD2F100
+
+Disk 2: 0B15D64C3FF77CD478A6095E1C4FC6B09806677056A7894A019FBF0B1DC923B4
+
+Disk 3: CB6FBFD217FAC742591E85B3835A635204C6967191E6F16C985069853A157343
+
+Disk 4: 706E5EF7CD82A4BED07248F5B30F15DF2D6BD30741D657D71AE38BB173BAD848
+
+Disk 5: 1D55A9E933FFC3A2B4BADDCD92B5746ECD8F5145267CA51B1A95AB2566AFDD3D
+
+Disk 6: 5575F2BB1D464EDE3FFBEA25CAE28B191024B834040148F8CE3D783489DD6491
+
+Disk 7: AA93290974EA38E4E8C4CEAE7A116220538DC85DA9DDD3520B1FCF4C468F9DF9
+
+Disk 8: 00483B61F499FE239ADB441E85E814BCCDEBCC67F554A46701BD809CBFBBDF8B
+
+
+Disk 1 with empty saves (use IC100C1S.IPS to remove saves if required):
+
+167657559EB1EFE263B4156FC6925F96C7DBAE7E8B45A03157C7B3922E95E228
+
+
+To save to a User Disk you can use any MSX-formatted 2DD disk. This disk does
+not need to be translated.
+
+If your Disk 1 has saves on it, the SHA-256 value may differ.
+
+
+
+
+                                                          ADDITIONAL INFORMATION
+--------------------------------------------------------------------------------
+* Inventory full, can't take off equipment, can't use items, etc. *
+
+The ROM now explains protected-item discard, unusable items, equipment
+restrictions, a full inventory when removing equipment, and insufficient MP.
+Empty slots and cancelled actions remain silent. If your inventory is full,
+sell or drop an unwanted item; dropped items are lost permanently.
+
+* Shops other than Doc's level based equipment
+
+The game had a mechanic that depending on level equipment was shown. It was
+not fully working, resulting in weird behaviour in the shops while scrolling
+through the inventory. It is fixed for weapon shops and other shops that sell
+offensive or defensive gear. The same shop will sell you different weapons
+depending on your level.
+
+*SPOILERS - Debug Mode*
+
+On the map, hold B (or SHIFT). While holding it, quickly enter:
+Up, Up, Down, Down, Right, Left, Right, Left, then press A or SPACE/RETURN
+(still holding B/SHIFT). The movement pointers in the cursor display must not
+flash during entry.
+
+
+Cheat (PC-98, could not reproduce on MSX):
+Hold KANA + CAPS, then hold GRAPH while someone is down; that character should
+revive (reportedly do not use SHIFT).
+
+
+
+
+                                                                        CONTROLS
+--------------------------------------------------------------------------------
+
+                   F1: Toggle foreground layer on field maps (ROM 0.5).
+                       Experimental; not saved; battles keep all layers.
+
+LEFT, RIGHT, UP, DOWN: Move
+
+          LEFT, RIGHT: When buying or selling in stores, using/ reordering/
+                       dropping items, equipping/ unequipping weapons, and using
+                       items in battle LEFT and RIGHT flips you to the next page
+                       of relevant items or equipment.
+
+             UP, DOWN: When attacking with a weapon that can switch between 1 or
+                       multiple targets, UP selects all possible targets and
+                       DOWN switches back to 1 target. The same goes for magics
+                       that can target 1 or multiple players or enemies.
+
+                Mouse: Full mouse control
+
+              ESC, BS: In-game menu
+
+                SHIFT: Auto-run or cancel an option
+
+                SPACE: Select an option
+
+                 STOP: With mouse connected, switch back to cursor/joystick.
+                       Press again (with mouse in port 2) to resume mouse.
+
+
+
+
+                                                                            MIDI
+--------------------------------------------------------------------------------
+- ON MSX -
+The ROM requires at least 512 KB of mapper RAM for MIDI, including on an
+FS-A1ST with MuPack. MSX2 and MSX2+ support compatible external MIDI
+hardware such as MuPack. FS-A1GT prefers its built-in MSX-MIDI.
+Other interfaces (e.g., MIDI Saurus) are not supported.
+
+
+- Roland SC-88 (or compatible) in CM-64/CM-32 mode -
+1) Connect to your MSX and audio output/headphones.
+2) Hold SELECT, press the Previous Instrument (left arrow) button.
+3) "All" and "Mute" blink. Confirm with "All", cancel with "Mute".
+4) CM-64 mode initializes.
+5) Boot the game and select MIDI music.
+
+
+- MT-32 -
+1) Connect it up to your MSX and to an output device or a pair of headphones.
+2) It should work as is, but some instruments might be missing. Games composed
+   on a CM-32L will work on a revised MT-32 (aka "MT-32 New"), but some sounds
+   may be missing (for instance the lightning effect in the opening demo). A
+   revised MT-32 (aka "MT-32 New") should work fine, but we didn't have one for
+   testing. The original MT-32 (aka "MT-32 Old") should also work but some songs
+   might sound not quite right if played back. Developers were not always aware
+   of different revisions.
+3) Boot the game and select MIDI music.
+
+
+- MT-32 Pi (cost effective way of being able to play on real hardware) -
+1) Place CM-32L ROMs on the Pi (follow its instructions).
+2) Connect it up to your MSX and to an output device or a pair of headphones.
+3) Boot the game and select MIDI music (lightning SFX in intro works too).
+
+
+- MIDI-PAC v1/v2 -
+1) This does not play MIDI files; it translates FM+PSG to MIDI.
+2) Connect it up to your MSX and to an output device or a pair of headphones.
+3) Boot the game and select **FM** music! The FM+PSG music will be turned into
+   MIDI music.
+
+
+- ON EMULATOR (e.g., openMSX) -
+1) Install Munt with CM-32L CONTROL and PCM ROMs.
+2) Set up a Virtual MIDI Driver (using LoopMIDI) on your PC.
+3) Install a MIDI Router (using MIDI-OX). Select your LoopMIDI port under both
+   MIDI Inputs and Outputs. Use MT-32 Synth Emulator in MIDI-OX as an Output.
+4) Set up PCM Sound Emulation (can be done using Roland Sound Canvas VA (need
+   to pay for it) or VirtualMIDISynth with soundfont (free)).
+   Use SC-55 or similar soundfonts. Set the MIDI input to the LoopMIDI port
+   created earlier.
+5) You need to route the MIDI signals from your application to both Munt and
+   your PCM synthesizer: Ensure both Munt and your PCM synthesizer are selected
+   under MIDI Outputs.
+
+The MIDI signals should now be routed through LoopMIDI, split by MIDI-OX, and
+sent to both Munt and your PCM synthesizer.
+
+
+You can download the file with detailed instructions and some files here:
+
+https://drive.google.com/file/d/1_vGX6ghbno-FfaCoq-8nL9cuK5KKIoSF/view
+
+
+
+
+                                                                           FILES
+--------------------------------------------------------------------------------
+ IC107ENG.TXT - This release text, including retained original documentation.
+ README.txt - Quick instructions, requirements and exact input/output hashes.
+ SHA256SUMS.txt / manifest.json - Package checksums and verification details.
+ IC.RCP - Carnivore 2 register preset for the Illusion City ROM.
+ ICCF.RCP - Alternative Carnivore 2 preset for CompactFlash saves.
+ sd/ILCITY.SAV - Empty eight-slot SD save file for the ROM edition.
+ ips/From_ROM_0.3_to_1.0.7.ips - Use with the original ROM 0.3.
+ ips/From_1.0.5_or_1.0.6_to_1.0.7.ips - Use with translation 1.0.5 or 1.0.6.
+ rcd/icrom_0.5.rcd - Convert the eight original English 1.0.0 disks.
+ rcd/rcd_apply.py - The original Python RCD v2.3 application tool.
+ rcd/build_rom.bat - Windows wrapper with strict hash verification.
+
+ run_msx2.bat / run_msx2plus.bat / run_tr.bat - Windows game launchers.
+ openmsx/ - Launcher helper and 256 KB machine configurations.
+ original/IC100ENG.ZIP - Complete original 1.0.0 release, unchanged.
+ See README.txt for installation, ROM placement and save locations.
+
+ The public ZIP distributes the game update as patches. The original archive
+ includes the disk IPS patches, manuals, original RCD tools and extras.
+ Extract it into a separate folder for the disk patching instructions
+ below. Then use this package's rcd/icrom_0.5.rcd to build ROM 0.5.
+
+ ROM 0.5: MSX2/MSX2+/Turbo-R, 256 KB mapper RAM and MSX-MUSIC/FM-PAC.
+ MIDI retains the 512 KB RAM and compatible MIDI hardware requirements.
+ Use ASCII16-X in openMSX for FlashROM saves. Back up saves before updating.
+
+ Required ROM 0.3 SHA-256:
+ 36d91d8857e514d751ffd18e98269d0b875d1b4a787f0341eaba120c37df89a7
+
+ Resulting ROM 0.5 SHA-256:
+ 190676e9811d0ec59e3d25b5796b03fe5f8c406dc4f87cbc9b86f25912508abe
+
+ For the current patch commands, see README.txt. The disk patching and
+ hardware instructions below are retained from the 1.0.0 release.
+
+
+                                                 HOW TO PATCH DISKS (IPS METHOD)
+--------------------------------------------------------------------------------
+Use this if you want to play from floppy or from disk images.
+
+1) Obtain clean dumps of Illusion City disks for MSX Turbo R (DSK). If you own
+   the originals but cannot dump them, clean DSK images may be available
+   online. Always make backups before patching.
+
+
+2) Choose an IPS tool:
+
+   -   On MSX: IPS4MSX.COM
+   -  Windows: Floating IPS (FLIPS), Lunar IPS
+   -    macOS: MultiPatch, UIPS
+   -    Linux: Floating IPS (flips)
+   - Emulator: openMSX supports soft-patching IPS; see openMSX documentation.
+
+
+3) Put the IPS tool, the IC100EN*.IPS files, and your DSK files in one folder.
+
+
+4) Apply each IPS to its matching disk:
+
+   - IC100EN1.IPS -> Disk 1 DSK, ... IC100EN8.IPS -> Disk 8 DSK.
+   - Verify your patched DSKs boot on your setup or emulator.
+
+
+5) If you use a virtual disk loader on MSX, ensure it supports partially file-
+   backed disk images; otherwise, write the images to real 2DD media.
+
+
+Tip: Keep the original (unpatched) DSKs and the patched DSKs in separate folders
+     so you always know which is which.
+
+
+
+                                                     RUNNING DISK IMAGES FROM SD
+--------------------------------------------------------------------------------
+These instructions are for the original English DISK version on Turbo-R,
+using SD-card interfaces such as MegaFlashROM SCC+SD, MMC/SD and gr8net.
+They do not create or flash a ROM, and do not add the ROM 0.5 improvements or
+its MSX2/MSX2+ support to the disk version.
+
+Instructions contributed by Creepy on Discord, 18 September 2025.
+The MMC/SD behavior below is from that report, not a new hardware test.
+
+[ Prepare one combined disk-image file ]
+
+First apply the original English translation patches to all eight disks.
+Keep clean copies, especially if you also plan to use them for RCD conversion:
+saving into a game disk changes its hash and it will no longer match the
+strict RCD input checks.
+
+The examples call the translated disks ICITY1.DSK through ICITY8.DSK. Rename
+working copies accordingly, or substitute your actual filenames. Join them
+in disk order, 1 through 8, to create ILLCITY.DSK.
+
+On Linux (the backslash continues the command onto the next line):
+
+  cat ICITY1.DSK ICITY2.DSK ICITY3.DSK ICITY4.DSK \
+      ICITY5.DSK ICITY6.DSK ICITY7.DSK ICITY8.DSK > ILLCITY.DSK
+
+On MSX-DOS / Nextor, using the CONCAT utility. Join the two printed lines
+below with a space and enter them as one command:
+
+  concat /b ICITY1.DSK + ICITY2.DSK + ICITY3.DSK + ICITY4.DSK + ICITY5.DSK +
+  ICITY6.DSK + ICITY7.DSK + ICITY8.DSK > ILLCITY.DSK
+
+Copy ILLCITY.DSK to the SD card. It contains eight consecutive disk images;
+it is not a single enlarged MSX filesystem or a ROM file.
+
+[ SofaRun ]
+
+Start SofaRun, select ILLCITY.DSK, press ENTER and launch the game.
+
+When the game requests another disk, hold its number key on the MSX keyboard,
+press SPACE while holding that number, then release both keys.
+
+With SofaRun's default read-only game-image settings, it adds a user disk at
+the end. For this eight-disk set, that is disk 9. Select disk 9 when the game
+requests your save disk. Saving to disk 1 does not work in this configuration.
+
+[ SofaRunIt directly, with writable game disks ]
+
+  sri /W ILLCITY.DSK
+
+Disk switching uses the same number-key-and-SPACE sequence described above.
+The /W option makes the game images writable. This command does not append
+an extra user disk, so you can use the game's option to save to disk 1.
+
+[ Sharksym's MMC/SD cartridge ]
+
+Creepy reported that SofaRun hangs when starting this game on Sharksym's
+MMC/SD cartridge. Use the cartridge's own MMCSD.COM utility instead:
+
+  mmcsd ILLCITY.dsk /D2
+
+The /D2 option enables the DOS 2 kernel. The reported setup needs this option
+to avoid a startup crash.
+
+When the game requests another disk:
+
+1) Hold STOP and press SPACE.
+2) Release both keys. The CAPS indicator keeps flashing.
+3) Press the required disk number on the MSX keyboard; loading starts shortly.
+
+
+
+                            HOW TO BUILD THE ROM (RCD -> ROM FROM PATCHED DISKS)
+--------------------------------------------------------------------------------
+Use this if you want the fast-loading 4MB ROM build.
+
+
+[ Prerequisites ]
+
+- Python 3 on your PC (Windows/macOS/Linux).
+- Your 8 **translated** DSK files (patched with the IPS files above).
+- The provided files: icrom_0.5.rcd and rcd_apply.py.
+
+
+[ Steps ]
+
+1) Place icrom_0.5.rcd, rcd_apply.py, and your 8 translated DSKs in the same
+   directory.
+
+
+2) Run one of the commands below. Each is printed on three lines;
+   join its lines with spaces and enter it as one command.
+
+   Windows (or use build_rom.bat with the eight disk filenames):
+
+     py rcd_apply.py icrom_0.5.rcd
+       D1.DSK D2.DSK D3.DSK D4.DSK D5.DSK D6.DSK D7.DSK D8.DSK
+       -o illusion_city_v0.5.rom --strict --delete-on-mismatch
+
+   macOS/Linux:
+
+     python3 rcd_apply.py icrom_0.5.rcd
+       D1.DSK D2.DSK D3.DSK D4.DSK D5.DSK D6.DSK D7.DSK D8.DSK
+       -o illusion_city_v0.5.rom --strict --delete-on-mismatch
+
+
+3) The tool verifies disk hashes (if present in the RCD) and writes the ROM.
+   It prints the ROM's SHA-256 so you can verify integrity later.
+
+
+4) Flash or load the ROM as you prefer:
+
+   - MegaFlashROM SCC+SD: Use OPFXSD on MSX to flash the ROM. You can find
+                          required info here: https://msxcartridgeshop.com
+
+   - Carnivore 2: Use the C2 utilities (e.g., C2MAN) to write/run the ROM.
+                  Use the included IC.RCP with a copy of the patched ROM named
+                  IC.ROM.
+                  Keep both files in the same folder and accept the preset
+                  when C2MAN offers to load it. For an existing entry, load
+                  the top-level IC.RCP into that entry and save its settings.
+                  For CompactFlash saves use ICCF.ROM with ICCF.RCP instead. You
+                  can find out more here: https://github.com/RBSC/Carnivore2
+
+   - ASCII16-X: Flash your ROM using ASCIIXF.COM, press "S" during ROM boot if
+                you need to skip auto-start. More details can be found here:
+                https://www.grauw.nl/projects/ascii-x-flash/
+
+   - Emulator: load the ROM directly (e.g., openMSX, blueMSX). Download from:
+     https://github.com/maxiwamoto/openMSX/releases/tag/rom-dev-2026.10.28
+                bluemsx.msxblue.com/download.html
+
+
+
+Examples:
+
+  For MegaFlashROM SCC+ SD, use OPFXSD IC.ROM /A16 /W.
+Keep the cartridge expanded for SD saves and access to its mapper RAM.
+FM needs 256 KB total mapper RAM; MIDI needs 512 KB.
+
+
+  For ASCII16-X: asciixf /s2 /p ic.rom (if ROM located in slot 2)
+
+
+  For ROM 0.5 in openMSX, explicitly select the ASCII16-X mapper to enable
+  FlashROM saves; the supplied launchers already do this. Standard ASCII16
+  can run the ROM but does not provide FlashROM saving.
+
+
+
+Notes:
+
+- If a strict SHA mismatch is reported, ensure your 8 DSKs are the translated
+  ones and match the version this release targets.
+
+- The RCD format is text; do not edit it. The META line is informational and
+  ignored by rcd_apply.py.
+
+
+
+
+                                                                         CREDITS
+--------------------------------------------------------------------------------
+
+  - Translation Credits -
+
+         232: Translation, research, beta testing, script comparisons, databook
+
+ Max Iwamoto: Reverse engineering, coding, GFX, fonts, redesign, beta testing,
+              tools, final script fixes and polishing
+
+
+
+  - Additional Credits -
+
+      SHADOW: Proofing, beta testing, operations manual
+
+        KROP: Proofing, beta testing
+
+
+
+  - Special Thanks -
+
+     Vampier: Proofing, beta testing, msxtranslations.com website hosting
+
+Manuel Pazos: Beta testing, updating my MFR+SD ASCII16 support, few bug fixes
+
+        BiFi: MuPack testing and proofing
+
+       Grauw: for ASCII16-X and more
+
+openMSX team: For the openMSX emulator and support
+
+        MP83: Proofing databook and improving picture
+
+     ChatGPT: Help with tools creation and more
+
+      Gemini: Help with tools creation and more
+
+
+
+
+                                                                      CONTACT US
+--------------------------------------------------------------------------------
+   If you find any bugs or just want to contact us, please email to
+msx.translations@gmail.com
+
+
+
+
+                                                               LICENSE AGREEMENT
+--------------------------------------------------------------------------------
+
+Illusion City (MSX Turbo R) - English Translation
+License: Personal, Non-Commercial Use Only
+Translation 1.0.7 / ROM 0.5 - package dated 21 November 2026
+
+
+- Scope -
+
+This license applies to the fan-made translation patches, this license text,
+the release notes, and the included helper tools (collectively, the "Patch
+Archive"). It does not grant rights to any original game data, trademarks, or
+other third-party content.
+
+
+
+- Permissions -
+
+You may:
+
+- Apply the patches to your own legally obtained copies of the game and play
+  the result for yourself (personal, non-commercial use).
+
+- Redistribute the original, unmodified Patch Archive for free, provided that:
+  (a) you do not charge money or require registration, and
+  (b) you include this text file and keep the archive contents intact.
+
+
+
+- Prohibitions -
+
+You may not:
+
+- Sell, rent, license for a fee, or otherwise monetize the patches, tools, or
+  any work produced with them (including pre-patched outputs).
+
+- Distribute any ROMs, disk images (DSK), or other copyrighted game data,
+  whether patched or unpatched.
+
+- Distribute pre-patched disks or ROMs, or publish the patched results.
+
+- Bundle the patches with copyrighted game data, or host them behind paywalls,
+  paid links, or ad-link shorteners.
+
+- Use the Patch Archive or its outputs in any commercial product or service.
+
+
+
+- Attribution and Rights -
+
+All copyrights in Illusion City and its assets remain with their respective
+owners. This Patch Archive contains only fan-created translation work and
+supporting tools. No endorsement by the rightsholders is implied. If any
+rightsholder requests removal, we will comply.
+
+
+
+- Warranty Disclaimer -
+
+THE PATCH ARCHIVE IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS
+OR IMPLIED. USE AT YOUR OWN RISK. WE ARE NOT LIABLE FOR ANY DAMAGE, LOSS OF
+DATA, OR OTHER CONSEQUENCES ARISING FROM USE OF THESE FILES.
+
+
+
+- Contact -
+
+Bugs, feedback, or rightsholder inquiries: msx.translations@gmail.com
+
+
+
+
+                                                           PREVIOUS TRANSLATIONS
+--------------------------------------------------------------------------------
+
+                                                           (Japanese to English)
+--------------------------------------------------------------------------------
+01. Ganbare Goemon v0.9.5 - (c) Konami 1987
+02. Yoshida Konzern v0.5.0 and Lubeck v1.0.0 - (c) MSX-MAGAZINE SOFTWARE 1990
+03. Woody Poco v1.0.1 - (c) dB-SOFT 1987
+04. Penguin Wars 2 v1.0 - (c) ASCII 1988
+05. Romancia - Dragon Slayer Jr. MSX2 v1.0.0 - (c) Falcom 1986
+06. Dragon Slayer 4 MSX2 v1.0.0 - (c) Falcom 1987
+07. Romancia - Dragon Slayer Jr. MSX1 v0.7.0 - (c) Falcom 1986
+08. Welcome to Heaven v1.0.2 - (c) Taito 1987
+09. Malaya's Treasure v1.0.0 - (c) Pony Canyon 1989
+10. Ashguine Story 2: Citadel in the Void v1.0.0 - (c) T&E Soft 1987
+11. Firebird v1.0.0 - (c) Konami 1987
+12. Gladius v1.0.0 - (c) MP 1992
+13. Turtlemania demo MSX2+ version v1.0.0 - (c) Agnes Muller 1992
+14. Shot to Another World v1.0.0 - (c) Doku
+15. ParaDream v1.0.0 - (c) RAC House 1992
+16. Mr. Ghost v1.0.0 - (c) System Sacom 1989
+17. Sorcerer Lulba v1.0.0 - (c) Compile 1988
+18. Puyo Puyo v1.0.0 - (c) Compile 1990
+19. Maze v1.0.0 - (c) Compile 1988
+20. Super Shang Hai Dragon's Eye v1.0.0 - (c) Hot B 1991
+21. Turbo Booster v1.0.0 - (c) Kyoto Media 1990
+22. Nyan Puzzle v1.0.0 - (c) Compile 1990
+23. Yoshida Koumuten v1.0.0 - (c) ASCII 1988
+24. Yoshida Koumuten Data Library Vol.1 - (c) ASCII 1988
+25. Yoshida Koumuten Data Library Vol.2 - (c) ASCII 1988
+26. Saladerman - (c) 1988
+27. Final Potential - (c) ASCII 1990
+28. Daisenryaku - (c) Microcabin 1986
+29. Daisenryaku Map Selection - (c) Microcabin 1986
+30. Anti-Life Trooper Androgynous a.k.a. Hanseimei Senki Andorogynus v1.0.0
+31. Tako and Ika 3 - (Octopus and Squids 3)
+32. Vilzam - (c) Yuichi Toyama 1985
+33. Action RPG Construction Tool Dante 2
+34. Seed of the Dragon (Dragon's Descendant) v1.0.0 - (c) 1990 Riverhill Soft
+
+
+- Soon to be released -
+
+XX. Mashou Denki La Valeur - (c) Kogado Studio 1990
+
+
+
+                                                           (Japanese to Spanish)
+--------------------------------------------------------------------------------
+01. Romancia - Dragon Slayer Jr. MSX1 v0.7.0 - (c) Falcom 1986
+
+
+
+                                                              (Dutch to English)
+--------------------------------------------------------------------------------
+01. Tempo Typing MSX1 v1.0.0 - (c) Radar Soft 1986
+02. MT Base - (c) Micro Technology 1985
+03. Brisk - (c) Triple Soft 1993
+
+--------------------------------------------------------------------------------

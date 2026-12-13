@@ -1,0 +1,39 @@
+## title:                   Xak: The Art of Visual Stage (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/2347/
+## released_by:             Delta Soft
+## platform:                MSX
+## downloads:               1533
+## last_modified:           25 May 2015
+## score:                   0/1
+## credits:                 []
+## game_date:               1989
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Micro Cabin
+## release_date:            29 April 2002
+## status:                  Fully Playable
+## translation_desc:        Here is a full English translation of XAK - The Art of Visual Stage released to the public by Delta Soft.
+
+------------------------------------------
+######## description ########
+Well seeing as how I couldn’t leave the first town, I’m not exactly sure what type of game this is. It’s an RPG-type adventurey thing, and if what (wraith) says is any indication, it’s an action RPG like Zelda or something. So there you go.
+
+
+######## rom_info ########
+	* Xak - The Art of Visual Stage (1989)(Micro Cabin)(jp)(Disk 1 of 3)(Opening Disk).dsk
+	* CRC32: 32F044B3
+	* MD5: BC1CD40D59F11D69CB2C55A1CC55B598
+	* SHA-1: 3B491035B2B85C6619D1133F0C31E9A973EA8C1E
+	* SHA-256: 8183C29D40E30665852F86F81FB8D3C293A766D4FC1E73FE968D1519252173A7
+	* Xak - The Art of Visual Stage (1989)(Micro Cabin)(jp)(Disk 2 of 3)(Game Disk 1).dsk
+	* CRC32: 1AB66C77
+	* MD5: B5C0E183409E57565ED7D982CD81D989
+	* SHA-1: FFB30C79DBDFB344E76FA4A13C59A667F0342CCD
+	* SHA-256: E5CF0D9880F825D34596F011D9AB608E1841B78A77A18A603019B0D35FAB46D0
+	* Xak - The Art of Visual Stage (1989)(Micro Cabin)(jp)(Disk 3 of 3)(Game Disk 2).dsk
+	* CRC32: 94E02E04
+	* MD5: 3FE8D98EE3258EE3EEB125A16B9FB615
+	* SHA-1: 86179A4F22B6E792637E281CE17650429E2C4465
+	* SHA-256: 5137C3DA24B105912538F721C03FAC45E0B4974FE20FDCB9085609DB7E03C57E

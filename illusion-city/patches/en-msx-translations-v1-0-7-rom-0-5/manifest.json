@@ -1,0 +1,106 @@
+{
+  "translation_version": "1.0.7",
+  "rom_version": "0.5",
+  "status": "Ready for release",
+  "release_date": "2026-11-18",
+  "rom_build_date": "2026-11-20",
+  "baseline_rom_sha256": "36d91d8857e514d751ffd18e98269d0b875d1b4a787f0341eaba120c37df89a7",
+  "previous_rom_sha256": "0ae6d6271f972baa79dbd1df1a767a58f321b2564f1fc1887392fc90b0b9e849",
+  "rom_sha256": "190676e9811d0ec59e3d25b5796b03fe5f8c406dc4f87cbc9b86f25912508abe",
+  "english_disk_sha256": [
+    "2ff7136bb3b279e66d918bcf35f02400141c9ffe1332b8d99b66493d0f9a8f15",
+    "5af61eb167d39d157ffdaeecec2e376bd0fc1b79fe8c0ac646b8a5c80c81fe6a",
+    "562332ae762997ea3e7ddc74ca7de65101d5d26f527deb802fdfe8e7ec7ae705",
+    "e338a0e641f5c368a9129961583c85dd1c0e4cb1a29ac76dc84ab820441db17d",
+    "e43ddc4bb29904212427a4686297246387594a39aaa339f925de044cc6225e58",
+    "e769e748a3f3783938468c3c7ea5a938de11cfbdf02651bc4d2428d075a057a0",
+    "fa23a425d5112f136ea9e2b0244479c7e910de409ab91cd2c3342de89e3356d2",
+    "98ad9620132be886f811f15d6b039dc5da515fda6ee3e1f78d592ffe830de6e3"
+  ],
+  "original_release_sha256": "0076fd5d31cf50913870f7a00d3336014f1610778e318f238c950d14480e2415",
+  "package_updated_date": "2026-11-21",
+  "verification": {
+    "ips_round_trip": true,
+    "previous_release_ips_round_trip": true,
+    "rcd_strict_round_trip": true,
+    "same_output_bytes": true,
+    "rom_size": 4194304,
+    "original_archive_integrity": true,
+    "original_disk_patches_match_reference": true,
+    "original_rcd_reproduces_baseline": true
+  },
+  "files": {
+    "IC107ENG.TXT": {
+      "bytes": 51825,
+      "sha256": "af10d232a7e41534432a8aaeb18f7cba86d5c47559ce2fd1f48ad4d4e945e347"
+    },
+    "README.txt": {
+      "bytes": 18778,
+      "sha256": "fe5ea6f22a5ef52de611b5961fb243c2d942c990ef39deda464dbcc83be4276f"
+    },
+    "IC.RCP": {
+      "bytes": 30,
+      "sha256": "0984667fa7f3aee8f936cad08fc6c071996af0472d877f733565b236c89dba44"
+    },
+    "ICCF.RCP": {
+      "bytes": 30,
+      "sha256": "66f3eabe6815a5af3755c6785b28161e57d2c16ef2164d3e061470537588cfec"
+    },
+    "original/IC100ENG.ZIP": {
+      "bytes": 84604913,
+      "sha256": "0076fd5d31cf50913870f7a00d3336014f1610778e318f238c950d14480e2415"
+    },
+    "sd/ILCITY.SAV": {
+      "bytes": 25088,
+      "sha256": "d3f3dd75b6b0b715ffa22bb51d2f06821ec79e4b24591bd54abe23f1ff68f8fb"
+    },
+    "sd/Petit-FatFs-LICENSE.txt": {
+      "bytes": 2022,
+      "sha256": "7538c261353f80102d0a5f66f220b844fa173438774597a96a92a996bd9b9b68"
+    },
+    "ips/From_ROM_0.3_to_1.0.7.ips": {
+      "bytes": 142115,
+      "sha256": "beea7270f5d7b6831854866275207dcc03967351a945b5e78c2895b806b8c453"
+    },
+    "ips/From_1.0.5_or_1.0.6_to_1.0.7.ips": {
+      "bytes": 39327,
+      "sha256": "f0ee77f0f47fdef0eeb58b3f7b9843a8662a1597c601cccf422dae004dbb52df"
+    },
+    "rcd/icrom_0.5.rcd": {
+      "bytes": 207735,
+      "sha256": "159e4684193b3021ef04f9f07a3e1bcf866308aee0cbd5ee5f3b52ac85b4329c"
+    },
+    "rcd/rcd_apply.py": {
+      "bytes": 6932,
+      "sha256": "a07fe7be62dba8282325e87d619414b1533386641e74fc27212c80316a04b022"
+    },
+    "rcd/build_rom.bat": {
+      "bytes": 603,
+      "sha256": "1c2dac6bf7ce315cd400aeda6771f417a803d6e6bb2f18458e1ddd66e900b8c4"
+    },
+    "openmsx/launch.bat": {
+      "bytes": 2039,
+      "sha256": "2cde474df11c6bd8ded8750d22b420179041048c59db90296a8a02f2709204f7"
+    },
+    "openmsx/machines/IC_MSX2_FM_256.xml": {
+      "bytes": 4054,
+      "sha256": "3b8fc3af05c2389a8d0e03f7a116d957a2f29850df0944c64073aba3d19b6783"
+    },
+    "openmsx/machines/IC_MSX2PLUS_FM_256.xml": {
+      "bytes": 7509,
+      "sha256": "7ec0ae8d054221b02c5a8dc6174a957d6a132d981b9f49acfc6c80ebce19e7ce"
+    },
+    "run_msx2.bat": {
+      "bytes": 173,
+      "sha256": "48cc2a7dbd7b16901d2ce7f8c8d1015c00c09a74109af13369c1e60c5f2975ee"
+    },
+    "run_msx2plus.bat": {
+      "bytes": 166,
+      "sha256": "744497b63d9be2c45de740715e0d86648986158996e4a2a1c4c0834998c0997a"
+    },
+    "run_tr.bat": {
+      "bytes": 165,
+      "sha256": "ba48e5b2493737697e2b2e659fe3caefd803bec0b7390f6e117709b96f0d0e2e"
+    }
+  }
+}

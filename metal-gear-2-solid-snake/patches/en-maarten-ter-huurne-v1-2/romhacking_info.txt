@@ -1,0 +1,32 @@
+## title:                   Metal Gear 2: Solid Snake
+## rhdn_link:               http://www.romhacking.net/translations/80/
+## released_by:             Maarten ter Huurne
+## platform:                MSX
+## downloads:               19184
+## last_modified:           26 September 2013
+## score:                   0/0
+## credits:                 ['Maarten ter Huurne', 'Takamichi Suzukawa']
+## game_date:               20 July 1990
+## genre:                   Action Adventure
+## language:                English
+## patch_ver:               1.2
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            11 May 1997
+## status:                  Fully Playable
+## translation_desc:        This was first released as a completely translated ROM image, which the Whirlpool took and made into an IPS patch, to be used on the original Japanese ROM, for all you law-abiding folk. Romhacking.net is hosting this patch with the exclusive permission of the Whirlpool.
+This patch, by the way, will only work for the ROM version of the game. You may see it floating around as a disk image; sadly, Metal Gear 2 was never released on disk format, and these disk images are merely a hacked rom image formatted to run on a disk. If possible, the translators recommend you use the ROM image to play this game. You may see a version 1.21 on the site, but don’t be fooled; it’s only to correct an issue with the disk version.
+On to business! The game is fully translated, so have fun! You WILL need the manual at some point; in the event that you do not have the complete game lying around in your room somewhere, you can check the included readme, since it describes how to run the game in some emulators (and a real MSX), the controls, and some other stuff. There’s a full translated manual available on both sites as well.
+
+------------------------------------------
+######## description ########
+Metal Gear 2: Solid Snake is an action adventure game for the MSX2.
+Dr. Kio Marv creates OILIX, a new microorganism that can refine crude petroleum into a much more purified form, thus effectively ending the world’s energy crisis. On the way to the U.S. for a conference though, Marv and all his data on OILIX were taken to Zanzibar Land, a military state in central Asia. Solid Snake is called back out of retirement to rescue Marv and retrieve all the stolen data. Dropped off right outside the main complex, and armed with nothing more than a pack of smokes, Snake has to infiltrate Zanzibar Land and, you know, kill a bunch of mercenaries and stuff.
+
+
+######## rom_info ########
+	* Metal Gear 2 - Solid Snake (Japan).rom - NOINTRO
+	* CRC32: 18B1F34B
+	* MD5: 9F50D92D35E19D5DE37D75A36A410588
+	* SHA-1: AF567EA6E27912D6D5BF1C8E9BC18E9B393FD1AB
+	* SHA-256: 43B7FAB533ABEB87313919EC1FC7BC732D7B0EBFACEDE1E4F89D8295160384F2

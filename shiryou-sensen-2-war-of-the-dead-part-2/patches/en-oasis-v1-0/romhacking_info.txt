@@ -1,0 +1,36 @@
+## title:                   Shiryou Sensen 2: War of the Dead Part 2 (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/2284/
+## released_by:             Oasis
+## platform:                MSX
+## downloads:               1057
+## last_modified:           07 October 2014
+## score:                   0/0
+## credits:                 []
+## game_date:               1988
+## genre:                   Action Adventure
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Victor Interactive
+## release_date:            01 January 1997
+## status:                  Fully Playable
+## translation_desc:        Here is a full English translation of War of the Dead Part 2 also known as Shiryou Sensen 2 for the MSX. Included are patches for both Disk 1 & Disk 2.
+
+------------------------------------------
+######## description ########
+Shiryou Sensen 2: War of the Dead Part 2 is an action adventure game for the MSX2.
+
+
+######## rom_info ########
+	* Disk 1:
+	* War Of The Dead II (1990)(Fun Factory)(Jp)(Disk 1 of 2).dsk
+	* CRC32: DBE8BEA8
+	* MD5: 2D9B4345DC6E536D33786B3110B21C14
+	* SHA-1: B7A7C25DAD0F3A3F5FD4E3499B91C5156EE60FD8
+	* SHA-256: 61B7E0EF4691DB5113A81DD56CBC1ADCF6056F53C51E512FD6FFB5B860F78FCD
+	* Disk 2:
+	* War Of The Dead II (1990)(Fun Factory)(Jp)(Disk 2 of 2).dsk
+	* CRC32: 84628411
+	* MD5: 9D28564DABC83BD16C8EA5F2A1F3C7AA
+	* SHA-1: 28B5BE7124FD6B0223136BCFACB2FAC1B9E1F6E4
+	* SHA-256: 93933502489751BA79D0FDA5DE1F8DD997C7A3B3546F890AD2457B741E19378F

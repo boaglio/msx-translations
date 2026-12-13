@@ -1,0 +1,30 @@
+## title:                   Nyorols
+## rhdn_link:               http://www.romhacking.net/translations/840/
+## released_by:             PentarouZero
+## platform:                MSX
+## downloads:               446
+## last_modified:           08 January 2016
+## score:                   0/0
+## credits:                 ['PentarouZero']
+## game_date:               1983
+## genre:                   Action
+## language:                English
+## patch_ver:               1.00
+## patching_info:           No Special Requirements
+## published_by:            MIA
+## release_date:            02 October 2004
+## status:                  Fully Playable
+## translation_desc:        Pentarouzero’s translation is better than the game itself, although that’s admittedly not a difficult feat for him to have accomplished.
+
+------------------------------------------
+######## description ########
+Nyorols… sucks. No offense to Pentarouzero or anything, but it does. I wandered around, I scored zero points, I died. It sounds worse than an Atari 2600 title, looks like something somebody sneezed up, and controls like an old lady.
+…and those are its BEST qualities. Don’t play it unless you’re morbidly curious.
+
+
+######## rom_info ########
+	* Nyorols (Japan).rom - NOINTRO
+	* CRC32: 6D81D863
+	* MD5: E83E8D43C8CA5E6FEC21996D47A619ED
+	* SHA-1: 98E33DCA445850CDF24F09050756C3B75202AC13
+	* SHA-256: CB65C95DE8D609CD885F297FD3068959F07EA2C5DF18B9E3825E19E39A20DBBB

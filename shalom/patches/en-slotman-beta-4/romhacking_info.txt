@@ -1,0 +1,37 @@
+## title:                   Shalom: Knightmare III
+## rhdn_link:               http://www.romhacking.net/translations/2289/
+## released_by:             SLotman
+## platform:                MSX
+## downloads:               1253
+## last_modified:           24 September 2017
+## score:                   0/0
+## credits:                 ['SLotman', 'Ricardo Bittencourt', 'Inah Matsuura', 'Reinaldo Quaresma', 'Noriko Shindo', 'Alex Sato', 'Cyberknight', 'Takamichi Suzukawa', 'Kyoko Koizumi', 'Marcos Kawata', 'Rebecca Alene Warner']
+## game_date:               1987
+## genre:                   Role Playing
+## language:                English
+## patch_ver:               Beta 4
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            12 December 2003
+## status:                  Fully Playable
+## translation_desc:        The one who breaks the seal will be trapped by Gog’s curse.
+This box should not be opened…
+SHALOM
+Hebrew.
+The correct pronounce is “shã-’lOm”.
+Among the Jewish, it’s a traditional word of goodbye, meaning peace.
+It used to mean “That the peace rules and God be with you”.
+The main goal of the game is to find an exit from the Greek Realm back to your own world.
+This is a 98% translation of the MSX title Shalom: Knightmare III.
+
+------------------------------------------
+######## description ########
+Knightmare III: Shalom is a role playing game for the MSX.
+
+
+######## rom_info ########
+	* Knightmare III - Shalom (1987)(Konami)(Jp)[RC-754].ROM
+	* CRC32: CF60FA7D
+	* MD5: 355F48B2A181880E60314F69752F9084
+	* SHA-1: 25F5ADECA8A2DDB754D25EB18CFF0D84E5B003BC
+	* SHA-256: 658AD7EF812EB15B09D76BC413DDF2956A2361C7E534FFCB915CFAAFBF7E2A4A

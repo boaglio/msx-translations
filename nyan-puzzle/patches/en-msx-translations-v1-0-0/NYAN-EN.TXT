@@ -1,0 +1,61 @@
+Nyan P. - Nyan Puzzle
+
+Meow Puzzle
+
+
+Compile  1990 - English translation
+---------------------------------
+
+For MSX2 with 128 KB VRAM or later generations.
+
+
+List of changes:
+
+- Full translation and optimization of all texts in the game.
+- Translation of title screen and creation of an alternate title screen.
+- Editor element placement for optimizing text display
+
+
+Optional:
+
+- Alternate title screen in case you want the game to be called Meow Puzzle.
+
+
+Files:
+
+NYAN-EN.IPS - Japanese to English translation patch for the MSX2 version of
+              Nyan Puzzle. The translation should not affect how far the 
+              game has been finished. And it should not affect any user 
+              generated levels that are on the disk. But just to be sure
+	      use the patch on a backup of your game. 
+
+NYAN-EN.TXT - This text file.
+
+
+Optional files:
+
+MEOW-EN.IPS - Alternate title screen, which turns the game title into Meow
+              Puzzle. If you want to use it, use it after NYAN-EN.IPS 
+
+
+Credits:
+
+232: Translation, Graphics
+BiFi: Coding, Graphics
+Max Iwamoto: Website
+MP83: Graphics advice
+
+
+Contact:
+
+Even though great care was taken creating these patches, we are only human and
+errors or bugs might have slipped in. If you experience problems, contact us.
+
+email: bifi@msxnet.org
+  IRC: #msxdev @ Rizon network (http://msxbanzai.tni.nl/dev/#msxdev)
+
+
+Disclaimer:
+
+Use of these patches are at your own risk. We can't be held responsible for
+any damages to files, directly nor indirectly.

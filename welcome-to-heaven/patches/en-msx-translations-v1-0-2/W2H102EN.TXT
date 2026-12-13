@@ -1,0 +1,278 @@
+
+
+
+     @@     @@  @@@@@@@@ @@         @@@@@@@@  @@@@@@@   @@   @@   @@@@@@@@
+     @@     @@ @@@@@@@@@ @@        @@@@@@@@@ @@@@@@@@@ @@@@ @@@@ @@@@@@@@@
+     @@     @@ @@        @@        @@        @@     @@ @@ @@@ @@ @@
+     @@     @@ @@        @@        @@        @@     @@ @@  @  @@ @@
+     @@     @@ @@@@@@@   @@        @@        @@     @@ @@     @@ @@@@@@@
+     @@     @@ @@@@@@@   @@        @@        @@     @@ @@     @@ @@@@@@@
+     @@  @  @@ @@        @@        @@        @@     @@ @@     @@ @@
+     @@ @@@ @@ @@        @@        @@        @@     @@ @@     @@ @@
+     @@@@ @@@@ @@@@@@@@@ @@@@@@@@@ @@@@@@@@@ @@@@@@@@@ @@     @@ @@@@@@@@@
+      @@   @@   @@@@@@@@  @@@@@@@@  @@@@@@@@  @@@@@@@  @@     @@  @@@@@@@@
+
+                                   @@@@ @@@@
+                                    @@  @  @
+                                    @@  @  @
+                                    @@  @@@@
+
+          @@     @@  @@@@@@@@    @@@    @@     @@  @@@@@@@@  @@    @@
+          @@     @@ @@@@@@@@@   @@@@@   @@     @@ @@@@@@@@@ @@@@   @@
+          @@     @@ @@         @@   @@  @@     @@ @@        @@ @@  @@
+          @@     @@ @@        @@     @@ @@     @@ @@        @@  @@ @@
+          @@@@@@@@@ @@@@@@@   @@     @@ @@     @@ @@@@@@@   @@   @@@@
+          @@@@@@@@@ @@@@@@@   @@     @@ @@     @@ @@@@@@@   @@    @@@
+          @@     @@ @@        @@@@@@@@@ @@     @@ @@        @@     @@
+          @@     @@ @@        @@@@@@@@@  @@   @@  @@        @@     @@
+          @@     @@ @@@@@@@@@ @@     @@   @@@@@   @@@@@@@@@ @@     @@
+          @@     @@  @@@@@@@@ @@     @@    @@@     @@@@@@@@ @@     @@
+
+                              - Tengoku Yoitoko -
+
+
+                                 TMS-03 (MSX2)
+
+                            Copyright (c) Taito 1987
+
+
+          Japanese to English translation for MSX2 by MSX Translations
+
+                                 version 1.0.2
+
+                             Released  17.OCT.2010
+
+
+
+							         VERSION HISTORY
+--------------------------------------------------------------------------------
+   1.0.2 - Turbo mode now automatically activated if computer supports it. Minor
+           changes to the English version of the title screen. Fixed title
+           screen bug. Fixed bug when you switch languages when Sakichi
+           dies.
+
+   1.0.1 - Fixed text error.
+
+   1.0.0 - First Public release.
+
+
+
+								    SPECIAL NOTE
+--------------------------------------------------------------------------------
+   This patch is for the MSX2 game Tengoku Yoitoko (Welcome to Heaven) which is
+commonly known as 'Heaven' or 'Paradise'.
+
+
+
+									FEATURES
+--------------------------------------------------------------------------------
+ - Full translation of all the texts in the game.
+ - Completely recoded print subroutine with support of new lowercase variable
+   height/ width font.
+ - Bigger text window to accommodate the larger English texts.
+ - The game is now bilingual. It starts in English mode by default. If you hold
+   HOME during the boot sequence the game will revert to Japanese. By pressing
+   HOME key in the actual game you can switch from English to Japanese texts
+   and vice versa. If there already is text on screen, it will be instantly
+   changed to the other language.
+ - New intro screen and translation of some sprites, which featured some
+   Japanese texts.
+ - Added a feature to enable or disable the turbo mode on Panasonic FS A1 FX/WX/
+   WSX, Turbo-R ST/GT, and CIEL Expert 3 (MSX 2.0 Turbo/MSX 2+ Turbo) computers.
+   Enabled by default if computer supports turbo mode.
+ - Added a feature to start game in NTSC mode on PAL computers (hold key "6"
+   before the intro screen appears).
+ - New pincer icon, because in original game it looked like a wrench.
+ - Fixed a bug so you can now only get the Wings once.
+ - Reactivated a message that was in the game, but couldn't be triggered in the
+   game. Available in both English and Japanese mode.
+ - Slightly moved items on the screen to make some space in between them.
+ - Minor improvements to the game to remove some small flaws.
+
+
+
+									CONTROLS
+--------------------------------------------------------------------------------
+          LEFT/ RIGHT: Walk.
+
+		   UP: Enter door.
+
+		 DOWN: Crouch.
+
+		 GRPH: Jump.
+
+	        SPACE: Talk to people, throw halo, erases text in hell levels.
+
+		 STOP: Pause.
+
+		   F1: Give up.
+
+		 HOME: Hold Home while booting to play the game in Japanese. In
+		       game you can press HOME to change language if you so
+		       desire.
+
+		    6: Start game in 60Hz NTSC mode (very useful for PAL
+		       computers). Hold it until the intro screen appears.
+
+	       SELECT: Switch ON/OFF the turbo mode (on all MSX computers
+                       supporting a turbo mode).
+
+
+
+						                           STORY
+--------------------------------------------------------------------------------
+  There was an incident in an apartment in a certain town during the Edo period.
+Sakichi and some other people, who are tenants of the apartment building, were
+in the middle of persuading the landlord somehow to wait for the rent that has
+been piling up. There, a young priest appeared out of nowhere and he says
+calling out to Sakichi from behind the door: "This is the wondrous sake
+introduced by those southern barbarians. When you make your landlord drink this,
+he is going to completely forget something like the rent." Half convinced,
+Sakichi offered the sake that was handed to him to the landlord and said: "Why
+don't you have a nice drink?" The on looking people instantly also wanted to
+drink. Besides Sakichi, who remained distrustful, all drank the sake and went
+to sleep having a great feeling.
+
+  Then, the young priest from before appeared. Sakichi, hiding himself, saw what
+the young priest did. He raised his hands to the chest of a sleeping man and
+took out something resembling a bluish-white flame from the man's throat. He
+swiftly stored it inside a gourd. And like that the souls of the sleeping people
+were taken out one by one and were collected.
+
+  The young priest noticed the surprised Sakichi who saw all this and said: "I'm
+a Death God. I took the souls of all the guys who drank the sake. I will return
+to heaven now, having finished with this month's quota. Well now, goodbye!"
+Sakichi instinctively decides to hang on to the leaving Death God and followed
+him to Heaven. If done clumsily Sakichi himself would become an inhabitant of
+Heaven as well, however he wishes to return to the transient world [i.e. world
+of the living] with the 4 souls that were stolen...
+
+
+
+								      BACKGROUND
+--------------------------------------------------------------------------------
+   Some of the references in the game have to do with concepts from Buddhism
+and/ or Japanese culture. This might be difficult to understand so here is a
+small list of links so you can read up on it if you so desire.
+
+Enma: http://en.wikipedia.org/wiki/Enma
+Water Demon: http://en.wikipedia.org/wiki/Kappa_(folklore)
+Baal: http://en.wikipedia.org/wiki/Baal
+Red and Blue devils: http://en.wikipedia.org/wiki/Oni_(folklore)
+Death God: http://en.wikipedia.org/wiki/Shinigami
+God of Poverty: http://en.wikipedia.org/wiki/Binb%C5%8Dgami
+Hannya: http://en.wikipedia.org/wiki/Hannya
+Hungry Ghost: http://en.wikipedia.org/wiki/Gaki
+River of Three Crossings: http://en.wikipedia.org/wiki/Sanzu_River
+8 Cold Hells: http://en.wikipedia.org/wiki/Naraka_(Buddhism)
+8 Hot Hells: http://en.wikipedia.org/wiki/Naraka_(Buddhism)
+
+
+
+				           CHEATS YOU ENABLE WITH THE +2 TRAINER
+--------------------------------------------------------------------------------
+ 1. Unlimited VITALITY
+ 2. Start with 9999 gold
+
+
+
+									   FILES
+--------------------------------------------------------------------------------
+   W2H102EN.IPS - Japanese to English translation patch for Welcome to Heaven.
+
+   W2H102TR.IPS - +2 Trainer patch. Works for English or Japanese version.
+
+   W2H102EN.TXT - this text file.
+
+
+
+							 HOW TO APPLY THIS PATCH
+--------------------------------------------------------------------------------
+1. This patch is in the IPS format. That means you need to apply it with an IPS
+   patch program. There are many programs to choose from. On a regular MSX you
+   can use IPS4MSX.COM. Lunar IPS or IPS.EXE for instance do the job nicely on
+   PCs. MAC-users can apply the patch with a program like UIPS. But there are
+   many other suitable programs. If you're planning to play the translated
+   version on openMSX you don't need to patch your ROM at all. This emulator
+   supports soft patching. Look in openMSX' documentation on how to use patches
+   in this way.
+
+2. Make a dump of the Japanese Welcome to Heaven for MSX2. If you don't know how
+   to do this or if you don't have the equipment to do it yourself AND own the
+   original cartridge, then you can get one of the ROM files available on
+   the internet. Be sure you use the patch on a clean dump though. Any changes
+   made to the ROM file, like for instance an applied cheat, might result in
+   undesirable side-effects after patching. Make a back up of the dumped ROM
+   file just in case.
+
+3. Place the IPS program, this patch and the ROM of Welcome to Heaven you want
+   to patch in the same directory. Apply the patch to the ROM file.
+
+4. On an MSX2, MSX2+ or Turbo R the game should work with any program you
+   ordinarily load MegaROMs with. Provided that you have enough memory of
+   course. On emulators that don't have auto ROM type detection or when it
+   doesn't seem to work correctly, select the 'ASCII 8' ROM type.
+
+
+
+									 CREDITS
+--------------------------------------------------------------------------------
+
+  Translation credits
+
+   Tsunami    : Translation, game & character research, beta testing
+
+   Max Iwamoto: Coding, graphics, font, redesign, trainer, beta testing
+
+   Vampier    : Proofing, beta testing, YouTube video, some graphics
+
+
+
+								      CONTACT US
+--------------------------------------------------------------------------------
+   If you find any bugs or just want to contact us, please email to
+msx.translations@gmail.com
+
+
+
+							    TERMS AND CONDITIONS
+--------------------------------------------------------------------------------
+  These patches are free for non-commercial use. It is not allowed to
+redistribute a ROM file with either of these translations already applied to it
+or supply the patches together with the game ROMs. The contents of this archive
+should be distributed without any modifications to its contents. If copyright
+holder(s) of Welcome to Heaven should want to contact us, please send us an
+email at msx.translations@gmail.com
+
+
+
+								      DISCLAIMER
+--------------------------------------------------------------------------------
+   Though we took great care creating this translation, there still might be bugs
+or errors in it. If you find anything wrong, let us know.
+
+   Use this patch at your own risk. We cannot be held responsible for any
+damages to files, either directly or indirectly.
+
+
+
+							   PREVIOUS TRANSLATIONS
+--------------------------------------------------------------------------------
+
+							   (Japanese to English)
+--------------------------------------------------------------------------------
+01. Ganbare Goemon v0.9.5 - (c) Konami 1987
+02. Yoshida Konzern v0.5.0 - (c) - MSX-MAGAZINE SOFTWARE 1990
+03. Woody Poco v1.0.1 - (c) dB-SOFT 1987
+04. Penguin Wars 2 v1.0 - (c) ASCII 1988
+05. Romancia - Dragon Slayer Jr. MSX2 v1.0.0 - (c) Falcom 1986
+06. Dragon Slayer 4 MSX2 v1.0.0 - (c) Falcom 1987
+07. Romancia - Dragon Slayer Jr. MSX1 v0.7.0 - (c) Falcom 1986
+
+
+
+				     			   (Japanese to Spanish)
+--------------------------------------------------------------------------------
+01. Romancia - Dragon Slayer Jr. MSX1 v0.7.0 - (c) Falcom 1986
+
+--------------------------------------------------------------------------------

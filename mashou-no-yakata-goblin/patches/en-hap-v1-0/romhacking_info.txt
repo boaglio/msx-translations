@@ -1,0 +1,27 @@
+## title:                   Mashou no Yakata Goblin
+## rhdn_link:               http://www.romhacking.net/translations/1296/
+## released_by:             hap
+## platform:                MSX
+## downloads:               775
+## last_modified:           15 February 2016
+## score:                   0/0
+## credits:                 []
+## game_date:               May 1987
+## genre:                   Action
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Pony Canyon
+## release_date:            19 June 2008
+## status:                  Fully Playable
+## translation_desc:        This patch will translate the Japanese MSX1 action RPG ROM game “Mashou no Yakata - Gabalin” to English.
+To run this game in an emulator, use “Mirrored ROM” mapper type.
+
+------------------------------------------
+######## description ########
+Mashou no Yakata Goblin is an action game for the MSX.
+
+
+######## rom_info ########
+	* Mashou no Yakata Gabalin (1987) (Pony Cannon) (J).rom - GOODMSX
+	* CRC32 D34D74F7

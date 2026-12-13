@@ -1,0 +1,41 @@
+## title:                   Snatcher
+## rhdn_link:               http://www.romhacking.net/translations/661/
+## released_by:             Fudeba Software
+## platform:                MSX
+## downloads:               5096
+## last_modified:           17 September 2020
+## score:                   0/0
+## credits:                 ['Daniel Caetano', 'Takamichi Suzukawa', 'Daniel Caetano', 'Artemio Urbina']
+## game_date:               13 December 1988
+## genre:                   Adventure
+## language:                English
+## patch_ver:               0.6.0
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            22 January 2003
+## status:                  Fully Playable
+## translation_desc:        This translation was originally released as a series of fully translated disk images. However, patches have been created for use with your own Snatcher disks. Make sure your files match the checksums below. If you download the disk images directly from the translation website, there is also a Disk 0 that includes some utilities for copying the game to a MSX local hard drive, in case you hate swapping disks constantly.
+The game is almost fully translated, however there are several typos in the script, as can be seen below. Perhaps an additional go-over would be an idea for the future?
+
+------------------------------------------
+######## description ########
+The Famous Snatcher, brainchild of God himself, Hideo Kojima. The amazing adventure game that Konami chose to deny us again and again, only to release it for the Sega CD, then, again, choosing to deny us again and again. Thanks guys.
+You’re Gillian Seed, a man who has no memory up until three years ago. After extensive training he goes to Neo Kobe (oh, and this is in the future) and becomes a Junker, a guy who goes after Snatchers. Snatchers, by the way, are bio-machines who kill humans and then take their appearance. Pretty creepy, right? You could be walking past Snatchers every day! You could be best friends with a Snatcher, heck, you could be married to one! And where, exactly, did these Snatchers come from, and why are they only in Neo Kobe? These questions need answers, dammit!
+Snatcher is a great adventure game (in the tradition of games like, oh, Shadowgate, or Phantasy Star Adventure) for many reasons. The first is that it isn’t completely stupid. You actually feel like you’re doing things, and making progress, and being a real Junker detective guy. Not, like, put this rune on this staff and walk exactly three steps backwards and an ogre appears that you have to put to sleep with the magical bucket you may or may not have picked up at the very beginning of the game. The world of Snatcher actually makes sense. Another winning quality is its humor. Any game that breaks the fourth wall, makes a fool of its protagonist, and even goes so far as to make fun of itself earns some serious cool points.
+As far as how this one is different, depending on who you talk to, the MSX version of Snatcher is the definitive edition (graphic/sound quality aside). If I remember correctly, this is missing Act 3, which was added on to the Turbo CD version. I dunno, find out for yourself. Play!
+
+
+######## rom_info ########
+	* Snatcher (1988)(Konami)(JP)(Disk 1 of 3)[SCC+].dsk
+	* CRC32: 022A8AB4
+	* MD5: 6E22F60E3819F06B86136ACBB46F7E06
+	* SHA-1: 8D6BD3DB9E6F29A34674672C41C4A676C46EA276
+	* Snatcher (1988)(Konami)(JP)(Disk 2 of 3)[SCC+].dsk
+	* CRC32: 78774781
+	* MD5: 7C79C94EFCDDC0B2266F6EC8A9AFAD60
+	* SHA-1: 0335F305D6622426E5DA70C9AB8D575D7578401C
+	* Snatcher (1988)(Konami)(JP)(Disk 3 of 3)[SCC+].dsk
+	* CRC32: 35E70AC9
+	* MD5: E4F9AC69E4C165B525EAA99191C2B1A3
+	* SHA-1: C653D9AAB4FDDA14AB92490972783F7B9D3CEB1A
+	* Database: MSX MSX2 - Games - [DSK] (TOSEC-v2012-04-15)

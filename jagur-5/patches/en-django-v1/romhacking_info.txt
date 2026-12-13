@@ -1,0 +1,43 @@
+## title:                   Jagur 5
+## rhdn_link:               http://www.romhacking.net/translations/6020/
+## released_by:             Django
+## platform:                MSX
+## downloads:               198
+## last_modified:           28 March 2021
+## score:                   0/0
+## credits:                 ['Django', 'RetroProf']
+## game_date:               1987
+## genre:                   Action Adventure
+## language:                English
+## patch_ver:               1
+## patching_info:           No Special Requirements
+## published_by:            Hudson
+## release_date:            27 March 2021
+## status:                  Fully Playable
+## translation_desc:        JAGUR 5
+Also known as:
+Jagur, Jagur: Golden Triangle
+Developed: Compile
+Year: 1987
+System: MSX1
+This translation was done by renowned computer translator DJANGO, who mainly translates into French, but also English.
+Unfortunately he releases his translations as full ROMs, meaning they never end up on Romhacking.net.
+Lunar IPS was used to make a simple IPS patch to be applied to an unpatched ROM of Jagur 5.
+All credit should go to DJANGO.
+ABOUT THE GAME:
+This is a col little adventure title, reminiscent of Metal Gear on MSX2 and Mercenary Force on Game Boy.
+You start with one guy, collect your squad, get some gear, then roam around East Asia doing side-quests, killing bosses, and buying more gear.
+It is fantastic. Unfortunately the language barrier makes things a bit tricky.
+When you enter a house, push up again to commence dialogue with the person inside.
+Included in this ZIP file is a PDF with instructions and a walkthrough,and an MCF file for cheats.
+Just use Lunar IPS to patch it.
+
+------------------------------------------
+######## description ########
+Jagur 5 is an action adventure game for the MSX.
+
+
+######## rom_info ########
+	* No database match.
+	* File/ROM SHA-1: 842009E0F7D0E977E47BE7A56FE60707F477ED93
+	* File/ROM CRC32: D0C6E2C0

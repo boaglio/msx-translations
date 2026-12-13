@@ -1,0 +1,1 @@
+WAR IN MIDDLE EARTH-------------------An MSX wargame cracked and translatedto english by Eduardo Robsy Petrus.e-mail: eduardo@robsy.netweb   : http://www.robsy.netLoading instructions--------------------Copy all the files to a MSX-DOS formattedfloppy disk, insert it in the disk driveand reboot the MSX computer.

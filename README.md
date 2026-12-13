@@ -1,7 +1,7 @@
 # MSX translations
 
 Fan translations of Japanese MSX games, distributed as **patches only**: no ROMs are included.
-Each game has its own directory with the patch, a script to apply it on Linux/macOS and on
+The translations made here have their own directory with the patch, a script to apply it on Linux/macOS and on
 Windows, the editable translation text and the tools used to build it.
 
 | Game | System | Language | Directory | Guides |
@@ -10,9 +10,127 @@ Windows, the editable translation text and the tools used to build it.
 
 ![Labyrinth in English: Alph and Ralph](labyrinth/screenshots/03-alph-and-ralph.png)
 
+## Collected English translations by other groups
+
+English translation patches by other people, gathered from around the web into one place: 73 games,
+92 patches. Each directory has a `README.md` that credits the authors and links to the page and the
+exact file each patch was downloaded from. The patches themselves are in `patches/en-<author>-<version>/`,
+next to the original readme files. No ROMs or disk images are included.
+
+Sources (retrieved 2026-12-13):
+
+- [MSX Translations](https://msxtranslations.com/): current releases, plus the fixes and legacy patches in its
+  [archive](https://msxtranslations.com/archive.php)
+- [romhacking.net](https://www.romhacking.net/?page=translations&platform=33), through the Internet Archive's
+  [mirror of its files](https://archive.org/details/rhdn-20210914) (snapshot of 2021-09-14). Each entry keeps
+  the romhacking.net page text in `romhacking_info.txt`, with the expected ROM or disk hashes.
+- GitHub: [Final Fantasy](https://github.com/romh-acking/final-fantasy-msx2-en),
+  [Hydefos](https://github.com/bladeba/MSX/tree/master/Translations/Hydefos),
+  [Digital Devil Story: Megami Tensei](https://github.com/Kaisaan/DDS-Translation)
+
+| Game | System | Patches | Directory |
+|---|---|---|---|
+| Aleste | MSX2 | 1 | [`aleste/`](aleste/) |
+| Anti-life Trooper Androgynous (Hanseimei Senki Andorogynus) | MSX2 | 1 | [`anti-life-trooper-androgynous/`](anti-life-trooper-androgynous/) |
+| Ashguine Story 2: Citadel in the Void (AshGuine Story II: Kokuu no Gajou) | MSX2 | 1 | [`ashguine-story-2/`](ashguine-story-2/) |
+| Borfes to 5-jin no Akuma | MSX | 1 | [`borfes-to-5-jin-no-akuma/`](borfes-to-5-jin-no-akuma/) |
+| Brisk | MSX2 | 1 | [`brisk/`](brisk/) |
+| Daisenryaku II: Campaign Version | MSX2 | 1 | [`daisenryaku-2/`](daisenryaku-2/) |
+| Digital Devil Story: Megami Tensei (Telenet) | MSX | 1 | [`megami-tensei/`](megami-tensei/) |
+| Dragon Slayer IV: Drasle Family | MSX2 | 1 | [`dragon-slayer-4/`](dragon-slayer-4/) |
+| Dragon Slayer: The Legend of Heroes | MSX / MSX2 | 2 | [`dragon-slayer-6-legend-of-heroes/`](dragon-slayer-6-legend-of-heroes/) |
+| Feedback | MSX | 1 | [`feedback/`](feedback/) |
+| Final Fantasy | MSX2 | 1 | [`final-fantasy/`](final-fantasy/) |
+| Firebird: The Phoenix Saga (Hi no Tori: Hououhen) | MSX2 | 1 | [`hinotori-firebird/`](hinotori-firebird/) |
+| Fray in Magical Adventure | MSX2 | 2 | [`fray-in-magical-adventure/`](fray-in-magical-adventure/) |
+| Ganbare Goemon! Karakuri Douchuu (Persevere Goemon: A Tricky Journey) | MSX2 | 1 | [`ganbare-goemon/`](ganbare-goemon/) |
+| Gekisou Nyancle | MSX | 1 | [`gekisou-nyancle/`](gekisou-nyancle/) |
+| Gekitotsu Pennant Race 2 | MSX2 | 1 | [`gekitotsu-pennant-race-2/`](gekitotsu-pennant-race-2/) |
+| Golvellius | MSX | 1 | [`golvellius/`](golvellius/) |
+| Great Strategy (Daisenryaku) | MSX2 | 1 | [`daisenryaku/`](daisenryaku/) |
+| Hydefos | MSX2 | 1 | [`hydefos/`](hydefos/) |
+| Illusion City (Gen'ei Toshi) | MSX turbo R / MSX2 / MSX2+ / turbo R | 2 | [`illusion-city/`](illusion-city/) |
+| Jagur 5 | MSX | 1 | [`jagur-5/`](jagur-5/) |
+| King Kong 2: Yomigaeru Densetsu | MSX2 | 1 | [`king-kong-2-yomigaeru-densetsu/`](king-kong-2-yomigaeru-densetsu/) |
+| M36: A Life Planet | MSX | 1 | [`m36-a-life-planet/`](m36-a-life-planet/) |
+| Malaya's Treasure (Malaya no Hihou) | MSX2 | 1 | [`malayas-treasure/`](malayas-treasure/) |
+| Mashou no Yakata Goblin | MSX | 1 | [`mashou-no-yakata-goblin/`](mashou-no-yakata-goblin/) |
+| Maze (Meiro, on Disc Station 2-2) | MSX2 | 1 | [`maze-disc-station-2-2/`](maze-disc-station-2-2/) |
+| Metal Gear | MSX2 | 3 | [`metal-gear/`](metal-gear/) |
+| Metal Gear 2: Solid Snake | MSX | 2 | [`metal-gear-2-solid-snake/`](metal-gear-2-solid-snake/) |
+| Mitsume ga Tooru: The Three-Eyed One Comes Here | MSX | 1 | [`mitsume-ga-tooru-the-three-eyed-one-comes-here/`](mitsume-ga-tooru-the-three-eyed-one-comes-here/) |
+| Mr. Ghost (Yuureikun) | MSX2 | 1 | [`mr-ghost/`](mr-ghost/) |
+| MT-Base | MSX | 1 | [`mt-base/`](mt-base/) |
+| Nyan Puzzle (Nyanpi / Meow Puzzle) | MSX2 | 1 | [`nyan-puzzle/`](nyan-puzzle/) |
+| Nyorols | MSX | 1 | [`nyorols/`](nyorols/) |
+| Otenba Becky no Daibouken | MSX | 1 | [`otenba-becky-no-daibouken/`](otenba-becky-no-daibouken/) |
+| PaRaDream: Parallel Dream (MSX Magazine 1992 Summer) | MSX | 1 | [`paradream/`](paradream/) |
+| Parodius: Tako Saves Earth | MSX | 2 | [`parodius/`](parodius/) |
+| Penguin Wars 2 (Penguin-kun Wars 2) | MSX2 | 1 | [`penguin-wars-2/`](penguin-wars-2/) |
+| Phi (Fai) | MSX | 1 | [`phi/`](phi/) |
+| Princess Maker | MSX | 1 | [`princess-maker/`](princess-maker/) |
+| Puyo Puyo | MSX2 | 1 | [`puyo-puyo/`](puyo-puyo/) |
+| Romancia: Dragon Slayer Jr. | MSX / MSX2 | 2 | [`romancia/`](romancia/) |
+| Rune Master | MSX / MSX2 | 2 | [`rune-master/`](rune-master/) |
+| Rune Master II (Disc Station Deluxe 1) | MSX2 | 1 | [`rune-master-2/`](rune-master-2/) |
+| Rune Master III | MSX2 | 2 | [`rune-master-3/`](rune-master-3/) |
+| SD Snatcher | MSX | 3 | [`sd-snatcher/`](sd-snatcher/) |
+| Seed of the Dragon: Dragon's Descendant | MSX turbo R | 1 | [`seed-of-the-dragon/`](seed-of-the-dragon/) |
+| Shalom: Knightmare III | MSX | 2 | [`shalom/`](shalom/) |
+| Shiryou Sensen 2: War of the Dead Part 2 | MSX2 | 1 | [`shiryou-sensen-2-war-of-the-dead-part-2/`](shiryou-sensen-2-war-of-the-dead-part-2/) |
+| Silviana | MSX2 | 1 | [`silviana/`](silviana/) |
+| Skooter | MSX | 1 | [`skooter/`](skooter/) |
+| Snatcher | MSX | 1 | [`snatcher/`](snatcher/) |
+| Sorcerer Lulba (Madoushi Lulba, on Disc Station 1 disk 2) | MSX2 | 1 | [`sorcerer-lulba/`](sorcerer-lulba/) |
+| Sorcerian | MSX | 1 | [`sorcerian/`](sorcerian/) |
+| Super Shanghai Dragon's Eye | MSX2 | 1 | [`super-shanghai-dragons-eye/`](super-shanghai-dragons-eye/) |
+| Tako to Ika 3 (Octopus and Squids 3) | MSX2 | 1 | [`tako-and-ika-3/`](tako-and-ika-3/) |
+| Tempo Typing (Tempo Typen) | MSX2 | 1 | [`tempo-typing/`](tempo-typing/) |
+| The Witch's Revenge | MSX | 1 | [`the-witchs-revenge/`](the-witchs-revenge/) |
+| Trojka | MSX | 1 | [`trojka/`](trojka/) |
+| Turbo Booster 1.20a | MSX turbo R | 1 | [`turbo-booster/`](turbo-booster/) |
+| Vilzam | MSX2 | 1 | [`vilzam/`](vilzam/) |
+| War in Middle Earth | MSX | 1 | [`war-in-middle-earth/`](war-in-middle-earth/) |
+| Welcome to Heaven (Tengoku Yoitoko) | MSX2 | 1 | [`welcome-to-heaven/`](welcome-to-heaven/) |
+| Woody Poco | MSX2 | 1 | [`woody-poco/`](woody-poco/) |
+| Xak II: Rising of the Redmoon | MSX2 | 2 | [`xak-2/`](xak-2/) |
+| Xak: The Art of Visual Stage | MSX2 | 2 | [`xak/`](xak/) |
+| Xak: The Tower of Gazzel | MSX / MSX2 | 2 | [`xak-the-tower-of-gazzel/`](xak-the-tower-of-gazzel/) |
+| XZR II | MSX2 | 1 | [`xzr-ii/`](xzr-ii/) |
+| Yoshida Builder (Yoshida Koumuten) | MSX2 | 1 | [`yoshida-builder/`](yoshida-builder/) |
+| Yoshida Konzern | MSX2 | 1 | [`yoshida-konzern/`](yoshida-konzern/) |
+| Ys II: Ancient Ys Vanished - The Final Chapter | MSX2 | 2 | [`ys-2/`](ys-2/) |
+| Ys III: Wanderers from Ys | MSX2 | 2 | [`ys-3/`](ys-3/) |
+| Ys: Ancient Ys Vanished Omen | MSX2 | 2 | [`ys/`](ys/) |
+| Zanac EX | MSX2 | 1 | [`zanac-ex/`](zanac-ex/) |
+
 ## Applying a patch
 
-You need your own dump of the original Japanese ROM. The scripts check that it's the exact
+`apply_patch.py` applies any patch in this repository (needs Python 3.8+, nothing else to install).
+It reads IPS, BPS and MIA patches, takes the original ROM or disk image as is or inside a `.zip`,
+writes the result to a new file and never touches the original:
+
+```sh
+python3 apply_patch.py list                      # list the games
+python3 apply_patch.py list ys                   # list the patches of a game
+python3 apply_patch.py ys/patches/en-oasis-v1-0/ys1.ips "Ys (Japan).dsk"
+python3 apply_patch.py ys/patches/en-oasis-v1-0 "Ys (Japan).zip" "Ys (English).dsk"
+```
+
+On Windows, use `py apply_patch.py ...`.
+
+- **Check the input:** when the patch folder has a `romhacking_info.txt`, the script checks the
+  input against the hashes listed there and stops if none match (`--force` applies it anyway).
+  BPS patches carry their own checksums and always refuse the wrong input.
+- **MIA patches** (Multi IPS Archive) patch files inside an MSX disk. The input is the `.dsk`
+  image, or a folder holding the files copied off the disk.
+- **Multi-part patches:** many translations come as one patch per disk, or a main patch plus
+  optional extras (music, bug fixes). Apply each file to the matching disk, following the
+  readme in the patch folder, which also says which dump it expects.
+- **Not supported:** a few releases include `.COM` loaders that run on the MSX itself, and
+  Illusion City ships its own `rcd_apply.py`. Their readmes explain how to use them.
+
+For the translations made here, you need your own dump of the original Japanese ROM. The scripts check that it's the exact
 expected dump (size, MD5, SHA-1) before patching, and check the result afterwards.
 
 - **Linux / macOS:** `./apply_patch.sh "<original rom or zip>" [output.rom]` (needs `python3`)

@@ -1,0 +1,31 @@
+## title:                   Gekitotsu Pennant Race 2 (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/928/
+## released_by:             Victor Martinez
+## platform:                MSX
+## downloads:               557
+## last_modified:           25 October 2014
+## score:                   0/0
+## credits:                 ['Victor Martinez']
+## game_date:               1989
+## genre:                   Sports
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            24 February 2006
+## status:                  Fully Playable
+## translation_desc:        PennantRace2 translated by Victor Martinez. For some reason, the name of the original Japanese Rom is different in the TOSEC (Pennantles II). Anyway, it’s a baseball game from Konami. My knowledge of this sport is rather limited, but I tend to think this takes a rather 
+arcade-oriented approach. Menus and names are translated, some messages during the actual game (”strike” and such) are not, but that shouldn’t matter I guess.
+Note: This patch was made by ROMhacking.net member Starscream as a service to the community.  The original patches were released in disk format only. We do not host ROMs or disk images here.
+
+------------------------------------------
+######## description ########
+Gekitotsu Pennant Race 2 is a baseball game for the MSX2.
+
+
+######## rom_info ########
+	* Gekitotsu Pennant Race 2 (Japan).rom - NOINTRO
+	* CRC32: C44C6330
+	* MD5: AF91306740FF42FFD25F0F75D3E4FCA8
+	* SHA-1: 93B07E3CD5AE2F00B36824A74F83A3EF0D65D0D5
+	* SHA-256: E013DB9EFCE513E993DC8FB77CA08AA486C1284E1DB36C388C01F8426D736461

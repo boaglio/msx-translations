@@ -1,0 +1,53 @@
+Tako and Ika 3
+
+Octo and Squids 3
+
+
+OFUKO 1992 - English translation
+---------------------------------
+
+For MSX2 with 128 KB VRAM or later generations.
+
+
+List of changes:
+
+- Full translation and optimization of all texts in the game.
+- Translation of title screen and title animation
+- Level data translated where applicable
+
+
+Files:
+
+TAKO3ENG.MIA - Japanese to English translation patch for Octo and Squids 3,
+               for the common version online.
+
+TAKO3EN1.MIA - Japanese to English translation patch for Octo and Squids 3,
+               as released on MSX FAN disk 10 (July 1992).
+
+TAKO3EN2.MIA - Japanese to English translation patch for Octo and Squids 3,
+               as released on MSX FAN Super Pro Collection 4.
+
+TAKO3ENG.TXT - This text file.
+
+
+
+Credits:
+
+232: Translation, Graphics
+BiFi: Coding, converting graphics to game
+Max Iwamoto: Website
+
+
+Contact:
+
+Even though great care was taken creating these patches, we are only human and
+errors or bugs might have slipped in. If you experience problems, contact us.
+
+  email: bifi@msxnet.org
+    IRC: #msxdev @ Rizon network (http://msxbanzai.tni.nl/dev/#msxdev)
+Guilded: https://www.guilded.gg/MSX-Translations
+
+Disclaimer:
+
+Use of these patches are at your own risk. We can't be held responsible for
+any damages to files, directly nor indirectly.

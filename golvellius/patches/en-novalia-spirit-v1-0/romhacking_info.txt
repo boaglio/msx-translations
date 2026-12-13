@@ -1,0 +1,29 @@
+## title:                   Golvellius
+## rhdn_link:               http://www.romhacking.net/translations/1266/
+## released_by:             Novalia Spirit
+## platform:                MSX
+## downloads:               1367
+## last_modified:           26 September 2013
+## score:                   0/0
+## credits:                 ['Novalia Spirit', 'BiFi']
+## game_date:               1987
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Compile
+## release_date:            21 April 2008
+## status:                  Fully Playable
+## translation_desc:        Golvellius is an action RPG in the same vein as The Legend of Zelda, with the exception that the dungeons resemble either a side-scroller or a top-down shooter, depending on the area in the game.
+
+------------------------------------------
+######## description ########
+Golvellius is an action role playing game for the MSX.
+
+
+######## rom_info ########
+	* Golvellius (Japan).rom - NOINTRO
+	* CRC32: 5EAC55DF
+	* MD5: AB0FE259831647DA8F6E8DCF24FB0B45
+	* SHA-1: 7A4126934F9E68C34BF00DD3D9A9E753C05EE73F
+	* SHA-256: 73BB01CABD605679FB4D209F0B1F33D3B1568D1370482E77572F8A1D430936A3

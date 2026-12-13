@@ -1,0 +1,30 @@
+## title:                   Ys: Ancient Ys Vanished Omen (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/602/
+## released_by:             Oasis
+## platform:                MSX
+## downloads:               1348
+## last_modified:           10 January 2016
+## score:                   0/0
+## credits:                 []
+## game_date:               10 December 1987
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Falcom
+## release_date:            06 April 1997
+## status:                  Fully Playable
+## translation_desc:        Oasis originally released this game as a translated disk image, so a patch was made by the Whirlpool for legal peace-of-mind purposes. Romhacking.net is hosting this patch with the Whirlpool’s exclusive permission.
+Anyway, while it’s pretty obvious that English is not these guys’ first language, it’s in English, and mostly understandable.
+
+------------------------------------------
+######## description ########
+Ys: Ancient Ys Vanished Omen is an action role playing game for the MSX2.
+
+
+######## rom_info ########
+	* Ancient Ys Vanished Omen (1987)(Falcom)(Jp).dsk
+	* CRC32: 339DD09C
+	* MD5: 47CF4EEEF5CD5841681417ED14EC195B
+	* SHA-1: 39FBA8282B36BA1247AEA586740D30C0EE6123DE
+	* SHA-256: 8D4A3E4CF53EF01C2399ADBAD4720FFA76AE2AC3411929DEF03CDBC8DEE190E8

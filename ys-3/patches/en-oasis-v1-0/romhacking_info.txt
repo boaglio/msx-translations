@@ -1,0 +1,43 @@
+## title:                   Ys III: Wanderers from Ys (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/726/
+## released_by:             Oasis
+## platform:                MSX
+## downloads:               1189
+## last_modified:           25 September 2020
+## score:                   0/0
+## credits:                 []
+## game_date:               1989
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Falcom
+## release_date:            10 April 1997
+## status:                  Fully Playable
+## translation_desc:        Oasis originally released this as a completely translated set of disk images, so the Whirlpool decided to make four IPS patches (one per disk) for a slightly more legal distribution method. Romhacking.net is hosting these patches with the Whirlpool’s exclusive permission.
+Anyways, this is completely finished, with Oasis’s trademark questionable English. For instance, it looks like they decided to leave the apostrophe and the letter Z out of the font. It also seems like they broke the game, at least in emulators; it’ll crash whenever you try to enter the quarry. Just switch to the Japanese data disk and it’ll work fine. Which makes it very difficult to level up anywhere near there, by the way. Cause like, what if you forget to switch disks, and accidentally walk into the quarry? You’re kinda screwed there. So that’s no fun.
+
+------------------------------------------
+######## description ########
+Yep, the unloved bastard child of the Ys series. It’s really not that bad of a game, but it’s just not an Ys game by any means, aside from the fact that Adol is in it. It’s kind of like Zelda II, except Wanderers from Ys is actuallly good. Anyways, the game takes on a side-scrolling perspective, and you have to swing your sword at stuff (which, if you’re not familiar with the Ys series, is actually a pretty big change), and you get your ass kicked a lot. Maybe you have to go around and waste tons and tons of time leveling up, but Falcom could’ve at least given you an easier way to replenish HP. In order to do so (without using any valuable Herb) you have to go outside the cave, and then your health gradually refills while outside. Then you go back inside. Which is pretty goddamn annoying! Okay, it’s really not that bad, but.. well, you’ll find out in a second.
+The MSX version here either has a ton of slowdown, or all my emulators are just whacked. I’ve got to say, though, the tradeoff here is almost worth it, because the graphics are simply marvelous. Lots of colors, parallax scrolling… and a ton of slowdown. Oh well.
+
+
+######## rom_info ########
+	* Ancient Ys Vanished III - Wanderers from Ys (1989)(Falcom)(JP)(Disk 1 of 5)(Game Disk)[a].dsk
+	* CRC32: 0C596DD3
+	* MD5: CBCD7F491F4149FA872B816437C84C12
+	* SHA-1: A61AE8912E21C0FBF7C9A9D558CCDB193B3A6876
+	* Ancient Ys Vanished III - Wanderers from Ys (1989)(Falcom)(JP)(Disk 2 of 5)(Data Disk 1)[a].dsk
+	* CRC32: CAC19864
+	* MD5: 901EAB2692385B0180BCD22BF06814F5
+	* SHA-1: 705BFC372643159820E72476212016FA939C09A1
+	* Ancient Ys Vanished III - Wanderers from Ys (1989)(Falcom)(JP)(Disk 3 of 5)(Data Disk 2)[a].dsk
+	* CRC32: 983C6BFB
+	* MD5: E212F8B896C572AE2A7BA324A11E3E2F
+	* SHA-1: AF195F66D2EA8BC763E911C483C0B8DDBEEB9350
+	* Ancient Ys Vanished III - Wanderers from Ys (1989)(Falcom)(JP)(Disk 4 of 5)(Data Disk 3)[a].dsk
+	* CRC32: 77AEAA09
+	* MD5: F7C0E7404BAAEB49EE65F61F9430CA43
+	* SHA-1: 0827D515A6931197CA13BFD051C7C67ADC76ED0F
+	* Database: MSX MSX2 - Games - [DSK] (TOSEC-v2012-04-15)

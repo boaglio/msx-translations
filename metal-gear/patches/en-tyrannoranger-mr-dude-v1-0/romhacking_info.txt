@@ -1,0 +1,27 @@
+## title:                   Metal Gear (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/5065/
+## released_by:             TyrannoRanger/Mr. Dude
+## platform:                MSX
+## downloads:               1202
+## last_modified:           18 May 2020
+## score:                   0/0
+## credits:                 []
+## game_date:               07 July 1987
+## genre:                   Action
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            11 October 2019
+## status:                  Fully Playable
+## translation_desc:        This is my English translation of the MSX2 version of Metal Gear. Decided to go old-school to make it better than the Engrishy European version of the MSX2 version of Metal Gear that eliminated 69 out of 155 messages. Nothing too fancy or literal. Just simple translations within the limitations.
+
+------------------------------------------
+######## description ########
+The granddaddy of all stealth action games. Metal Gear (this version anyway) is what Hideo Kojima had in mind with the series. The graphics are great in comparison to the NES version, and this has more bosses, a bit more dialogue, and is generally more fun to play.
+
+
+######## rom_info ########
+	* Metal Gear (J).mx2
+	* File/ROM SHA-1: A52021F1B257C7C35D626D5D642134091C45E4F4
+	* File/ROM CRC32: FAFE1303

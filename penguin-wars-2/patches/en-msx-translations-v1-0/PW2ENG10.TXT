@@ -1,0 +1,192 @@
+
+
+
+     @@@@@@@@@   @@@@@@@@@  @@    @@@   @@@@@@@@  @@@   @@@  @@@  @@    @@@
+     @@@@@@@@@@  @@@@@@@@@  @@@   @@@  @@@@@@@@@  @@@   @@@  @@@  @@@   @@@
+     @@@    @@@  @@@        @@@@  @@@  @@@        @@@   @@@  @@@  @@@@  @@@
+     @@@    @@@  @@@        @@@@@ @@@  @@@        @@@   @@@  @@@  @@@@@ @@@
+     @@@@@@@@@@  @@@@@@@@   @@@@@@@@@  @@@  @@@@  @@@   @@@  @@@  @@@@@@@@@
+     @@@@@@@@@   @@@@@@@@   @@@@@@@@@  @@@  @@@@  @@@   @@@  @@@  @@@@@@@@@
+     @@@         @@@        @@@ @@@@@  @@@    @@  @@@   @@@  @@@  @@@ @@@@@
+     @@@         @@@        @@@  @@@@  @@@    @@  @@@   @@@  @@@  @@@  @@@@
+     @@@         @@@@@@@@@  @@@   @@@  @@@@@@@@@  @@@@@@@@@  @@@  @@@   @@@
+     @@@         @@@@@@@@@  @@@    @@   @@@@@@@@   @@@@@@@   @@@  @@@    @@
+
+                                   2222222222
+                                2222222222222222
+                              22222         22222
+                             2222            22222
+                            2222              2222
+                            2222              2222
+                                              2222
+          @@@     @@@     @@@     @@@       @@@@@@@@@@     @@@@@@@@@
+          @@@     @@@     @@@     @@@       @@@@@@@@@@@   @@@@@@@@@@@
+           @@@   @@@@@   @@@     @@@@@     2@@@     @@@   @@@     @@@
+           @@@   @@@@@   @@@     @@@@@    22@@@     @@@   @@@
+            @@@ @@@ @@@ @@@     @@@ @@@  222@@@@@@@@@@    @@@@@@@@@@
+            @@@ @@@ @@@ @@@     @@@ @@@ 2222@@@@@@@@@      @@@@@@@@@@
+             @@@@@   @@@@@     @@@   @@@222 @@@  @@@              @@@
+             @@@@@   @@@@@     @@@@@@@@@22  @@@   @@@     @@@     @@@
+              @@@     @@@     @@@   22@@@   @@@    @@@    @@@@@@@@@@@
+              @@@     @@@     @@@  222@@@   @@@     @@@    @@@@@@@@@
+                                  2222
+                                 2222
+                                2222
+                               2222
+                              2222
+                             222222222222222222222
+                            2222222222222222222222
+
+
+
+                           Copyright (c) ASCII 1988
+
+
+       Japanese to English translation for MSX2 by Tsunami & Max Iwamoto
+
+                                 version 1.0
+
+                             Released 20.DEC.2009
+
+
+
+							     NEW IN THIS VERSION
+--------------------------------------------------------------------------------
+   First public release.
+
+
+
+									FEATURES
+--------------------------------------------------------------------------------
+ - Full translation of all the texts in the game.
+ - New translated intro screen.
+ - Made some small adjustments to the font.
+ - Changed the K banner in the emperor penguin's throne room to an E banner.
+ - Added a feature to enable or disable the R800 mode on MSX Turbo-R computers.
+ - Added a feature to start game in NTSC mode on PAL computers (hold key "6"
+   before the intro screen appears).
+ - Fixed a bug so (internal) MSX-Music is recognised on MSX2+ and Turbo-R
+   computers.
+ - Fixed a bug so you can use the S-RAM of an (FM-)PAC on MSX2+ and Turbo-R
+   computers.
+ - Separate bug fix / corrections patch for the Japanese version of
+   Penguin Wars 2.
+
+
+
+									CONTROLS
+--------------------------------------------------------------------------------
+   CURSOR KEYS: move UP, DOWN, LEFT, RIGHT.
+
+	 SPACE: in menu -> accept option; in game -> throw ball.
+
+    Hold SPACE: if you have ball in hand -> throw ball fast.
+
+ 	    F1: in game -> PAUSE.
+
+	     6: Start game in 60Hz NTSC mode (very useful for PAL computers).
+		Hold it until Penguin Wars 2 logo appears.
+
+	SELECT: Switch ON/OFF the turbo mode (R800 mode).
+
+
+
+									   FILES
+--------------------------------------------------------------------------------
+   PW2ENG10.IPS - Japanese to English translation patch for the MSX2 version of
+		  Penguin Wars 2. If you plan on translating the game you only
+                  need to apply this patch. This patch contains all features.
+
+   PW2BGF10.IPS - bug fix patch for japanese version of Penguin Wars 2. Proper
+   		  recognition of MSX Music / (FM-)PAC S-RAM and some English
+   		  texts that were already in the game are corrected. This patch
+                  is intended for those who want to correct some minor flaws in
+                  the Japanese version, but don't want to translate it.
+
+   PW2ENG10.TXT - this text file.
+
+
+
+							 HOW TO APPLY THIS PATCH
+--------------------------------------------------------------------------------
+1. This patch is in the IPS format. That means you need to apply it with an IPS
+   patch program. There are many programs to choose from. On a regular MSX you
+   can use IPS4MSX.COM. Lunar IPS or IPS.EXE for instance does the job nicely on
+   PCs. MAC-users can apply the patch with a program like UIPS. But there are
+   many other suitable programs. If you're planning to play the translated
+   version on openMSX you don't need to patch your ROM at all. This emulator
+   supports soft patching. Look in openMSX' documentation on how to use patches
+   in this way.
+
+2. Make a dump of the Japanese Penguin Wars 2 game for MSX2. If you don't know
+   how to do this or if you don't have the equipment to do it yourself AND
+   own the original cartridge, then you can get one of the ROM files available
+   on the internet. Be sure you use the patch on a clean dump though. Any
+   changes made to the ROM file, like for instance an applied cheat, might
+   result in undesirable side-effects after patching. Make a back up of
+   the dumped ROM file just in case.
+
+3. Place the IPS program, this patch and the ROM for Penguin Wars 2 in the
+   same directory. Apply the patch to the ROM file.
+
+4. On an MSX2, MSX2+ or Turbo R the game should work with any program you
+   ordinarily load MegaROMs with. Provided that you have enough memory of
+   course. On emulators that don't have auto ROM type detection or when it
+   doesn't seem to work correctly, choose the 'ASCII 16' ROM type.
+
+
+
+									 CREDITS
+--------------------------------------------------------------------------------
+
+  Tsunami: Translation, beta testing
+
+  Max Iwamoto: Coding, graphics, font, redesign, beta testing
+
+
+  Special thanks to BifiMSX for telling us about the PAC not being able to
+handle loading from or writing to S-RAM in R800 mode. Max slightly changed the
+routine. The game will now automatically switch to Z80 mode when accessing the
+S-RAM. No need to do that yourself manually.
+
+
+
+								      CONTACT US
+--------------------------------------------------------------------------------
+   If you find any bugs or just want to contact us, please email to
+msx.translations@gmail.com
+
+
+
+							    TERMS AND CONDITIONS
+--------------------------------------------------------------------------------
+  This patch is free for non-commercial use. It is not allowed to redistribute
+a ROM file with this translation already applied to it or supply the patch
+together with the game ROM. The contents of this archive should be distributed
+without any modifications to its contents. If copyright holder(s) of Penguin
+Wars 2 should want to contact us, please send us an email at
+msx.translations@gmail.com
+
+
+
+								      DISCLAIMER
+--------------------------------------------------------------------------------
+   Though we took great care creating this translation, there still might be bugs
+or errors in it. If you find anything wrong, let us know.
+
+   Use this patch at your own risk. We cannot be held responsible for any
+damages to files, either directly or indirectly.
+
+
+
+				     PREVIOUS TRANSLATIONS (Japanese to English)
+--------------------------------------------------------------------------------
+01. Ganbare Goemon v0.9 - (c) Konami 1987
+02. Yoshida Konzern v0.5.0 - (c) - MSX-MAGAZINE SOFTWARE 1990
+03. Woody Poco v1.0 - (c) dB-SOFT 1987
+
+
+
+--------------------------------------------------------------------------------
+
+

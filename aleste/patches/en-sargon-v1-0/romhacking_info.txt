@@ -1,0 +1,30 @@
+## title:                   Aleste (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/721/
+## released_by:             Sargon
+## platform:                MSX
+## downloads:               1832
+## last_modified:           10 January 2016
+## score:                   0/0
+## credits:                 ['Sargon']
+## game_date:               1988
+## genre:                   Action > Shooter
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Compile
+## release_date:            28 May 2003
+## status:                  Fully Playable
+## translation_desc:        Sargon originally released this as a fully translated and ready-to-play disk image, so the Whirlpool created this patch that can be used on the original Japanese image. For legal reasons.
+Anyways, Sargon released this and translated the prologue. Since that was all that needed doing, this can safely be called “complete”. He’s actually released other translations in the past, but this was the first one that he didn’t charge for. How lovely!
+
+------------------------------------------
+######## description ########
+Yep, here it is, Compile’s classic shooter. Hold the Spacebar, and shoot at multiple vertical-scrolling enemies. This version is really different from the one most people are used to (on the Master System), but the main gameplay is the same. Oh, and there is some serious slowdown going on here.
+
+
+######## rom_info ########
+	* Aleste (1988)(Compile)(Jp).dsk
+	* CRC32: 73AED1B4
+	* MD5: 28427CFE955F65C6EC8EF2BDD35FF6A7
+	* SHA-1: 655989B36F291D7AD2E8A1BB7711EC32287363C8
+	* SHA-256: 04582EE6FE7FCE4FC451A8EA249C20AA6DE2416C10E9D0F756ACB0B89844A5EA

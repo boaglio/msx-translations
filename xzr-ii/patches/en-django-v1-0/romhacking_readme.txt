@@ -1,0 +1,7 @@
+XZR 2 (also known as Exile) is the second part of an action RPG trilogy by Telenet Japan.
+
+It features Sadler, an Islamic assassin. The plot of the game details Sadler’s adventures during the Christian crusades (roughly 1120 A.D), to attempt to unite the world under one god and achieve world peace. He meets historical figures, such as Hugues de Payens and Pythagoras. Along the way he also performs a Masonic ritual in an attempt to revive Noah, and kills several god-deities from other cultures.
+
+XZR2 takes the form of overhead map screens where you wander towns and speak with people, and side-scrolling action-platform stages. It was also released in the West, in English, on the Sega Megadrive and the NEC Turbografx CD-Rom, under the title Exile (the third game was released only on the PCE-CD under the title Exile: Wicked Phenomenon, and was translated into English by Working Designs).
+
+The original translation of XZR2 on other systems changed several religious names and details, and also removed a lot of drug references (originally healing items included cocaine and hasheesh). So if you enjoyed the MD/PCECD versions, this should allow you to experience the story in a truer form. The original game in the trilogy, XZR, was released only on the MSX and at this time is untranslated. This translation of XZR2, by Django of MSX Passion, is a partial translation, which also includes a help file in French.

@@ -1,0 +1,40 @@
+## title:                   Rune Master III (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/932/
+## released_by:             Oasis
+## platform:                MSX
+## downloads:               777
+## last_modified:           10 January 2016
+## score:                   0/0
+## credits:                 []
+## game_date:               1991
+## genre:                   Boardgame
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Compile
+## release_date:            24 February 2006
+## status:                  Fully Playable
+## translation_desc:        Not everything is translated, but enough to make it playable. You throw dice and encounter enemies, events etc. while you move.
+Note: This patch was made by ROMhacking.net member Starscream as a service to the community. The original patches were released in an disk format only. We do not host ROMs or disk images here.
+
+------------------------------------------
+######## description ########
+A boardgame from Compile, featuring characters from another game series of theirs, called ‘Randar’.
+
+
+######## rom_info ########
+	* Rune Master 3 (1991)(Compile)(Jp)(Disk 1 of 3).dsk
+	* CRC32: D85BAE2C
+	* MD5: 0A3907B51F8CAE68DF3347BCDBBD33D2
+	* SHA-1: 42B13059B39D948923E92394F7953B0CEB2666E8
+	* SHA-256: 03DD7AE6E604D954D5F442B1C5D8247F78BF42B876095EA4E03E5C3FD1958D4D
+	* Rune Master 3 (1991)(Compile)(Jp)(Disk 2 of 3).dsk
+	* CRC32: 8A6B8D35
+	* MD5: 004A470589FB533CC8B6F79C94D6A044
+	* SHA-1: 62FDBE1CB953F8ABF586900A5A0D4C78399616D0
+	* SHA-256: 19ADBB9E81D76D91C73FCAEF08A085E8CDDDCDB5C90A43D7B06147787915E3BE
+	* Rune Master 3 (1991)(Compile)(Jp)(Disk 3 of 3).dsk
+	* CRC32: 2EAE48F6
+	* MD5: 0AA042B8BA662FE57CDB4DA139C88A65
+	* SHA-1: AB256BCAF08DE7CCB3F4F638EF1B6058D34946E0
+	* SHA-256: 1EAF9F7AE1BD646DDE4879D8B2201415583C64D20DC1E8CB151C9895B1320D81

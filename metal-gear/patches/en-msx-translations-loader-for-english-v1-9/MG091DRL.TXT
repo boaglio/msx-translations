@@ -1,0 +1,58 @@
+
+ Dedicated ROM Loader (DRL) for Metal Gear MSX2 Japanese -> English translation
+
+				  version 0.9.1
+
+
+
+									 CREDITS
+--------------------------------------------------------------------------------
+
+ Dedicated ROM Loader (DRL): Max Iwamoto
+
+       Enlglish translation: Takamichi Suzukawa, Jon Taylor, Nekura_Hoka
+
+
+
+								      HOW TO USE
+--------------------------------------------------------------------------------
+   You'll need MSX2 computer with at least 128KB RAM/128KB VRAM (256KB of RAM is
+recommended), floppy disk drive and MSX-DOS. Backup your Japanese Metal Gear ROM
+cartridge, apply Japanese to English translation patch v1.9, rename patched file
+as MGEAR-JE.ROM and start MG091DRL.COM from MSX-DOS. Now you can save game to
+disk by pressing F1, F5 (to load from disk press F1, F4). Translation patch can
+be found here:
+
+ http://www.romhacking.net/trans/842/
+
+
+
+									   FILES
+--------------------------------------------------------------------------------
+   MG091DRL.COM - Dedicated ROM Loader.
+
+   MG091DRL.TXT - this text file.
+
+
+
+								      CONTACT US
+--------------------------------------------------------------------------------
+   If you have any question please e-mail maxiwamoto@yahoo.com
+
+
+
+							    TERMS AND CONDITIONS
+--------------------------------------------------------------------------------
+   This Dedicated ROM Loader (DRL) is free for non-commercial use. It is not
+allowed to redistribute this DRL together with the game ROM. The contents of
+this archive should be distributed without any modifications to its contents.
+
+
+
+								      DISCLAIMER
+--------------------------------------------------------------------------------
+   Though we took great care creating this DRL, there still might be bugs or
+errors in it. If you find anything wrong, let us know.
+
+   Use this DRL at your own risk. We cannot be held responsible for any
+damages to files, either directly or indirectly.

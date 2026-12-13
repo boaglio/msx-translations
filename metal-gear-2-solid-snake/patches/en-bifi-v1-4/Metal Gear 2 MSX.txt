@@ -1,0 +1,5 @@
+Metal Gear 2 MSX bugfix patch for game and demo
+
+by BiFi
+
+http://bifi.msxnet.org/mg2ss-eng/

@@ -1,0 +1,29 @@
+## title:                   King Kong 2: Yomigaeru Densetsu (MSX2)
+## rhdn_link:               http://www.romhacking.net/translations/79/
+## released_by:             Imanok
+## platform:                MSX
+## downloads:               1414
+## last_modified:           26 September 2013
+## score:                   0/0
+## credits:                 ['Imanok', 'Chiho', 'Kyoko', 'Takamichi Suzukawa', 'Manuel Pazos']
+## game_date:               1987
+## genre:                   Role Playing > Action RPG
+## language:                English
+## patch_ver:               1.0
+## patching_info:           No Special Requirements
+## published_by:            Konami
+## release_date:            14 December 2005
+## status:                  Fully Playable
+## translation_desc:        This is a new translation based on the original Japanese script. The old version was based on a French fan-translation and had a couple of strings missing. This version is complete.
+
+------------------------------------------
+######## description ########
+This game is by Konami, and it rocks, just like every other Konami MSX game. You basically have to search an island for King Kong. Of course, there’s all sorts of stuff along the way trying to kill you before can do that. But that’s okay, because you can punch them and stab them and stuff. Except for the bosses. They will kill you. Sorry. There is no hope for you. The game’s really hard.
+
+
+######## rom_info ########
+	* King Kong 2 - Yomigaeru Densetsu (Japan).rom - NOINTRO
+	* CRC32: 23B78A2D
+	* MD5: A7BC0525D6367FE9B32EB568A14133E7
+	* SHA-1: FE4BD35E87DD50FDDD255172129B9BEC38691188
+	* SHA-256: 9C42A0B4D4219176E0E894C434DEB0B479CDE3CE9EDBD9E99395A8BAAE6C01D6
