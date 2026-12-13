@@ -9,7 +9,8 @@ Formats:
 
 Usage:
   apply_patch.py list                        list the games
-  apply_patch.py list <game>                 list a game's patches and their files
+  apply_patch.py list <game>                 list a game's patch files and what each applies
+                                             to: [ROM], [DSK] disk image, [CAS] or [file]
   apply_patch.py <patch> <input> [output]    apply one patch file
 
   <patch> is a patch file, or a patch folder (or game folder) that holds just one.
@@ -25,6 +26,7 @@ Read the readme in the patch folder to see which file goes with which disk, and 
 which order. Needs Python 3.8 or later, no other packages.
 """
 import hashlib
+import json
 import re
 import shutil
 import struct
@@ -350,32 +352,156 @@ def read_input(path):
     return path.read_bytes(), path.name
 
 
-def listed_hashes(folder):
-    """Hashes from romhacking_info.txt: {(algo, hex)} plus the file names they belong to."""
-    info = folder / "romhacking_info.txt"
+def info_file(folder):
+    """romhacking_info.txt of the patch folder (the patch may sit in a subfolder of it)."""
+    for d in [folder, *folder.parents]:
+        if (d / "romhacking_info.txt").exists():
+            return d / "romhacking_info.txt"
+        if d.parent.name == "patches" or d == ROOT:
+            break
+    return folder / "romhacking_info.txt"
+
+
+HASH_RE = re.compile(r"\b(MD5|SHA-?1|CRC32)\b\s*[:\-]?\s*([0-9A-Fa-f]{8,40})\b")
+SKIP_RE = re.compile(r"(SHA-256|Platform:|Size:|Database:|Note:|No database match|^\s*\*\s*\d+ bytes)")
+
+
+def dumps(folder):
+    """The dumps listed in romhacking_info.txt: [(name, {(algo, hex)})]."""
+    info = info_file(folder)
     if not info.exists():
-        return set(), []
-    text = info.read_text(errors="replace")
-    sect = text.split("######## rom_info ########", 1)[-1]
-    hashes = {(a.lower().replace("-", ""), h.lower())
-              for a, h in re.findall(r"\b(MD5|SHA-1|CRC32)\s*:\s*([0-9A-Fa-f]{8,40})\b", sect)}
-    names = [l.strip(" \t*") for l in sect.splitlines() if l.strip().startswith("*")
-             and not re.search(r"(MD5|SHA-1|SHA-256|CRC32|File/ROM)", l)]
-    return hashes, names
+        return []
+    sect = info.read_text(errors="replace").split("######## rom_info ########", 1)[-1]
+    out = []
+    for line in sect.splitlines():
+        if not line.strip().startswith("*"):
+            continue
+        h = HASH_RE.search(line)
+        if h:
+            if not out:
+                out.append(("(unnamed dump)", set()))
+            out[-1][1].add((h.group(1).lower().replace("-", ""), h.group(2).lower()))
+        elif not SKIP_RE.search(line):
+            out.append((re.sub(r"^(Title|File name):\s*", "", line.strip(" \t*")), set()))
+    return [d for d in out if d[1]] or out
 
 
-def check_hashes(data, folder, force):
-    hashes, names = listed_hashes(folder)
-    if not hashes:
+def listed_hashes(folder):
+    """All hashes from romhacking_info.txt plus the dump names."""
+    ds = dumps(folder)
+    return set().union(*(h for _, h in ds)) if ds else set(), [n for n, _ in ds if n != "(unnamed dump)"]
+
+
+def target_dump(f):
+    """The dump a patch file applies to, when it can be told: (name, hashes) or None."""
+    ds = [d for d in dumps(f.parent) if d[0] != "(unnamed dump)"] or dumps(f.parent)
+    if not ds:
+        return None
+    if len(ds) > 1:
+        m = re.search(r"(?:disk|disc)\s*(\d+)", f.stem, re.I) or re.search(r"(\d+)(?!.*\d)", f.stem)
+        if m:
+            n = int(m.group(1))
+            for pat in (rf"\b(?:disk|disc)\s*{n}\s*of\b", rf"\b(?:disk|disc|side)\s*{n}\b"):
+                hit = [d for d in ds if re.search(pat, d[0], re.I)]
+                if len(hit) == 1:
+                    return hit[0]
+        return None
+    variant = info_file(f.parent).parent
+    return ds[0] if len(patch_files(variant)) == 1 else None
+
+
+DISK_SIZES = {368640, 737280}
+
+
+def input_kind(folder):
+    """ROM / DSK / CAS, from the dumps named in romhacking_info.txt."""
+    info = info_file(folder)
+    if not info.exists():
+        return None, []
+    sect = info.read_text(errors="replace").split("######## rom_info ########", 1)[-1]
+    _, names = listed_hashes(folder)
+    kinds = set()
+    for n in names:
+        m = re.search(r"\.(dsk|di1|di2|rom|mx1|mx2|bin|cas)\b", n, re.I)
+        ext = m.group(1).lower() if m else ""
+        if ext in ("dsk", "di1", "di2"):
+            kinds.add("DSK")
+        elif ext in ("rom", "mx1", "mx2", "bin"):
+            kinds.add("ROM")
+        elif ext == "cas":
+            kinds.add("CAS")
+    for size in re.findall(r"(\d{5,8}) bytes", sect):
+        kinds.add("DSK" if int(size) in DISK_SIZES else "ROM")
+    return "/".join(sorted(kinds)) or None, names
+
+
+_MANIFEST = None
+
+
+def describe(f):
+    """What a patch file applies to, e.g. 'DSK: disk 2' or 'ROM'."""
+    global _MANIFEST
+    if _MANIFEST is None:
+        m = ROOT / "patch_inputs.json"
+        _MANIFEST = json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}
+    try:
+        key = f.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        key = None
+    if key in _MANIFEST:
+        return _MANIFEST[key]
+    s = f.suffix.lower()
+    if s == ".mia":
+        return "DSK: patches the files inside the disk (or a folder of its files)"
+    if s == ".bps":
+        p = f.read_bytes()
+        pos, vals = 4, []
+        for _ in range(1):
+            data, shift = 0, 1
+            while True:
+                x = p[pos]
+                pos += 1
+                data += (x & 0x7F) * shift
+                if x & 0x80:
+                    break
+                shift <<= 7
+                data += shift
+            vals.append(data)
+        size = vals[0]
+        crc = struct.unpack("<I", p[-12:-8])[0]
+        return f"{'DSK' if size in DISK_SIZES else 'ROM'} ({size} bytes, CRC32 {crc:08x})"
+    kind, names = input_kind(f.parent)
+    if kind:
+        target = target_dump(f)
+        if target and target[0] != "(unnamed dump)":
+            return f"{kind}: {target[0]}"
+        n = len(names)
+        return kind + (f": {names[0]}" if n == 1 else f" ({n} dumps listed in romhacking_info.txt)" if n else "")
+    return "unknown: see the readme"
+
+
+def check_hashes(data, patch_path, force):
+    ds = dumps(patch_path.parent)
+    if not any(h for _, h in ds):
         return
     mine = {("md5", hashlib.md5(data).hexdigest()), ("sha1", hashlib.sha1(data).hexdigest()),
             ("crc32", f"{zlib.crc32(data):08x}")}
-    if mine & hashes:
-        print("The input matches a dump listed for this patch.")
+    target = target_dump(patch_path)
+    if target and target[1]:
+        if mine & target[1]:
+            print(f"The input matches the expected dump: {target[0]}")
+            return
+        msg = f"the input isn't the dump this patch expects:\n    {target[0]}"
+    else:
+        hit = [n for n, h in ds if mine & h]
+        if hit:
+            print(f"The input matches a dump listed for this patch: {hit[0]}")
+            return
+        print("NOTE: the input doesn't match any dump listed in romhacking_info.txt, which may not list"
+              " every disk.\n  Check the patch readme if the result doesn't work.")
         return
-    msg = ("the input doesn't match the dump(s) listed in romhacking_info.txt:\n    "
-           + "\n    ".join(names or ["(see the file)"])
-           + f"\n  input MD5 {hashlib.md5(data).hexdigest()}, SHA-1 {hashlib.sha1(data).hexdigest()}")
+    msg += (f"\n  input MD5 {hashlib.md5(data).hexdigest()}, SHA-1 {hashlib.sha1(data).hexdigest()}"
+            "\n  (hashes in romhacking_info.txt)")
     if force:
         print("WARNING: " + msg + "\n  going on anyway (--force)")
     else:
@@ -407,8 +533,11 @@ def cmd_list(args):
     for v in sorted(p for p in (g / "patches").glob("*") if p.is_dir()) or [g / "patch"]:
         print(f"{v.relative_to(ROOT)}/")
         files = patch_files(v)
+        width = max((len(str(f.relative_to(v))) for f in files), default=0)
         for f in files:
-            print(f"    {f.relative_to(v)}")
+            kind, _, note = describe(f).partition(" ")
+            kind = kind.rstrip(":")
+            print(f"    {str(f.relative_to(v)):{width}}  [{kind}] {note.lstrip(': ')}".rstrip())
         if not files:
             others = [f.name for f in v.rglob("*") if f.suffix.lower() in (".com", ".rcd")]
             print("    (no IPS/BPS/MIA file: " + (", ".join(others) + " run on the MSX or with the included tool; "
@@ -454,7 +583,7 @@ def cmd_apply(args, force):
         return
 
     data, inner = read_input(inp)
-    check_hashes(data, patch_path.parent, force)
+    check_hashes(data, patch_path, force)
     if kind == ".ips":
         result = apply_ips(data, patch, patch_path.name)
     elif kind == ".bps":
@@ -488,6 +617,8 @@ def main(argv):
     except PatchError as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
+    except BrokenPipeError:
+        raise
     except (OSError, IndexError, struct.error) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
@@ -495,4 +626,8 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    try:
+        sys.exit(main(sys.argv[1:]))
+    except BrokenPipeError:  # output piped into head, less...
+        sys.stderr.close()
+        sys.exit(0)

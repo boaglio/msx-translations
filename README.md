@@ -119,6 +119,23 @@ python3 apply_patch.py ys/patches/en-oasis-v1-0 "Ys (Japan).zip" "Ys (English).d
 
 On Windows, use `py apply_patch.py ...`.
 
+`list <game>` shows what each patch file applies to, and in which order:
+
+```
+$ python3 apply_patch.py list ys-3
+ys-3/patches/en-msx-translations-legacy-fix/
+    YS3ENG1.ips  [DSK] disk 1
+    ...
+ys-3/patches/en-oasis-v1-0/
+    ys3e1.ips  [DSK] Ancient Ys Vanished III - Wanderers from Ys (1989)(Falcom)(JP)(Disk 1 of 5)(Game Disk)[a].dsk
+    ...
+```
+
+`[ROM]` is a cartridge dump, `[DSK]` a disk image, `[CAS]` a tape image and `[file]` a single
+file copied off the disk. The script takes this from the dump names in `romhacking_info.txt`, from
+the patch format (MIA and BPS), and otherwise from `patch_inputs.json`, which was written from each
+patch's readme.
+
 - **Check the input:** when the patch folder has a `romhacking_info.txt`, the script checks the
   input against the hashes listed there and stops if none match (`--force` applies it anyway).
   BPS patches carry their own checksums and always refuse the wrong input.
