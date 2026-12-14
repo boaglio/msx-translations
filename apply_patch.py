@@ -12,6 +12,10 @@ Usage:
   apply_patch.py list <game>                 list a game's patch files and what each applies
                                              to: [ROM], [DSK] disk image, [CAS] or [file]
   apply_patch.py <patch> <input> [output]    apply one patch file
+  apply_patch.py translate <collection> [out] find every game in a ROM/disk collection that has
+                                             a translation here and write the translated copies
+                                             to out (default: translated/), with a REPORT.md;
+                                             --dry-run only shows what it would do
 
   <patch> is a patch file, or a patch folder (or game folder) that holds just one.
   <input> is your original ROM or disk image, or a .zip that holds one; for .mia
@@ -31,6 +35,7 @@ import re
 import shutil
 import struct
 import sys
+import time
 import zipfile
 import zlib
 from pathlib import Path
@@ -298,10 +303,11 @@ def size_ok(first):
     return first >= 2
 
 
-def apply_mia_image(img, patch, name):
+def apply_mia_image(img, patch, name, quiet=False):
     title, entries = read_mia(patch, name)
     fs = Fat12(img)
-    print(f"MIA archive: {title}")
+    say = (lambda *a: None) if quiet else print
+    say(f"MIA archive: {title}")
     for kind, a, b in entries:
         hits = fs.find(dos_name(a))
         if not hits:
@@ -310,12 +316,12 @@ def apply_mia_image(img, patch, name):
             raise PatchError(f"{show(a)} is on this disk more than once; can't tell which one to patch")
         if kind == "rename":
             fs.img[hits[0]:hits[0] + 11] = dos_name(b)
-            print(f"  renamed {show(a)} -> {show(b)}")
+            say(f"  renamed {show(a)} -> {show(b)}")
         else:
             old = fs.read(hits[0])
             new = apply_ips(old, b, show(a))
             fs.write(hits[0], new)
-            print(f"  patched {show(a)} ({len(old)} -> {len(new)} bytes)")
+            say(f"  patched {show(a)} ({len(old)} -> {len(new)} bytes)")
     return bytes(fs.img)
 
 
@@ -398,7 +404,7 @@ def target_dump(f):
     if not ds:
         return None
     if len(ds) > 1:
-        m = re.search(r"(?:disk|disc)\s*(\d+)", f.stem, re.I) or re.search(r"(\d+)(?!.*\d)", f.stem)
+        m = re.search(r"(?:disk|disc)\s*(\d+)", f.stem, re.I) or re.search(r"(\d+)$", f.stem)
         if m:
             n = int(m.group(1))
             for pat in (rf"\b(?:disk|disc)\s*{n}\s*of\b", rf"\b(?:disk|disc|side)\s*{n}\b"):
@@ -438,37 +444,49 @@ def input_kind(folder):
 _MANIFEST = None
 
 
-def describe(f):
-    """What a patch file applies to, e.g. 'DSK: disk 2' or 'ROM'."""
+def manifest():
+    """patch_inputs.json: {"inputs": {...}, "hashes": {...}, "names": {...}}."""
     global _MANIFEST
     if _MANIFEST is None:
         m = ROOT / "patch_inputs.json"
         _MANIFEST = json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}
+        for k in ("inputs", "hashes", "names"):
+            _MANIFEST.setdefault(k, {})
+    return _MANIFEST
+
+
+def rel(f):
     try:
-        key = f.resolve().relative_to(ROOT).as_posix()
+        return f.resolve().relative_to(ROOT).as_posix()
     except ValueError:
-        key = None
-    if key in _MANIFEST:
-        return _MANIFEST[key]
+        return None
+
+
+def bps_source(f):
+    """(size, crc32) of the input a BPS patch expects."""
+    p = f.read_bytes()
+    pos, data, shift = 4, 0, 1
+    while True:
+        x = p[pos]
+        pos += 1
+        data += (x & 0x7F) * shift
+        if x & 0x80:
+            break
+        shift <<= 7
+        data += shift
+    return data, struct.unpack("<I", p[-12:-8])[0]
+
+
+def describe(f):
+    """What a patch file applies to, e.g. 'DSK: disk 2' or 'ROM'."""
+    key = rel(f)
+    if key in manifest()["inputs"]:
+        return manifest()["inputs"][key]
     s = f.suffix.lower()
     if s == ".mia":
         return "DSK: patches the files inside the disk (or a folder of its files)"
     if s == ".bps":
-        p = f.read_bytes()
-        pos, vals = 4, []
-        for _ in range(1):
-            data, shift = 0, 1
-            while True:
-                x = p[pos]
-                pos += 1
-                data += (x & 0x7F) * shift
-                if x & 0x80:
-                    break
-                shift <<= 7
-                data += shift
-            vals.append(data)
-        size = vals[0]
-        crc = struct.unpack("<I", p[-12:-8])[0]
+        size, crc = bps_source(f)
         return f"{'DSK' if size in DISK_SIZES else 'ROM'} ({size} bytes, CRC32 {crc:08x})"
     kind, names = input_kind(f.parent)
     if kind:
@@ -480,32 +498,339 @@ def describe(f):
     return "unknown: see the readme"
 
 
+def all_hashes(data):
+    return {hashlib.md5(data).hexdigest(), hashlib.sha1(data).hexdigest(),
+            hashlib.sha256(data).hexdigest(), f"{zlib.crc32(data):08x}"}
+
+
+def expected(f):
+    """(what, {hex hashes}) the input of patch file f must match, when that is known."""
+    key = rel(f)
+    if key in manifest()["hashes"]:
+        return "the dump named in the readme", {h.lower() for h in manifest()["hashes"][key]}
+    if f.suffix.lower() == ".bps":
+        return "the dump the BPS patch was made from", {f"{bps_source(f)[1]:08x}"}
+    t = target_dump(f)
+    if t and t[1]:
+        return t[0], {h for _, h in t[1]}
+    return None
+
+
 def check_hashes(data, patch_path, force):
-    ds = dumps(patch_path.parent)
-    if not any(h for _, h in ds):
-        return
-    mine = {("md5", hashlib.md5(data).hexdigest()), ("sha1", hashlib.sha1(data).hexdigest()),
-            ("crc32", f"{zlib.crc32(data):08x}")}
-    target = target_dump(patch_path)
-    if target and target[1]:
-        if mine & target[1]:
-            print(f"The input matches the expected dump: {target[0]}")
+    exp = expected(patch_path)
+    mine = all_hashes(data)
+    if exp:
+        if mine & exp[1]:
+            print(f"The input matches the expected dump: {exp[0]}")
             return
-        msg = f"the input isn't the dump this patch expects:\n    {target[0]}"
-    else:
-        hit = [n for n, h in ds if mine & h]
+        msg = (f"the input isn't the dump this patch expects:\n    {exp[0]}"
+               f"\n  input MD5 {hashlib.md5(data).hexdigest()}, SHA-1 {hashlib.sha1(data).hexdigest()}")
+        if force:
+            print("WARNING: " + msg + "\n  going on anyway (--force)")
+            return
+        raise PatchError(msg + "\n  use --force to apply it anyway")
+    ds = dumps(patch_path.parent)
+    if any(h for _, h in ds):
+        hit = [n for n, h in ds if mine & {x for _, x in h}]
         if hit:
             print(f"The input matches a dump listed for this patch: {hit[0]}")
+        else:
+            print("NOTE: the input doesn't match any dump listed in romhacking_info.txt, which may not list"
+                  " every disk.\n  Check the patch readme if the result doesn't work.")
+
+
+# --------------------------------------------------------------------------- translate a collection
+ROMAN = {"ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8"}
+SKIP_WORDS = re.compile(r"\b(optional|after|before|instead of|only|check)\b", re.I)
+KIND_EXTS = {"ROM": (".rom", ".mx1", ".mx2", ".bin"), "DSK": (".dsk", ".di1", ".di2"), "CAS": (".cas",)}
+
+
+def tokens(s):
+    return [ROMAN.get(w, w) for w in re.findall(r"[a-z0-9]+", s.lower().replace("'", ""))]
+
+
+def game_names(game):
+    names = list(manifest()["names"].get(game.name, []))
+    title = (game / "README.md").read_text(errors="replace").splitlines()[0].lstrip("# ").strip()
+    for part in re.split(r"[()]", title):
+        part = part.strip(" ,;")
+        if part:
+            names.append(part)
+    names.append(game.name.replace("-", " "))
+    return names
+
+
+def name_matches(fname, names):
+    ft = tokens(Path(fname).stem)
+    for n in names:
+        nt = tokens(n)
+        if nt and ft[:len(nt)] == nt:
+            nxt = ft[len(nt)] if len(ft) > len(nt) else ""
+            if nxt.isdigit() and len(nxt) <= 2 and not nt[-1].isdigit():
+                continue  # "Ys" must not match "Ys 2"
+            return True
+    return False
+
+
+# dumps that aren't the Japanese original: bad dumps, hacks, trainers, fixes, other translations, other countries
+NOT_ORIGINAL = re.compile(r"\[(?:b|h|t|tr|f)\d*\b[^\]]*\]|\((?:es|ko|en|it|fr|de|pt|ru|ar|zh|br|pl)\)", re.I)
+
+
+def disk_spec_ok(fname, text):
+    """When the patch is for 'disk N' (or 'game disk N'), the file name must say so."""
+    low = Path(fname).stem.lower()
+    m = re.search(r"\b(?:(demo|game|opening|data) )?disk (\d+)", text, re.I)
+    if m:
+        label, n = (m.group(1) or "").lower(), m.group(2)
+        if label:
+            label = "(?:demo|opening)" if label in ("demo", "opening") else label
+            return re.search(rf"{label}\s*dis[ck]\s*{n}\b", low) is not None
+        k = re.search(r"\bdis[ck]\s*(\d+)\s*of\s*\d+", low)  # TOSEC "(Disk 2 of 3)" wins over "(Game Disk 1)"
+        if k:
+            return k.group(1) == n
+        return re.search(rf"\bdis[ck]\s*{n}\b", low) is not None
+    if re.search(r"\bgame disk\b", text, re.I):
+        return "game disk" in low
+    return None  # no disk named
+
+
+def same_disk(name):
+    """File name without dump flags and the Japanese language tag: alternative dumps of one disk share it."""
+    return re.sub(r"\s*(\[[^\]]*\]|\((?:ja|jp)\))", "", Path(name).stem).strip().lower()
+
+
+def file_ok(f, fname, desc, names):
+    """Could fname be the original this patch file is for, judging by its name?"""
+    if NOT_ORIGINAL.search(fname):
+        return False
+    if "demo" in tokens(Path(fname).stem) and "demo" not in desc.lower():
+        return False
+    rx = manifest().get("match", {}).get(rel(f))
+    if rx and not re.search(rx, Path(fname).stem, re.I):
+        return False
+    return name_matches(fname, names)
+
+
+class Progress:
+    """One status line that updates in place on a terminal (a line every 15 s when the output is a file)."""
+
+    def __init__(self, label, total):
+        self.label, self.total, self.t0, self.last = label, total, time.time(), 0.0
+        self.tty = sys.stdout.isatty()
+        self.width = shutil.get_terminal_size((100, 20)).columns - 1
+
+    def tick(self, n, extra=""):
+        now = time.time()
+        if now - self.last < (0.2 if self.tty else 15):
             return
-        print("NOTE: the input doesn't match any dump listed in romhacking_info.txt, which may not list"
-              " every disk.\n  Check the patch readme if the result doesn't work.")
+        self.last = now
+        msg = f"  {self.label} {n}/{self.total} ({100 * n // max(self.total, 1)}%)  {extra}"
+        if self.tty:
+            print("\r" + msg[:self.width].ljust(self.width), end="", flush=True)
+        else:
+            print(msg)
+
+    def done(self, msg):
+        if self.tty:
+            print("\r" + " " * self.width + "\r", end="")
+        print(f"  {msg} ({time.time() - self.t0:.0f} s)")
+
+
+def scan(root):
+    """Every ROM/disk/tape image under root, also inside .zip files, with its hashes."""
+    found, skipped = [], []
+    files = sorted(p for p in root.rglob("*") if p.is_file())
+    prog = Progress("reading files", len(files))
+    for i, p in enumerate(files, 1):
+        prog.tick(i, p.name)
+        ext = p.suffix.lower()
+        try:
+            if ext == ".zip":
+                with zipfile.ZipFile(p) as z:
+                    for n in z.namelist():
+                        if n.lower().endswith(IMAGE_EXTS):
+                            d = z.read(n)
+                            found.append({"path": p, "member": n, "name": Path(n).name,
+                                          "size": len(d), "hashes": all_hashes(d)})
+            elif ext in IMAGE_EXTS:
+                d = p.read_bytes()
+                found.append({"path": p, "member": None, "name": p.name, "size": len(d), "hashes": all_hashes(d)})
+            elif ext in (".7z", ".rar", ".lzh", ".lha", ".gz"):
+                skipped.append(p)
+        except (zipfile.BadZipFile, OSError) as e:
+            skipped.append(p)
+    prog.done(f"{len(files)} files read, {len(found)} ROM/disk/tape images found" +
+              (f", {len(skipped)} archives skipped (only .zip is read)" if skipped else ""))
+    return found, skipped
+
+
+def load(item):
+    if item["member"]:
+        with zipfile.ZipFile(item["path"]) as z:
+            return z.read(item["member"])
+    return item["path"].read_bytes()
+
+
+def main_patches():
+    """(game, variant folder, patch file, description) for every patch that turns a Japanese
+    original into the translation; optional extras, fixes for other versions and file patches are left out."""
+    out = []
+    for g in games():
+        variants = sorted(p for p in (g / "patches").glob("*") if p.is_dir()) or [g / "patch"]
+        for v in variants:
+            for f in patch_files(v):
+                d = describe(f)
+                kind = d.split(":")[0].split(" (")[0].strip()
+                if kind not in KIND_EXTS or SKIP_WORDS.search(d):
+                    continue
+                out.append((g, v, f, d, kind))
+    return out
+
+
+STATES = ("verified", "unverified", "skipped", "failed")
+
+
+def make_summary(status, all_games):
+    """Markdown table: per game, how many of your files were translated (verified/unverified),
+    skipped or failed; then the games of this repo that nothing in the collection matched."""
+    rows = ["| Game | Verified | Unverified | Skipped | Failed |", "|---|--:|--:|--:|--:|"]
+    tot = dict.fromkeys(STATES, 0)
+    for g in sorted(status):
+        n = {s: len(status[g].get(s, ())) for s in STATES}
+        for s in STATES:
+            tot[s] += n[s]
+        rows.append(f"| {g} | " + " | ".join(str(n[s] or "") for s in STATES) + " |")
+    rows.append("| **total** (original files) | " + " | ".join(f"**{tot[s]}**" for s in STATES) + " |")
+    missing = [g for g in all_games if g not in status]
+    rows += ["", f"{len(status)} games found in the collection; {len(missing)} not found: " + ", ".join(missing)]
+    return rows
+
+
+def cmd_translate(args, dry_run):
+    if not args:
+        raise PatchError("usage: apply_patch.py translate <collection folder> [output folder]")
+    src = Path(args[0]).expanduser()
+    if not src.is_dir():
+        raise PatchError(f"not a folder: {src}")
+    dst = Path(args[1]).expanduser() if len(args) > 1 else ROOT / "translated"
+    t0 = time.time()
+    print(f"1/3 Scanning {src} ...")
+    items, skipped = scan(src)
+    by_hash = {}
+    for it in items:
+        for h in it["hashes"]:
+            by_hash.setdefault(h, []).append(it)
+
+    jobs = []  # (game, variant, patch, item, how)
+    mias = []  # MIA patches: checked below, one pass over the disks
+    patches = main_patches()
+    print(f"2/3 Matching {len(patches)} patches of {len({p[0] for p in patches})} games against the images ...")
+    for g, v, f, d, kind in patches:
+        exts = KIND_EXTS[kind]
+        exp = expected(f)
+        if exp:
+            hits = {id(it): it for h in exp[1] for it in by_hash.get(h, [])}
+            for it in hits.values():
+                jobs.append((g, v, f, it, "verified: hash matches " + exp[0]))
+            continue
+        if f.suffix.lower() == ".mia":
+            patch = f.read_bytes()
+            mias.append((g, v, f, d, exts, game_names(g), patch, len(read_mia(patch)[1])))
+            continue
+        names = game_names(g)
+        cands = [it for it in items if it["name"].lower().endswith(exts) and file_ok(f, it["name"], d, names)]
+        if "MSX2 version" in d:
+            cands = [it for it in cands if "msx2" in tokens(it["name"])]
+        elif "MSX1 version" in d:
+            cands = [it for it in cands if "msx2" not in tokens(it["name"])]
+        spec = [disk_spec_ok(it["name"], d) for it in cands]
+        if any(s is not None for s in spec):
+            cands = [it for it, s in zip(cands, spec) if s]
+        elif kind == "DSK" and len({same_disk(it["name"]) for it in cands}) > 1:
+            # several different disks of this game and nothing says which one: don't guess
+            for it in cands:
+                jobs.append((g, v, f, it, "SKIPPED: several disks match the name; apply by hand"))
+            continue
+        for it in cands:
+            jobs.append((g, v, f, it, "unverified: matched by file name only (no hash known)"))
+    print(f"  {len(jobs)} matches by hash or name")
+
+    if mias:
+        disks = [it for it in items if it["name"].lower().endswith(KIND_EXTS["DSK"])
+                 and not NOT_ORIGINAL.search(it["name"])]
+        prog = Progress("disks checked", len(disks))
+        found = 0
+        for i, it in enumerate(disks, 1):
+            prog.tick(i, it["name"])
+            data = None
+            for g, v, f, d, exts, names, patch, n in mias:
+                by_files = n >= 3 and rel(f) not in manifest().get("match", {})
+                if not by_files and not file_ok(f, it["name"], d, names):
+                    continue
+                data = data or load(it)
+                try:
+                    apply_mia_image(data, patch, f.name, quiet=True)
+                except (PatchError, IndexError, ValueError, struct.error, ZeroDivisionError):
+                    continue  # not this disk, or not a readable FAT12 disk
+                jobs.append((g, v, f, it, f"verified: all {n} files the patch changes are on the disk"))
+                found += 1
+        prog.done(f"{len(mias)} MIA patches tried on {len(disks)} disk images: {found} matches")
+    jobs.sort(key=lambda j: (j[0].name, j[2].name, str(j[3]["path"])))
+
+    if not jobs:
+        print("No file in the collection matches a patch.")
         return
-    msg += (f"\n  input MD5 {hashlib.md5(data).hexdigest()}, SHA-1 {hashlib.sha1(data).hexdigest()}"
-            "\n  (hashes in romhacking_info.txt)")
-    if force:
-        print("WARNING: " + msg + "\n  going on anyway (--force)")
-    else:
-        raise PatchError(msg + "\n  use --force to apply it anyway")
+    report = ["# Translated files", "",
+              f"Collection: `{src}`  ", "Made by `apply_patch.py translate`. Files marked *unverified* were matched by "
+              "name only: no hash for the original is known, so check them in an emulator.", "",
+              "| Game | Patch | Original | Result | Check |", "|---|---|---|---|---|"]
+    done = 0
+    status = {}  # game -> {state: set of originals}
+    print(f"3/3 {'Patch jobs found (dry run, nothing is written)' if dry_run else 'Writing translated files to ' + str(dst)}:")
+    w = len(str(len(jobs)))
+    for i, (g, v, f, it, how) in enumerate(jobs, 1):
+        num = f"[{i:>{w}}/{len(jobs)}]"
+        state = how.split(":")[0].lower()
+        origin = f"{it['path'].relative_to(src)}" + (f" → {it['member']}" if it["member"] else "")
+        stem = Path(it["path"]).stem if it["member"] else Path(it["name"]).stem
+        ext = Path(it["name"]).suffix
+        out = dst / g.name / v.name / f"{stem} [{f.stem}]{ext}"
+        line = f"| {g.name} | `{f.relative_to(ROOT)}` | `{origin}`"
+        if how.startswith("SKIPPED"):
+            print(f"{num} {g.name}: {f.name} <- {origin}: {how}")
+            report.append(line + f" | | {how} |")
+            status.setdefault(g.name, {}).setdefault("skipped", set()).add(origin)
+            continue
+        print(f"{num} {g.name}: {f.name} <- {origin} ({how.split(':')[0]})", flush=True)
+        if dry_run:
+            status.setdefault(g.name, {}).setdefault(state, set()).add(origin)
+            continue
+        try:
+            data = load(it)
+            k = f.suffix.lower()
+            res = (apply_ips(data, f.read_bytes(), f.name) if k == ".ips" else
+                   apply_bps(data, f.read_bytes(), f.name) if k == ".bps" else
+                   apply_mia_image(data, f.read_bytes(), f.name, quiet=True))
+        except PatchError as e:
+            print(f"    failed: {e}")
+            report.append(line + f" | | FAILED: {e} |")
+            status.setdefault(g.name, {}).setdefault("failed", set()).add(origin)
+            continue
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(res)
+        done += 1
+        status.setdefault(g.name, {}).setdefault(state, set()).add(origin)
+        report.append(line + f" | `{out.relative_to(dst)}` | {how} |")
+    summary = make_summary(status, [g.name for g in games()])
+    print("\n" + "\n".join(summary))
+    took = f"{time.time() - t0:.0f} s"
+    if dry_run:
+        print(f"\n{len(jobs)} patch jobs (dry run: nothing written), {took}")
+        return
+    dst.mkdir(parents=True, exist_ok=True)
+    report[5:5] = ["## Summary", ""] + summary + ["", "## Every patch job", ""]
+    (dst / "REPORT.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print(f"\n{done} translated files written to {dst} in {took}; see {dst / 'REPORT.md'}")
 
 
 # --------------------------------------------------------------------------- commands
@@ -612,6 +937,8 @@ def main(argv):
     try:
         if args[0] == "list":
             cmd_list(args[1:])
+        elif args[0] == "translate":
+            cmd_translate([a for a in args[1:] if a != "--dry-run"], "--dry-run" in args)
         else:
             cmd_apply(args, force)
     except PatchError as e:

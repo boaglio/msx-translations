@@ -147,6 +147,26 @@ patch's readme.
 - **Not supported:** a few releases include `.COM` loaders that run on the MSX itself, and
   Illusion City ships its own `rcd_apply.py`. Their readmes explain how to use them.
 
+### Translating a whole collection
+
+```sh
+python3 apply_patch.py translate ~/my-msx-collection --dry-run   # show what it would do
+python3 apply_patch.py translate ~/my-msx-collection             # write to translated/
+```
+
+This looks through a folder of ROM, disk and tape images (also inside `.zip` files), finds every
+game that has a translation here and writes the translated copies to `translated/<game>/<patch>/`,
+which git ignores, with a `REPORT.md`. The collection itself isn't changed. Optional extras
+(trainers, music options, alternative logos) are not applied. At the end it prints a summary per
+game (also at the top of `REPORT.md`) and lists the games it found nothing for. Each result is marked:
+
+- *verified*: the original matches a hash given for the patch, or for MIA patches every file
+  the patch changes is on the disk;
+- *unverified*: no hash is known for the original, so it was matched by game name (and disk
+  number); check these in an emulator. Bad dumps (`[b]`), hacks, trainers, other translations
+  (`[tr ..]`), other countries' releases (`(es)`, `(ko)`, ...) and demos are left out here;
+- *skipped*: several disks of the game match and nothing says which one the patch is for.
+
 For the translations made here, you need your own dump of the original Japanese ROM. The scripts check that it's the exact
 expected dump (size, MD5, SHA-1) before patching, and check the result afterwards.
 
