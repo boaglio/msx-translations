@@ -303,13 +303,29 @@ def size_ok(first):
     return first >= 2
 
 
-def apply_mia_image(img, patch, name, quiet=False):
+def name11(n):
+    """'MOUSE.LAY' -> b'MOUSE   LAY' (a directory entry name)."""
+    stem, _, ext = n.upper().partition(".")
+    return stem.encode("latin-1").ljust(8)[:8] + ext.encode("latin-1").ljust(3)[:3]
+
+
+def apply_mia_image(img, patch, name, quiet=False, aliases=None):
+    """aliases: {new name: [other names the file may have on this dump]} for rename entries."""
     title, entries = read_mia(patch, name)
     fs = Fat12(img)
     say = (lambda *a: None) if quiet else print
     say(f"MIA archive: {title}")
     for kind, a, b in entries:
         hits = fs.find(dos_name(a))
+        if not hits and kind == "rename":
+            if fs.find(dos_name(b)):
+                say(f"  {show(b)} is already there (no {show(a)} to rename)")
+                continue
+            for alt in (aliases or {}).get(show(b).upper(), []):
+                hits = fs.find(name11(alt))
+                if hits:
+                    say(f"  {show(a)} is called {alt} on this disk")
+                    break
         if not hits:
             raise PatchError(f"{show(a)} is not on this disk: check that it is the disk the readme asks for")
         if len(hits) > 1:
@@ -332,6 +348,10 @@ def apply_mia_folder(src, dst, patch, name):
     files = {p.name.upper(): p for p in dst.rglob("*") if p.is_file()}
     for kind, a, b in entries:
         key = show(a).upper()
+        if kind == "rename" and key not in files:
+            if show(b).upper() in files:
+                continue
+            key = next((x.upper() for x in mia_aliases(name).get(show(b).upper(), []) if x.upper() in files), key)
         if key not in files:
             raise PatchError(f"{show(a)} is not in {src}: copy every file from the disk into the folder")
         p = files.pop(key)
@@ -344,6 +364,14 @@ def apply_mia_folder(src, dst, patch, name):
             p.write_bytes(apply_ips(p.read_bytes(), b, p.name))
             files[key] = p
             print(f"  patched {p.name}")
+
+
+def mia_aliases(patch_name):
+    """Other names a MIA patch's renamed files have on some dumps, from patch_inputs.json."""
+    for k, v in manifest().get("mia_aliases", {}).items():
+        if k != "_about" and Path(k).name == Path(patch_name).name:
+            return {n.upper(): alts for n, alts in v.items()}
+    return {}
 
 
 # --------------------------------------------------------------------------- input / hashes
@@ -511,8 +539,11 @@ def expected(f):
     if f.suffix.lower() == ".bps":
         return "the dump the BPS patch was made from", {f"{bps_source(f)[1]:08x}"}
     t = target_dump(f)
+    tested = {h.lower() for h in manifest().get("tested", {}).get(key, [])}
     if t and t[1]:
-        return t[0], {h for _, h in t[1]}
+        return t[0] + (" (or a dump tested in openMSX)" if tested else ""), {h for _, h in t[1]} | tested
+    if tested:
+        return "a dump tested in openMSX", tested
     return None
 
 
@@ -573,7 +604,8 @@ def name_matches(fname, names):
 
 
 # dumps that aren't the Japanese original: bad dumps, hacks, trainers, fixes, other translations, other countries
-NOT_ORIGINAL = re.compile(r"\[(?:b|h|t|tr|f)\d*\b[^\]]*\]|\((?:es|ko|en|it|fr|de|pt|ru|ar|zh|br|pl)\)", re.I)
+# (the closing ] is not required: long names get cut, as in "... (Disk 1 of 4) [tr).zip")
+NOT_ORIGINAL = re.compile(r"\[(?:b|h|t|tr|f)\d*\b|\((?:es|sp|ko|en|it|fr|de|pt|ru|ar|zh|br|pl)\)", re.I)
 
 
 def disk_spec_ok(fname, text):
@@ -739,10 +771,12 @@ def cmd_translate(args, dry_run):
             continue
         names = game_names(g)
         cands = [it for it in items if it["name"].lower().endswith(exts) and file_ok(f, it["name"], d, names)]
-        if "MSX2 version" in d:
-            cands = [it for it in cands if "msx2" in tokens(it["name"])]
-        elif "MSX1 version" in d:
-            cands = [it for it in cands if "msx2" not in tokens(it["name"])]
+        note = ""
+        if "MSX2 version" in d or "MSX1 version" in d:
+            want, other = ("msx2", "msx1") if "MSX2 version" in d else ("msx1", "msx2")
+            cands = [it for it in cands if other not in tokens(it["name"])]
+            if any(want not in tokens(it["name"]) for it in cands):
+                note = "; the file name doesn't say MSX1 or MSX2, so both patches were applied: try both"
         spec = [disk_spec_ok(it["name"], d) for it in cands]
         if any(s is not None for s in spec):
             cands = [it for it, s in zip(cands, spec) if s]
@@ -752,7 +786,7 @@ def cmd_translate(args, dry_run):
                 jobs.append((g, v, f, it, "SKIPPED: several disks match the name; apply by hand"))
             continue
         for it in cands:
-            jobs.append((g, v, f, it, "unverified: matched by file name only (no hash known)"))
+            jobs.append((g, v, f, it, "unverified: matched by file name only (no hash known)" + note))
     print(f"  {len(jobs)} matches by hash or name")
 
     if mias:
@@ -769,7 +803,7 @@ def cmd_translate(args, dry_run):
                     continue
                 data = data or load(it)
                 try:
-                    apply_mia_image(data, patch, f.name, quiet=True)
+                    apply_mia_image(data, patch, f.name, quiet=True, aliases=mia_aliases(f.name))
                 except (PatchError, IndexError, ValueError, struct.error, ZeroDivisionError):
                     continue  # not this disk, or not a readable FAT12 disk
                 jobs.append((g, v, f, it, f"verified: all {n} files the patch changes are on the disk"))
@@ -810,7 +844,7 @@ def cmd_translate(args, dry_run):
             k = f.suffix.lower()
             res = (apply_ips(data, f.read_bytes(), f.name) if k == ".ips" else
                    apply_bps(data, f.read_bytes(), f.name) if k == ".bps" else
-                   apply_mia_image(data, f.read_bytes(), f.name, quiet=True))
+                   apply_mia_image(data, f.read_bytes(), f.name, quiet=True, aliases=mia_aliases(f.name)))
         except PatchError as e:
             print(f"    failed: {e}")
             report.append(line + f" | | FAILED: {e} |")
@@ -914,7 +948,7 @@ def cmd_apply(args, force):
     elif kind == ".bps":
         result = apply_bps(data, patch, patch_path.name)
     else:
-        result = apply_mia_image(data, patch, patch_path.name)
+        result = apply_mia_image(data, patch, patch_path.name, aliases=mia_aliases(patch_path.name))
 
     stem, ext = Path(inner).stem, Path(inner).suffix or ".rom"
     out = Path(args[2]) if len(args) == 3 else inp.with_name(f"{stem} [{patch_path.stem}]{ext}")

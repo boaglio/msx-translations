@@ -35,7 +35,7 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Aleste | MSX2 | 1 | [`aleste/`](aleste/) |  |
 | Anti-life Trooper Androgynous (Hanseimei Senki Andorogynus) | MSX2 | 1 | [`anti-life-trooper-androgynous/`](anti-life-trooper-androgynous/) | <a href="anti-life-trooper-androgynous/"><img src="anti-life-trooper-androgynous/screenshot.png" width="200" alt="screenshot"></a> |
 | Ashguine Story 2: Citadel in the Void (AshGuine Story II: Kokuu no Gajou) | MSX2 | 1 | [`ashguine-story-2/`](ashguine-story-2/) |  |
-| Borfes to 5-jin no Akuma | MSX | 1 | [`borfes-to-5-jin-no-akuma/`](borfes-to-5-jin-no-akuma/) |  |
+| Borfes to 5-jin no Akuma | MSX | 1 | [`borfes-to-5-jin-no-akuma/`](borfes-to-5-jin-no-akuma/) | <a href="borfes-to-5-jin-no-akuma/"><img src="borfes-to-5-jin-no-akuma/screenshot.png" width="200" alt="screenshot"></a> |
 | Brisk | MSX2 | 1 | [`brisk/`](brisk/) |  |
 | Daisenryaku II: Campaign Version | MSX2 | 1 | [`daisenryaku-2/`](daisenryaku-2/) |  |
 | Digital Devil Story: Megami Tensei (Telenet) | MSX | 1 | [`megami-tensei/`](megami-tensei/) |  |
@@ -48,26 +48,26 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Ganbare Goemon! Karakuri Douchuu (Persevere Goemon: A Tricky Journey) | MSX2 | 1 | [`ganbare-goemon/`](ganbare-goemon/) | <a href="ganbare-goemon/"><img src="ganbare-goemon/screenshot.png" width="200" alt="screenshot"></a> |
 | Gekisou Nyancle | MSX | 1 | [`gekisou-nyancle/`](gekisou-nyancle/) |  |
 | Gekitotsu Pennant Race 2 | MSX2 | 1 | [`gekitotsu-pennant-race-2/`](gekitotsu-pennant-race-2/) |  |
-| Golvellius | MSX | 1 | [`golvellius/`](golvellius/) |  |
+| Golvellius | MSX | 1 | [`golvellius/`](golvellius/) | <a href="golvellius/"><img src="golvellius/screenshot.png" width="200" alt="screenshot"></a> |
 | Great Strategy (Daisenryaku) | MSX2 | 1 | [`daisenryaku/`](daisenryaku/) |  |
 | Hydefos | MSX2 | 1 | [`hydefos/`](hydefos/) |  |
-| Illusion City (Gen'ei Toshi) | MSX turbo R / MSX2 / MSX2+ / turbo R | 2 | [`illusion-city/`](illusion-city/) |  |
-| Jagur 5 | MSX | 1 | [`jagur-5/`](jagur-5/) |  |
+| Illusion City (Gen'ei Toshi) | MSX turbo R / MSX2 / MSX2+ / turbo R | 2 | [`illusion-city/`](illusion-city/) | <a href="illusion-city/"><img src="illusion-city/screenshot.png" width="200" alt="screenshot"></a> |
+| Jagur 5 | MSX | 1 | [`jagur-5/`](jagur-5/) | <a href="jagur-5/"><img src="jagur-5/screenshot.png" width="200" alt="screenshot"></a> |
 | King Kong 2: Yomigaeru Densetsu | MSX2 | 1 | [`king-kong-2-yomigaeru-densetsu/`](king-kong-2-yomigaeru-densetsu/) | <a href="king-kong-2-yomigaeru-densetsu/"><img src="king-kong-2-yomigaeru-densetsu/screenshot.png" width="200" alt="screenshot"></a> |
-| M36: A Life Planet | MSX | 1 | [`m36-a-life-planet/`](m36-a-life-planet/) |  |
+| M36: A Life Planet | MSX | 1 | [`m36-a-life-planet/`](m36-a-life-planet/) | <a href="m36-a-life-planet/"><img src="m36-a-life-planet/screenshot.png" width="200" alt="screenshot"></a> |
 | Malaya's Treasure (Malaya no Hihou) | MSX2 | 1 | [`malayas-treasure/`](malayas-treasure/) |  |
-| Mashou no Yakata Goblin | MSX | 1 | [`mashou-no-yakata-goblin/`](mashou-no-yakata-goblin/) |  |
+| Mashou no Yakata Goblin | MSX | 1 | [`mashou-no-yakata-goblin/`](mashou-no-yakata-goblin/) | <a href="mashou-no-yakata-goblin/"><img src="mashou-no-yakata-goblin/screenshot.png" width="200" alt="screenshot"></a> |
 | Maze (Meiro, on Disc Station 2-2) | MSX2 | 1 | [`maze-disc-station-2-2/`](maze-disc-station-2-2/) |  |
 | Metal Gear | MSX2 | 3 | [`metal-gear/`](metal-gear/) | <a href="metal-gear/"><img src="metal-gear/screenshot.png" width="200" alt="screenshot"></a> |
 | Metal Gear 2: Solid Snake | MSX | 2 | [`metal-gear-2-solid-snake/`](metal-gear-2-solid-snake/) | <a href="metal-gear-2-solid-snake/"><img src="metal-gear-2-solid-snake/screenshot.png" width="200" alt="screenshot"></a> |
-| Mitsume ga Tooru: The Three-Eyed One Comes Here | MSX | 1 | [`mitsume-ga-tooru-the-three-eyed-one-comes-here/`](mitsume-ga-tooru-the-three-eyed-one-comes-here/) |  |
+| Mitsume ga Tooru: The Three-Eyed One Comes Here | MSX | 1 | [`mitsume-ga-tooru-the-three-eyed-one-comes-here/`](mitsume-ga-tooru-the-three-eyed-one-comes-here/) | <a href="mitsume-ga-tooru-the-three-eyed-one-comes-here/"><img src="mitsume-ga-tooru-the-three-eyed-one-comes-here/screenshot.png" width="200" alt="screenshot"></a> |
 | Mr. Ghost (Yuureikun) | MSX2 | 1 | [`mr-ghost/`](mr-ghost/) |  |
 | MT-Base | MSX | 1 | [`mt-base/`](mt-base/) |  |
 | Nyan Puzzle (Nyanpi / Meow Puzzle) | MSX2 | 1 | [`nyan-puzzle/`](nyan-puzzle/) |  |
-| Nyorols | MSX | 1 | [`nyorols/`](nyorols/) |  |
+| Nyorols | MSX | 1 | [`nyorols/`](nyorols/) | <a href="nyorols/"><img src="nyorols/screenshot.png" width="200" alt="screenshot"></a> |
 | Otenba Becky no Daibouken | MSX | 1 | [`otenba-becky-no-daibouken/`](otenba-becky-no-daibouken/) |  |
 | PaRaDream: Parallel Dream (MSX Magazine 1992 Summer) | MSX | 1 | [`paradream/`](paradream/) |  |
-| Parodius: Tako Saves Earth | MSX | 2 | [`parodius/`](parodius/) |  |
+| Parodius: Tako Saves Earth | MSX | 2 | [`parodius/`](parodius/) | <a href="parodius/"><img src="parodius/screenshot.png" width="200" alt="screenshot"></a> |
 | Penguin Wars 2 (Penguin-kun Wars 2) | MSX2 | 1 | [`penguin-wars-2/`](penguin-wars-2/) |  |
 | Phi (Fai) | MSX | 1 | [`phi/`](phi/) |  |
 | Princess Maker | MSX | 1 | [`princess-maker/`](princess-maker/) |  |
@@ -78,21 +78,21 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Rune Master III | MSX2 | 2 | [`rune-master-3/`](rune-master-3/) |  |
 | SD Snatcher | MSX | 3 | [`sd-snatcher/`](sd-snatcher/) |  |
 | Seed of the Dragon: Dragon's Descendant | MSX turbo R | 1 | [`seed-of-the-dragon/`](seed-of-the-dragon/) |  |
-| Shalom: Knightmare III | MSX | 2 | [`shalom/`](shalom/) |  |
+| Shalom: Knightmare III | MSX | 2 | [`shalom/`](shalom/) | <a href="shalom/"><img src="shalom/screenshot.png" width="200" alt="screenshot"></a> |
 | Shiryou Sensen 2: War of the Dead Part 2 | MSX2 | 1 | [`shiryou-sensen-2-war-of-the-dead-part-2/`](shiryou-sensen-2-war-of-the-dead-part-2/) |  |
 | Silviana | MSX2 | 1 | [`silviana/`](silviana/) | <a href="silviana/"><img src="silviana/screenshot.png" width="200" alt="screenshot"></a> |
 | Skooter | MSX | 1 | [`skooter/`](skooter/) |  |
 | Snatcher | MSX | 1 | [`snatcher/`](snatcher/) | <a href="snatcher/"><img src="snatcher/screenshot.png" width="200" alt="screenshot"></a> |
 | Sorcerer Lulba (Madoushi Lulba, on Disc Station 1 disk 2) | MSX2 | 1 | [`sorcerer-lulba/`](sorcerer-lulba/) |  |
 | Sorcerian | MSX | 1 | [`sorcerian/`](sorcerian/) | <a href="sorcerian/"><img src="sorcerian/screenshot.png" width="200" alt="screenshot"></a> |
-| Super Shanghai Dragon's Eye | MSX2 | 1 | [`super-shanghai-dragons-eye/`](super-shanghai-dragons-eye/) |  |
+| Super Shanghai Dragon's Eye | MSX2 | 1 | [`super-shanghai-dragons-eye/`](super-shanghai-dragons-eye/) | <a href="super-shanghai-dragons-eye/"><img src="super-shanghai-dragons-eye/screenshot.png" width="200" alt="screenshot"></a> |
 | Tako to Ika 3 (Octopus and Squids 3) | MSX2 | 1 | [`tako-and-ika-3/`](tako-and-ika-3/) |  |
 | Tempo Typing (Tempo Typen) | MSX2 | 1 | [`tempo-typing/`](tempo-typing/) |  |
 | The Witch's Revenge | MSX | 1 | [`the-witchs-revenge/`](the-witchs-revenge/) |  |
 | Trojka | MSX | 1 | [`trojka/`](trojka/) |  |
 | Turbo Booster 1.20a | MSX turbo R | 1 | [`turbo-booster/`](turbo-booster/) |  |
 | Vilzam | MSX2 | 1 | [`vilzam/`](vilzam/) |  |
-| War in Middle Earth | MSX | 1 | [`war-in-middle-earth/`](war-in-middle-earth/) |  |
+| War in Middle Earth | MSX | 1 | [`war-in-middle-earth/`](war-in-middle-earth/) | <a href="war-in-middle-earth/"><img src="war-in-middle-earth/screenshot.png" width="200" alt="screenshot"></a> |
 | Welcome to Heaven (Tengoku Yoitoko) | MSX2 | 1 | [`welcome-to-heaven/`](welcome-to-heaven/) |  |
 | Woody Poco | MSX2 | 1 | [`woody-poco/`](woody-poco/) | <a href="woody-poco/"><img src="woody-poco/screenshot.png" width="200" alt="screenshot"></a> |
 | Xak II: Rising of the Redmoon | MSX2 | 2 | [`xak-2/`](xak-2/) |  |
@@ -102,7 +102,7 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Yoshida Builder (Yoshida Koumuten) | MSX2 | 1 | [`yoshida-builder/`](yoshida-builder/) |  |
 | Yoshida Konzern | MSX2 | 1 | [`yoshida-konzern/`](yoshida-konzern/) |  |
 | Ys II: Ancient Ys Vanished - The Final Chapter | MSX2 | 2 | [`ys-2/`](ys-2/) |  |
-| Ys III: Wanderers from Ys | MSX2 | 2 | [`ys-3/`](ys-3/) |  |
+| Ys III: Wanderers from Ys | MSX2 | 2 | [`ys-3/`](ys-3/) | <a href="ys-3/"><img src="ys-3/screenshot.png" width="200" alt="screenshot"></a> |
 | Ys: Ancient Ys Vanished Omen | MSX2 | 2 | [`ys/`](ys/) | <a href="ys/"><img src="ys/screenshot.png" width="200" alt="screenshot"></a> |
 | Zanac EX | MSX2 | 1 | [`zanac-ex/`](zanac-ex/) |  |
 

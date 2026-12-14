@@ -281,7 +281,8 @@
   ],
   "mt-base": [
    "MT-Base",
-   "MT Base"
+   "MT Base",
+   "ZZZ MTBASE"
   ],
   "nyan-puzzle": [
    "Nyanpi",
@@ -301,7 +302,9 @@
    "Puyo Puyo"
   ],
   "romancia": [
-   "Romancia"
+   "Romancia",
+   "Dragon Slayer 3 Romancia",
+   "Dragon Slayer Jr"
   ],
   "rune-master": [
    "Rune Master"
@@ -386,6 +389,9 @@
    "Yoshida Koumuten",
    "Yoshida Konzern",
    "Final Potential"
+  ],
+  "m36-a-life-planet": [
+   "A Life M36 Planet"
   ]
  },
  "match": {
@@ -404,6 +410,42 @@
   "yoshida-builder/patches/en-msx-translations-v1-0/YKDL1-EN.MIA": "data library vol\\W*1\\b",
   "yoshida-builder/patches/en-msx-translations-v1-0/YKDL2-EN.MIA": "data library vol\\W*2\\b",
   "yoshida-builder/patches/en-msx-translations-v1-0/YKFP-EN.MIA": "final potential",
-  "metal-gear-2-solid-snake/patches/en-bifi-v1-4/MG2SSDEN.IPS": "\\bdemo\\b"
+  "metal-gear-2-solid-snake/patches/en-bifi-v1-4/MG2SSDEN.IPS": "\\bdemo\\b",
+  "fray-in-magical-adventure/patches/en-msx-translations-legacy-fix/FRAYENG1.ips": "^(?!.*\\bof 5\\b)",
+  "fray-in-magical-adventure/patches/en-msx-translations-legacy-fix/FRAYENG2.ips": "^(?!.*\\bof 5\\b)",
+  "fray-in-magical-adventure/patches/en-msx-translations-legacy-fix/FRAYENG3.ips": "^(?!.*\\bof 5\\b)",
+  "fray-in-magical-adventure/patches/en-msx-translations-legacy-fix/FRAYENG4.ips": "^(?!.*\\bof 5\\b)"
+ },
+ "mia_aliases": {
+  "_about": "Other names that files renamed by a MIA patch have on some dumps: {patch: {name after the patch: [names on the dump]}}.",
+  "super-shanghai-dragons-eye/patches/en-msx-translations-v1-0-0/SSH-EN.MIA": {
+   "RAT.LAY": [
+    "MOUSE.LAY"
+   ],
+   "OX.LAY": [
+    "CATTLE.LAY"
+   ],
+   "RABBIT.LAY": [
+    "HARE.LAY"
+   ],
+   "GOAT.LAY": [
+    "SHEEP.LAY"
+   ],
+   "ROOSTER.LAY": [
+    "FOWL.LAY"
+   ],
+   "PIG.LAY": [
+    "WILDBOAR.LAY"
+   ]
+  }
+ },
+ "tested": {
+  "_about": "Other dumps a patch is known to work on: patched and booted in openMSX (their hash differs from the one the readme names).",
+  "mitsume-ga-tooru-the-three-eyed-one-comes-here/patches/en-igor-bezhenar-v1-0/mgt_en.ips": [
+   "0ec71916791e05d207d7fe0a461a79a76eab52c5"
+  ],
+  "mashou-no-yakata-goblin/patches/en-hap-v1-0/MNYAKATA.IPS": [
+   "8f92ea214a7a11394c512080d3b65a7afa9a92ed"
+  ]
  }
 }
