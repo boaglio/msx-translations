@@ -72,7 +72,7 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Phi (Fai) | MSX | 1 | [`phi/`](phi/) |  |
 | Princess Maker | MSX | 1 | [`princess-maker/`](princess-maker/) | <a href="princess-maker/"><img src="princess-maker/screenshot.png" width="200" alt="screenshot"></a> |
 | Puyo Puyo | MSX2 | 1 | [`puyo-puyo/`](puyo-puyo/) | <a href="puyo-puyo/"><img src="puyo-puyo/screenshot.png" width="200" alt="screenshot"></a> |
-| Romancia: Dragon Slayer Jr. | MSX / MSX2 | 2 | [`romancia/`](romancia/) |  |
+| Romancia: Dragon Slayer Jr. | MSX / MSX2 | 2 | [`romancia/`](romancia/) | <a href="romancia/"><img src="romancia/screenshot.png" width="200" alt="screenshot"></a> |
 | Rune Master | MSX / MSX2 | 2 | [`rune-master/`](rune-master/) |  |
 | Rune Master II (Disc Station Deluxe 1) | MSX2 | 1 | [`rune-master-2/`](rune-master-2/) |  |
 | Rune Master III | MSX2 | 2 | [`rune-master-3/`](rune-master-3/) |  |
@@ -98,7 +98,7 @@ Screenshots were taken in openMSX from games patched with `apply_patch.py transl
 | Xak II: Rising of the Redmoon | MSX2 | 2 | [`xak-2/`](xak-2/) | <a href="xak-2/"><img src="xak-2/screenshot.png" width="200" alt="screenshot"></a> |
 | Xak: The Art of Visual Stage | MSX2 | 2 | [`xak/`](xak/) | <a href="xak/"><img src="xak/screenshot.png" width="200" alt="screenshot"></a> |
 | Xak: The Tower of Gazzel | MSX / MSX2 | 2 | [`xak-the-tower-of-gazzel/`](xak-the-tower-of-gazzel/) | <a href="xak-the-tower-of-gazzel/"><img src="xak-the-tower-of-gazzel/screenshot.png" width="200" alt="screenshot"></a> |
-| XZR II | MSX2 | 1 | [`xzr-ii/`](xzr-ii/) |  |
+| XZR II | MSX2 | 1 | [`xzr-ii/`](xzr-ii/) | <a href="xzr-ii/"><img src="xzr-ii/screenshot.png" width="200" alt="screenshot"></a> |
 | Yoshida Builder (Yoshida Koumuten) | MSX2 | 1 | [`yoshida-builder/`](yoshida-builder/) | <a href="yoshida-builder/"><img src="yoshida-builder/screenshot.png" width="200" alt="screenshot"></a> |
 | Yoshida Konzern | MSX2 | 1 | [`yoshida-konzern/`](yoshida-konzern/) | <a href="yoshida-konzern/"><img src="yoshida-konzern/screenshot.png" width="200" alt="screenshot"></a> |
 | Ys II: Ancient Ys Vanished - The Final Chapter | MSX2 | 2 | [`ys-2/`](ys-2/) | <a href="ys-2/"><img src="ys-2/screenshot.png" width="200" alt="screenshot"></a> |
