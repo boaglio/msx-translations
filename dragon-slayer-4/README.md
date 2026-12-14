@@ -1,5 +1,7 @@
 # Dragon Slayer IV: Drasle Family
 
+![Dragon Slayer IV: Drasle Family, patched in English](screenshot.png)
+
 Third-party translation patches collected from the web. They are not the work of this repository: all credit goes to the translators listed below. No ROMs or disk images are included.
 
 | Patch | Language | Authors | Version | System |

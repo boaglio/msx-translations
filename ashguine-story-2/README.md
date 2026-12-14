@@ -1,5 +1,7 @@
 # Ashguine Story 2: Citadel in the Void (AshGuine Story II: Kokuu no Gajou)
 
+![Ashguine Story 2: Citadel in the Void (AshGuine Story II: Kokuu no Gajou), patched in English](screenshot.png)
+
 Third-party translation patches collected from the web. They are not the work of this repository: all credit goes to the translators listed below. No ROMs or disk images are included.
 
 | Patch | Language | Authors | Version | System |
